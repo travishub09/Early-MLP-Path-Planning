@@ -2,7 +2,7 @@
 
 **Planning Per-Neuron Masks in SwiGLU Language Models** · Travis Waters · December 2026 preprint
 
-[Read the paper](paper/Paper-Arxiv.pdf) · [Find a number by table or figure](PAPER-INDEX.md) · [Numerical provenance](paper/measurements.json) · [Planner checkpoints](checkpoints/README.md)
+[Read the paper](paper/Paper-Arxiv.pdf) · [LaTeX source and figures](paper/arxiv-submission.tar.gz) · [Find a number by table or figure](PAPER-INDEX.md) · [Numerical provenance](paper/measurements.json) · [Planner checkpoints](checkpoints/README.md)
 
 The Neural Transformer predicts a token’s MLP-neuron masks for the remaining layers of a frozen language model. This repository contains experiments on Qwen3-1.7B-Base, SmolLM3-3B-Base and Mistral-7B-v0.1, including the Qwen commit-depth sweep and the experiment that adapted Qwen and SmolLM3 planners to GSM8K.
 
@@ -41,4 +41,4 @@ The observations are already in the checkout. The verifier checks the baseline s
 
 Retention counts the fraction of neurons kept in routed MLP layers; the percentages are measured separately for held-out text and generated answers. PPL changes are relative to the corresponding dense reference unless a different baseline is named. The 63 text documents were reused across experiments. The bootstrap intervals quantify evaluation-sample uncertainty. The commit-depth experiment varies both the readout layer and the length of the planned suffix. The math-trained planners were evaluated at depth 2 only.
 
-The PDF is the author's final Desktop manuscript, dated December 5, 2026 in the archive. Appendix A pins the original results at [627843e](https://github.com/travishub09/Early-MLP-Path-Planning/tree/627843eb7d05e32cbaf6fc5ea65ea25a140bfcdb). The [CPU-streaming timing records](baseline/results/mistral--gather-latency-v3/) cited in the discussion accompany this version. The text and generation protocols used physical batching, including batched documents and four-question GSM8K batches. The HellaSwag prompt supplies the first answer-token likelihood densely. The two-layer-ahead 7.15× and 6.35× excess-perplexity ratios include additional end-to-end training. [Original protocol and historical record notes](baseline/paper/record-review.md)
+Appendix A of the revised manuscript pins the [results and verifier at 947d95e](https://github.com/travishub09/Early-MLP-Path-Planning/tree/947d95e53b4cfe865c22797a8628ecc614de2173), including the [Mistral CPU-streaming measurements](baseline/results/mistral--gather-latency-v3/). The text and generation protocols used physical batching, including batched documents and four-question GSM8K batches. The HellaSwag prompt supplies the first answer-token likelihood densely. The two-layer-ahead 7.15× and 6.35× excess-perplexity ratios include additional end-to-end training. [Original protocol and historical record notes](baseline/paper/record-review.md)

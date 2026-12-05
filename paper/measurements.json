@@ -4735,7 +4735,7 @@
   },
   {
     "section": "Table 3",
-    "arm": "Qwen 512 patterns",
+    "arm": "Qwen NeuroPrefetcher-style, 512 centroids",
     "metric": "relative_ppl_increase",
     "value": 954.7571371695113,
     "source": "baseline/results/neuro--neuro-quality-v1/raw/evaluation-0.5162.json",
@@ -4744,7 +4744,7 @@
   },
   {
     "section": "Table 3",
-    "arm": "Qwen 512 patterns",
+    "arm": "Qwen NeuroPrefetcher-style, 512 centroids",
     "metric": "routed_kept",
     "value": 51.64266870639278,
     "source": "baseline/results/neuro--neuro-quality-v1/raw/evaluation-0.5162.json",
@@ -5380,6 +5380,28 @@
     "source": "math-adaptation/runs/smollm3-general/text-evaluation.json",
     "pointer": "/overall/routed_kept",
     "multiplier": 100
+  },
+  {
+    "section": "Section 9 planner compute",
+    "arm": "Qwen3-1.7B",
+    "metric": "estimated_planner_compute_pct",
+    "value": 9.649938788834273,
+    "source": "baseline/results/planner--planner-v1/raw/autoregressive/budget-50/training.json",
+    "pointer": "/accounting/dense_matmul_flops_per_token",
+    "reference_source": "math-adaptation/runs/qwen-math/launch-evidence.json",
+    "reference_pointer": "/architecture/backbone_parameters",
+    "formula": "100 * planner_flops / (2 * backbone_parameters)"
+  },
+  {
+    "section": "Section 9 planner compute",
+    "arm": "Mistral-7B",
+    "metric": "estimated_planner_compute_pct",
+    "value": 5.284400291628795,
+    "source": "baseline/results/mistral--mistral-lower-v1/raw/budget-30/checkpoint-10000000.json",
+    "pointer": "/accounting/dense_matmul_flops_per_token",
+    "reference_source": "baseline/results/mistral--mistral-comparisons-v1/raw/prefix-2-prompt-64/budget-40/documents/planner.json",
+    "reference_pointer": "/backbone_parameters",
+    "formula": "100 * planner_flops / (2 * backbone_parameters)"
   },
   {
     "section": "Section 9 CPU streaming",

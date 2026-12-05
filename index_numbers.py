@@ -48,7 +48,7 @@ def build():
 
     fields('Table 3', 'Qwen fixed mask', 'baseline/results/core--neuron-guessing-v1/raw/evaluation.json',
            '/results/fixed-50/overall', ['relative_ppl_increase','routed_mlp_retained'])
-    fields('Table 3', 'Qwen 512 patterns', 'baseline/results/neuro--neuro-quality-v1/raw/evaluation-0.5162.json',
+    fields('Table 3', 'Qwen NeuroPrefetcher-style, 512 centroids', 'baseline/results/neuro--neuro-quality-v1/raw/evaluation-0.5162.json',
            '/overall', ['relative_ppl_increase','routed_kept'])
     for model in ('qwen','smollm3','mistral'):
         file = f'magnitude/{model}/summary.json'
@@ -64,6 +64,24 @@ def build():
         for arm in ('math','general'):
             file = f'math-adaptation/runs/{model}-{arm}/text-evaluation.json'
             fields('Table 10', model + ' ' + arm, file, '/overall', ['relative_ppl_increase','routed_kept'])
+    # The discussion estimates dense backbone FLOPs per token as twice its parameter count.
+    compute_sources = (
+        ('Qwen3-1.7B', 'baseline/results/planner--planner-v1/raw/autoregressive/budget-50/training.json',
+         'math-adaptation/runs/qwen-math/launch-evidence.json', '/architecture/backbone_parameters'),
+        ('Mistral-7B', 'baseline/results/mistral--mistral-lower-v1/raw/budget-30/checkpoint-10000000.json',
+         'baseline/results/mistral--mistral-comparisons-v1/raw/prefix-2-prompt-64/budget-40/documents/planner.json',
+         '/backbone_parameters'),
+    )
+    for arm, planner_file, model_file, model_pointer in compute_sources:
+        planner_flops = load(planner_file)['accounting']['dense_matmul_flops_per_token']
+        parameters = load(model_file)
+        for field in model_pointer.strip('/').split('/'):
+            parameters = parameters[field]
+        rows.append(dict(section='Section 9 planner compute', arm=arm, metric='estimated_planner_compute_pct',
+                         value=100 * planner_flops / (2 * parameters), source=planner_file,
+                         pointer='/accounting/dense_matmul_flops_per_token', reference_source=model_file,
+                         reference_pointer=model_pointer, formula='100 * planner_flops / (2 * backbone_parameters)'))
+
     file = 'baseline/results/mistral--gather-latency-v3/raw/summary.json'
     measurements = load(file)
     payload = 'cpu_to_device_weight_payload_bytes_per_token'
