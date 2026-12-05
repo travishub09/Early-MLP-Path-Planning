@@ -1,0 +1,16 @@
+{
+  "provider": "RunPod",
+  "gpu_model": "NVIDIA A40",
+  "hourly_rate": 0.59,
+  "start_utc": "2026-12-01T19:17:44.326000+00:00",
+  "end_utc": "unknown",
+  "hours": 29.332425752547053,
+  "estimated_cost": 17.306131197050544,
+  "posted_provider_charge": "unknown",
+  "currency": "USD",
+  "unknown_reasons": {
+    "end_utc": "Shared allocation in use",
+    "posted_provider_charge": "Pending settlement"
+  },
+  "scope": "Shared allocation snapshot. Count once."
+}

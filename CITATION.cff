@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please cite the accompanying preprint when using these experiments or checkpoints."
+type: dataset
+title: "How Early Is a Token’s MLP Computation Decided? Planning Per-Neuron Masks in SwiGLU Language Models"
+authors:
+  - given-names: Travis
+    family-names: Waters
+repository-code: "https://github.com/travishub09/Early-MLP-Path-Planning"
+url: "https://github.com/travishub09/Early-MLP-Path-Planning/blob/main/paper/Paper-Arxiv.pdf"

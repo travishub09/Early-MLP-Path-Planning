@@ -1,0 +1,11 @@
+{
+  "model": "qwen",
+  "parent": "qwen--nt50-gsm8k-math-calibration-v1",
+  "parent_config": "9e547a54ac9752f757a36a257547a545e58d7fa2734bd01af5db10d6b8088e17",
+  "test": "05de5337235d614f870806f62bbaf32213cfccd3558616e109b3c873c522c6e3",
+  "fit": "de23b7db516ab49769a0bc022d1d004b0db3632ac316e383170199082604d5a3",
+  "confirm": "c535e3fce1dfcc02c9bc57f264e48e7ca5fff97539feff4a1a30ab65a59ed3fc",
+  "calibrated": "94ebff0935668a3904ce481b7d2f17f57224fb08f52957d4f3c9dc772547cba5",
+  "target": 0.49434042232270653,
+  "dense": "c0f5f7a4e18c2154734179740426c727abbfcf8464ed4b47c52d8550786953d0"
+}

@@ -1,0 +1,5 @@
+{
+  "status": "failed",
+  "reason": "Command '['/workspace/pathpred/.venv/bin/python', '-P', '-u', '-m', 'scripts.commit_depth_experiment', '/depth/experiment/results/qwen--commit-depth-v1/runs/d00-history/config.json', '/depth/experiment/results/qwen--commit-depth-v1/runs/d00-history', '/depth/experiment/results/qwen--commit-depth-v1/inputs']' returned non-zero exit status 1.",
+  "end_utc": "2026-12-04T04:22:23.233964+00:00"
+}

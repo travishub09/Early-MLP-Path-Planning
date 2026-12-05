@@ -1,0 +1,174 @@
+{
+  "model": {
+    "id": "Qwen/Qwen3-1.7B-Base",
+    "revision": "ea980cb0a6c2ae4b936e82123acc929f1cec04c1",
+    "tokenizer_id": "Qwen/Qwen3-1.7B-Base",
+    "tokenizer_revision": "ea980cb0a6c2ae4b936e82123acc929f1cec04c1",
+    "dtype": "bfloat16 frozen backbone; FP32 predictor with BF16 autocast",
+    "clustered_coordinate_order": "same preserved canonical grouped checkpoint; permutation SHA256 724a9e7e75d8cafa856634546865f74baf35282651f031d1f34b1f83d5596582"
+  },
+  "datasets": {
+    "math": "GSM8K main train, pinned in split.json",
+    "general": "data/combined-corpus-v1",
+    "evaluation": {
+      "parent": {
+        "input_collection": "results/qwen--original-downstream-v1",
+        "tasks": [
+          "gsm8k",
+          "mmlu"
+        ],
+        "examples": {
+          "gsm8k": 1319,
+          "mmlu": 14042
+        }
+      },
+      "calibration": {
+        "dataset": "openai/gsm8k",
+        "config": "main",
+        "revision": "740312add88f781978c0658806c59bc2815b9866",
+        "source_split": "train",
+        "fit": 64,
+        "confirmation": 64,
+        "test": 1319,
+        "fit_tolerance": 0.005,
+        "max_trials": 16,
+        "bootstrap_draws": 2000,
+        "bootstrap_seed": 20261202,
+        "max_new_tokens": 512,
+        "training_tokens": 0
+      }
+    }
+  },
+  "partitions": "split.json; shared original fit/confirmation/test/demonstration hashes; reserved 512 dev; general corpus train-only, excludes heldout. Exact selected general spans recorded during staging.",
+  "windows": "Full historical prompts and answer-scoring rules. See PLAN.md.",
+  "configuration": {
+    "model": "qwen",
+    "arm": "math",
+    "parent_checkpoint": "6590378db6fe93e08a93fa27145fed3b1f80cb5f6cc023a7a044ad89ddf369e0",
+    "parent_config_sha256": "9e547a54ac9752f757a36a257547a545e58d7fa2734bd01af5db10d6b8088e17",
+    "inputs_sha256": "5c563613a0ff60677f6266d67d4d72c59baac7df048665c6710387cfbe80249e",
+    "split_sha256": "61b9f601917f8a272f2e41485dacedaa339afb820dc707c22f4cf5f0264e8cf3",
+    "counts": {
+      "examples": 6000,
+      "input_tokens": 1115133,
+      "supervised_positions": 735134
+    },
+    "seed": 20261203,
+    "architecture_config": {
+      "seed": 20261113,
+      "variants": [
+        "autoregressive",
+        "one_shot_history",
+        "one_shot_hidden"
+      ],
+      "copy_tokens": 10000000,
+      "scheduled_tokens": 1000000,
+      "e2e_tokens_per_budget": 2000000,
+      "budgets": [
+        50,
+        40
+      ],
+      "sequence_length": 512,
+      "width": 256,
+      "depth": 2,
+      "heads": 4,
+      "copy_learning_rate": 0.0003,
+      "quality_learning_rate": 3e-05,
+      "weight_decay": 0.01,
+      "warmup_tokens": 20000,
+      "positive_weight": 2.0,
+      "beta": 1.0,
+      "epsilon": 0.01,
+      "alpha_initial": 0.1,
+      "dual_learning_rate": 0.05,
+      "maximum_alpha": 100.0,
+      "hard_fraction": 0.2,
+      "temperatures": [
+        1.0,
+        0.1
+      ],
+      "checkpoint_every_tokens": 250000,
+      "quality_checkpoint_tokens": [
+        1000000,
+        2000000
+      ],
+      "teacher_head_chunk_size": 32,
+      "copy_corpus": "data/neuron-training-corpus-v1",
+      "quality_corpus": "data/combined-corpus-v1",
+      "eval_batch_size": 16,
+      "validation_documents_per_domain": 8,
+      "calibration_tolerance": 0.0005,
+      "calibration_max_evaluations": 20,
+      "maximum_stage_hours": 8,
+      "maximum_pipeline_hours": 40,
+      "history_training": "Two-pass approximation: no-history current-policy recording pass, then shifted actual recorded observations. Exact sequential history at evaluation.",
+      "compute_scope": "Routed MLP neuron retention; attention and first two layers remain dense. Predictor overhead reported separately; no measured sparse speedup claimed."
+    },
+    "task_retention": 0.49434042232270653
+  },
+  "architecture": {
+    "backbone_parameters": 1720574976,
+    "breakdown": {
+      "tied_embedding_head": 311164928,
+      "attention_QKVO": 352321536,
+      "attention_QK_norm": 7168,
+      "mlp": 1056964608,
+      "other_normalization": 116736
+    },
+    "layers": 28,
+    "hidden": 2048,
+    "heads": 16,
+    "kv_heads": 8,
+    "head_dim": 128,
+    "ffn": 6144,
+    "dense_prefix": 2,
+    "gated": "MLP neurons in layers 2..27; all attention dense",
+    "planner": {
+      "width": 256,
+      "depth": 2,
+      "heads": 4,
+      "expansion": 4,
+      "steps": 26,
+      "autoregressive_parameters": 126527232,
+      "one_shot_parameters": 87205632,
+      "shared_breakdown": {
+        "previous_tables": 44040192,
+        "previous_available": 256,
+        "layer_embedding": 6656,
+        "output_weight": 40894464,
+        "output_bias": 159744,
+        "context_projection": 524288,
+        "blocks": 1579520,
+        "final_norm": 512
+      },
+      "autoregressive_extra_mask_tables": 39321600
+    }
+  },
+  "predictor_inputs": "Original layer-2 residual and previous-token path, original AR planner and previous-position bootstrap in training. Native deployed hard threshold on evaluation.",
+  "normalization": "Backbone learned RMSNorm (eps 1e-6), including learned Q/K head norms; tied embedding/head. Planner context RMS is nonlearned, clamp 1e-6. Two affine LayerNorms per CausalBlock plus final affine LayerNorm (eps 1e-5).",
+  "lineage_plan": "Start identical trained NT-50 for the family, reset AdamW, dual and RNG identically within pairs.",
+  "loss": "Original full vocabulary dense-to-sparse KL + negative log cosine + alpha times mean routed gate, each restricted to answer-predicting positions (control positions matched).",
+  "gate_schedule": "Parent original Gumbel temperature schedule then final 20% hard straight-through; fixed hard thresholds at evaluation.",
+  "optimizer": {
+    "quality_learning_rate": 3e-05,
+    "weight_decay": 0.01,
+    "warmup_tokens": 20000,
+    "alpha_initial": 0.1,
+    "dual_learning_rate": 0.05,
+    "maximum_alpha": 100.0,
+    "beta": 1.0,
+    "epsilon": 0.01,
+    "hard_fraction": 0.2,
+    "temperatures": [
+      1.0,
+      0.1
+    ]
+  },
+  "seeds": 20261203,
+  "calibration_plan": " trained checkpoint independently on 64 generated-answer fit questions, then freeze and confirm on 64 separate questions before the original 8-shot, cached, strict full GSM8K test, max 512 new tokens, sorted four-question batches. Seek realized 49.4340% Qwen and 47.7842% SmolLM3. Fit one common additive shift with a 0.5 percentage point fit tolerance. Up to 12 trials; if necessary freeze the closest fit trial. Accept confirmation inside 45\u201355%; report all discrepancies. Reuse saved dense, NT-50 and TEAL outcomes joined by ID and hash. General-text PPL uses original validation-only calibration and exact sequential decoding; report actual retention there separately.\n\n",
+  "evaluation_plan": "Full original 1319 strict GSM8K and 63 general-text heldout documents; paired by question/document. See PLAN.md.",
+  "baselines": "Matched general continuation, archived dense, original NT-50 and TEAL-style GSM8K; original 63-doc NT-50 comparison.",
+  "commands": [
+    "python scripts/math_adaptation.py <run folder>"
+  ]
+}

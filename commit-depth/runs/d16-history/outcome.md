@@ -1,0 +1,1 @@
+On the 63 reused text documents, perplexity was 6.0029 at 50.26% realized routed-neuron retention. On full generated GSM8K, strict accuracy was 70.66% at 49.71% retention. Single seed; each protocol has its own calibration.

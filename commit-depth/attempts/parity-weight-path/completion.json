@@ -1,0 +1,5 @@
+{
+  "status": "failed",
+  "reason": "Command '['/workspace/pathpred/.venv/bin/python', '-P', '-u', '-m', 'scripts.commit_depth_parity', '/depth/experiment/results/qwen--commit-depth-v1/runs/parity/config.json', '/depth/experiment/results/qwen--commit-depth-v1/runs/parity', '/depth/experiment/results/qwen--commit-depth-v1/inputs']' returned non-zero exit status 1.",
+  "end_utc": "2026-12-04T04:20:12.380223+00:00"
+}

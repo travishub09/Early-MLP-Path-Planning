@@ -1,0 +1,118 @@
+{
+  "manifest": {
+    "schema_version": 1,
+    "config": {
+      "seed": 20261112,
+      "sequence_length": 512,
+      "max_document_tokens": 8192,
+      "shuffle_buffer": 1000,
+      "sample_pairs": 10000,
+      "split_salt": "pathpred-stage3-v1",
+      "sources": [
+        {
+          "domain": "web",
+          "tokens": 12000000,
+          "dataset": "HuggingFaceFW/fineweb-edu",
+          "config": "sample-10BT",
+          "revision": "87f09149ef4734204d70ed1d046ddc9ca3f2b8f9",
+          "split": "train",
+          "format": "text",
+          "field": "text",
+          "license": "odc-by"
+        },
+        {
+          "domain": "code",
+          "tokens": 1500000,
+          "dataset": "codeparrot/codeparrot-clean",
+          "config": null,
+          "revision": "35a59fb025bc0a102f7d96eac09d145b896d487b",
+          "split": "train",
+          "format": "text",
+          "field": "content",
+          "license": "per-file metadata"
+        },
+        {
+          "domain": "conversation",
+          "tokens": 1500000,
+          "dataset": "HuggingFaceH4/ultrachat_200k",
+          "config": null,
+          "revision": "8049631c405ae6576f93f445c6b8166f76f5505a",
+          "split": "train_sft",
+          "format": "messages",
+          "field": "messages",
+          "license": "mit"
+        }
+      ],
+      "train_only": true,
+      "exclude_corpora": [
+        "data/neuron-training-corpus-v1",
+        "data/stage3-corpus-v1",
+        "data/e2e-full-corpus-v1"
+      ]
+    },
+    "model": {
+      "model_id": "Qwen/Qwen3-1.7B-Base",
+      "revision": "ea980cb0a6c2ae4b936e82123acc929f1cec04c1",
+      "dtype": "bfloat16",
+      "attention_implementation": "eager",
+      "seed": 42,
+      "expected_architecture": {
+        "model_type": "qwen3",
+        "num_hidden_layers": 28,
+        "num_attention_heads": 16,
+        "num_key_value_heads": 8,
+        "intermediate_size": 6144,
+        "hidden_size": 2048
+      }
+    },
+    "preparer_sha256": "ce9951d7c9fe41cc72c599237a7e72e988a21796330312797bd598b04f9367c6",
+    "sampling_source_sha256": "7f6236d2eb5256da1496b5ebe4e783bc792c1da55a24033f9450eef780bb9b8c",
+    "packages": {
+      "transformers": "4.57.1",
+      "datasets": "4.4.1",
+      "tokenizers": "0.22.2"
+    },
+    "tokens": 15000000,
+    "sequences": 36434,
+    "documents": 14607,
+    "sample_pairs": 10000,
+    "skipped_exact_duplicates": 2,
+    "excluded_document_hashes": 45691,
+    "tokens_by_domain_split": {
+      "code/train": 1500000,
+      "conversation/train": 1500000,
+      "web/train": 12000000
+    },
+    "files": [
+      {
+        "file": "tokens.safetensors",
+        "bytes": 93271216,
+        "sha256": "e45b778eb2987954f11ad566cfc1d45f6ec1cb9761ddd14e5cfda92e90805c3c"
+      },
+      {
+        "file": "sequences.jsonl",
+        "sha256": "7f8a5801f4f3a49bd9e37f00f6d55ff8e25eafe814c2bc5d9ca085abd2706389",
+        "bytes": 13946395
+      }
+    ],
+    "elapsed_seconds": 53.413992874964606,
+    "sampling": "Bounded shuffled streaming prefixes; windows never cross documents. Up to one sampled adjacent pair per selected sequence; not uniform token sampling."
+  },
+  "native_tokens_by_domain": {
+    "web": 884661,
+    "conversation": 109604,
+    "code": 120868
+  },
+  "parent_overlap_tokens": 0,
+  "heldout_overlap": false,
+  "reserved_documents": [
+    "25d17be6a35d586f20b57fbb54f1e278386f8eaa6d49fe09d7a109fe95167aa9",
+    "2a4180111e0387bcd551ec56ef47ceb1e265f6af12d95d14ab6ce851c03ea546",
+    "4233227df37cf8130712a397e4aeb99a3fe8eff8564ea01c2fe5e6b0788a824f",
+    "5a50de630e5cf9df530f937dff8ad3b71ff80c13aa364aa5373ee3f322cd385a",
+    "5b293e4f191671821b62c6c7286544024f40a0083de423db6b094d4ca02c8011",
+    "bd3b1426e9d0c69e0ea5619173328c435db7a372410452a9b6464fe85e869236",
+    "f0c1690833a55a79540e38583ca5c4b815c087c1d6dc3e91c06f08cc2b683962",
+    "fa8e342ba94e9b93794213d08b903346b7297a807468bbc42957162e37a78b39"
+  ]
+}

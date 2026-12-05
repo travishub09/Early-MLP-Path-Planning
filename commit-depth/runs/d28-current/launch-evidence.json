@@ -1,0 +1,132 @@
+{
+  "model": {
+    "id": "Qwen/Qwen3-1.7B-Base",
+    "revision": "ea980cb0a6c2ae4b936e82123acc929f1cec04c1",
+    "tokenizer_id": "Qwen/Qwen3-1.7B-Base",
+    "tokenizer_revision": "ea980cb0a6c2ae4b936e82123acc929f1cec04c1",
+    "dtype": "bfloat16 frozen backbone; FP32 predictor with BF16 autocast",
+    "clustered_coordinate_order": "same preserved canonical grouped checkpoint; permutation SHA256 724a9e7e75d8cafa856634546865f74baf35282651f031d1f34b1f83d5596582"
+  },
+  "datasets": {
+    "training_manifest_records": "inputs/{neuron-training-corpus-v1,combined-corpus-v1,stage3-corpus-v1}/manifest.json",
+    "gsm8k": {
+      "dataset": "openai/gsm8k",
+      "config": "main",
+      "revision": "740312add88f781978c0658806c59bc2815b9866",
+      "source_split": "train",
+      "fit": 64,
+      "confirmation": 64,
+      "test": 1319,
+      "fit_tolerance": 0.005,
+      "max_trials": 16,
+      "bootstrap_draws": 2000,
+      "bootstrap_seed": 20261202,
+      "max_new_tokens": 512,
+      "training_tokens": 0
+    },
+    "original": {
+      "source_manifests": {
+        "stage3-corpus-v1": "source-corpora/stage3-corpus-v1/manifest.json",
+        "neuron-training-corpus-v1": "source-corpora/neuron-training-corpus-v1/manifest.json",
+        "combined-corpus-v1": "source-corpora/combined-corpus-v1/manifest.json"
+      },
+      "stage_token_counts": {
+        "copy": {
+          "tokens": 10000000,
+          "per_domain": {
+            "web": 7838336,
+            "code": 1153536,
+            "conversation": 1008128
+          },
+          "ratios": {
+            "web": 0.7838336,
+            "code": 0.1153536,
+            "conversation": 0.1008128
+          },
+          "source": "neuron-training-corpus-v1"
+        },
+        "scheduled": {
+          "tokens": 1000000,
+          "per_domain": {
+            "conversation": 115776,
+            "web": 770048,
+            "code": 114176
+          },
+          "ratios": {
+            "conversation": 0.115776,
+            "web": 0.770048,
+            "code": 0.114176
+          },
+          "source": "neuron-training-corpus-v1"
+        },
+        "e2e": {
+          "tokens": 2000000,
+          "per_domain": {
+            "web": 1546880,
+            "conversation": 217088,
+            "code": 236032
+          },
+          "ratios": {
+            "web": 0.77344,
+            "conversation": 0.108544,
+            "code": 0.118016
+          },
+          "source": "combined-corpus-v1"
+        }
+      }
+    }
+  },
+  "partitions": {
+    "text": "Original hash-sorted train order, original held-out validation and test selections; eight reserved windows, original warm-start frequency/q75 train statistics. Training excludes validation/test documents. Individual training windows reused across arms with same order. Exact train spans derive from order and source manifests, which are immutable.",
+    "gsm8k": "inputs/partitions.json with disjoint fit, confirm, test and demos verified before decoding; archived control questions deliberately reused."
+  },
+  "windows": {
+    "train_length": 512,
+    "evaluation_length": "min(document length,512)",
+    "training_last_window": "partial to exact token budget; scheduled stage starts at next window as in original",
+    "evaluation_scored": "next-token likelihood at input positions 0..length-2; no prompt excluded"
+  },
+  "configuration": {
+    "file": "config.json",
+    "command": [
+      "python",
+      "-m",
+      "scripts.commit_depth_experiment",
+      "results/qwen--commit-depth-v1/runs/d28-current/config.json",
+      "<allocated run directory>",
+      "results/qwen--commit-depth-v1/inputs"
+    ]
+  },
+  "architecture": {
+    "backbone_parameters": 1720574976,
+    "breakdown": {
+      "tied_embedding_head": 311164928,
+      "attention_QKVO": 352321536,
+      "attention_QK_norm": 7168,
+      "mlp": 1056964608,
+      "other_normalization": 116736
+    },
+    "layers": 28,
+    "hidden": 2048,
+    "heads": 16,
+    "kv_heads": 8,
+    "head_dim": 128,
+    "ffn": 6144,
+    "dense_prefix": 2,
+    "gated": "MLP neurons in layers 2..27; all attention dense",
+    "planner": "No new trainable weights"
+  },
+  "predictor_inputs": "Commit after 28 layers (0 means embedding), explicit preceding token observed q75 path=False, no later current-token inputs. Observed prefix uses current absolute SwiGLU.",
+  "normalization": "Backbone learned RMSNorm (eps 1e-6), including learned Q/K head norms; tied embedding/head. Planner context RMS is nonlearned, clamp 1e-6. Two affine LayerNorms per CausalBlock plus final affine LayerNorm (eps 1e-5).",
+  "lineage_plan": "Evaluation only.",
+  "loss": "Frozen evaluation only. No optimizer or learning schedule.",
+  "gate_schedule": "Frozen evaluation only. No optimizer or learning schedule.",
+  "optimizer": "Frozen evaluation only. No optimizer or learning schedule.",
+  "seeds": {
+    "training_and_order": 20261113,
+    "paired_bootstrap": 20261202
+  },
+  "calibration_plan": "PLAN.md Joint calibration and evaluation; frozen general and task-specific scalars. Prefix profiles stored.",
+  "evaluation_plan": "Original 63 text documents, 1319 generated GSM8K answers, common layers 17\u201328 against dense magnitude, per-model paired document/question intervals. For parity compare saved token IDs and mask counts.",
+  "baselines": "Existing Qwen NT-50 and training-free down-input TEAL adaptation, dense model. Original comparison inputs and control fingerprints in inputs/."
+}

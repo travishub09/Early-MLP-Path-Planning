@@ -1,0 +1,24 @@
+{
+  "status": "complete",
+  "reason": "All six branches completed.",
+  "outcomes": {
+    "qwen-20261113-nt20": {
+      "status": "complete"
+    },
+    "qwen-20261113-nt30": {
+      "status": "complete"
+    },
+    "qwen-20261123-nt20": {
+      "status": "complete"
+    },
+    "qwen-20261123-nt30": {
+      "status": "complete"
+    },
+    "smollm3-20261113-nt20": {
+      "status": "complete"
+    },
+    "smollm3-20261113-nt30": {
+      "status": "complete"
+    }
+  }
+}

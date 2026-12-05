@@ -1,0 +1,14 @@
+{
+  "provider": "RunPod",
+  "gpu_model": "NVIDIA A40",
+  "hourly_rate": 0.59,
+  "start_utc": "2026-12-04T04:30:22.168Z",
+  "end_utc": "2026-12-04T14:37:04.515656+00:00",
+  "hours": 10.111763237777778,
+  "estimated_cost": 5.965940310288889,
+  "posted_provider_charge": "unknown",
+  "currency": "USD",
+  "unknown_reasons": {
+    "posted_provider_charge": "Provider invoice pending."
+  }
+}

@@ -1,0 +1,204 @@
+{
+  "model": {
+    "id": "Qwen/Qwen3-1.7B-Base",
+    "revision": "ea980cb0a6c2ae4b936e82123acc929f1cec04c1",
+    "tokenizer_id": "Qwen/Qwen3-1.7B-Base",
+    "tokenizer_revision": "ea980cb0a6c2ae4b936e82123acc929f1cec04c1",
+    "dtype": "bfloat16 frozen backbone; FP32 predictor with BF16 autocast",
+    "clustered_coordinate_order": "same preserved canonical grouped checkpoint; permutation SHA256 724a9e7e75d8cafa856634546865f74baf35282651f031d1f34b1f83d5596582"
+  },
+  "datasets": {
+    "source_manifests": {
+      "stage3-corpus-v1": "source-corpora/stage3-corpus-v1/manifest.json",
+      "neuron-training-corpus-v1": "source-corpora/neuron-training-corpus-v1/manifest.json",
+      "combined-corpus-v1": "source-corpora/combined-corpus-v1/manifest.json"
+    },
+    "stage_token_counts": {
+      "copy": {
+        "tokens": 10000000,
+        "per_domain": {
+          "web": 7838336,
+          "code": 1153536,
+          "conversation": 1008128
+        },
+        "ratios": {
+          "web": 0.7838336,
+          "code": 0.1153536,
+          "conversation": 0.1008128
+        },
+        "source": "neuron-training-corpus-v1"
+      },
+      "scheduled": {
+        "tokens": 1000000,
+        "per_domain": {
+          "conversation": 115776,
+          "web": 770048,
+          "code": 114176
+        },
+        "ratios": {
+          "conversation": 0.115776,
+          "web": 0.770048,
+          "code": 0.114176
+        },
+        "source": "neuron-training-corpus-v1"
+      },
+      "e2e": {
+        "tokens": 2000000,
+        "per_domain": {
+          "web": 1546880,
+          "conversation": 217088,
+          "code": 236032
+        },
+        "ratios": {
+          "web": 0.77344,
+          "conversation": 0.108544,
+          "code": 0.118016
+        },
+        "source": "combined-corpus-v1"
+      }
+    }
+  },
+  "partitions": {
+    "training_order_seed": 20261113,
+    "inherited_q75": "Training-derived statistic, intentionally may overlap training; not a held-out retention calibration. Reused SHA256 and producing code saved.",
+    "copy": {
+      "window_ids": "copy-windows.json",
+      "disjoint_from_all_heldout_documents": true,
+      "order_sha256": "dc0c227632d5964867644d2a67d869ca71df9e760c231a2471571c56567b8a72",
+      "reserved_training_offset_windows": [
+        9290,
+        37682,
+        23526,
+        2621,
+        6645,
+        30624,
+        20904,
+        24195
+      ],
+      "same_order_as_first_seed": true
+    },
+    "scheduled": {
+      "window_ids": "scheduled-windows.json",
+      "disjoint_from_all_heldout_documents": true,
+      "order_sha256": "dc0c227632d5964867644d2a67d869ca71df9e760c231a2471571c56567b8a72",
+      "reserved_training_offset_windows": [
+        9290,
+        37682,
+        23526,
+        2621,
+        6645,
+        30624,
+        20904,
+        24195
+      ],
+      "same_order_as_first_seed": true
+    },
+    "e2e": {
+      "window_ids": "e2e-windows.json",
+      "disjoint_from_all_heldout_documents": true,
+      "order_sha256": "2df26c7e69d4fd51f161ece80e51cf24bf1005d81b53777be7d8abcc12fd5d19",
+      "reserved_training_offset_windows": [
+        32681,
+        6070,
+        32730,
+        1690,
+        23632,
+        2739,
+        11655,
+        30803
+      ],
+      "same_order_as_first_seed": true
+    },
+    "validation_ids": "validation-documents.json",
+    "test_ids": "test-documents.json",
+    "validation_test_disjoint": true,
+    "heldout_reuse": true
+  },
+  "windows": {
+    "train_length": 512,
+    "evaluation_length": "min(document length,512)",
+    "training_last_window": "partial to exact token budget; scheduled stage starts at next window as in original",
+    "evaluation_scored": "next-token likelihood at input positions 0..length-2; no prompt excluded"
+  },
+  "configuration": {
+    "parent_config": "configs/planner-pilot.json",
+    "training_target": 0.3,
+    "stage_tokens": 2000000,
+    "parent_protocol": "planner--planner-v1",
+    "archive": "results/planner--planner-v1/raw/autoregressive/scheduled/checkpoint-01000000.json"
+  },
+  "architecture": {
+    "backbone_parameters": 1720574976,
+    "breakdown": {
+      "tied_embedding_head": 311164928,
+      "attention_QKVO": 352321536,
+      "attention_QK_norm": 7168,
+      "mlp": 1056964608,
+      "other_normalization": 116736
+    },
+    "layers": 28,
+    "hidden": 2048,
+    "heads": 16,
+    "kv_heads": 8,
+    "head_dim": 128,
+    "ffn": 6144,
+    "dense_prefix": 2,
+    "gated": "MLP neurons in layers 2..27; all attention dense",
+    "planner": {
+      "width": 256,
+      "depth": 2,
+      "heads": 4,
+      "expansion": 4,
+      "steps": 26,
+      "autoregressive_parameters": 126527232,
+      "one_shot_parameters": 87205632,
+      "shared_breakdown": {
+        "previous_tables": 44040192,
+        "previous_available": 256,
+        "layer_embedding": 6656,
+        "output_weight": 40894464,
+        "output_bias": 159744,
+        "context_projection": 524288,
+        "blocks": 1579520,
+        "final_norm": 512
+      },
+      "autoregressive_extra_mask_tables": 39321600
+    }
+  },
+  "predictor_inputs": "Post-layer-1 residual normalized by nonlearned RMS; previous-token observed strong bits from all layers. Strong=abs(SwiGLU)>per-neuron train q75, weak=0, unobserved=-1. Only observed strong bits contribute to previous tables. AR planner consumes earlier predicted layer masks; one-shot has same starting context, no mask feedback. Training copy history is masked dense teacher path; scheduled/E2E history uses original approximate two-pass recording. Evaluation history is exact sequential.",
+  "normalization": "Backbone learned RMSNorm (eps 1e-6), including learned Q/K head norms; tied embedding/head. Planner context RMS is nonlearned, clamp 1e-6. Two affine LayerNorms per CausalBlock plus final affine LayerNorm (eps 1e-5).",
+  "lineage_plan": {
+    "weights": {
+      "file": "planner-01000000.safetensors",
+      "bytes": 506111800,
+      "sha256": "a474ce2d3c67fab8c8a628cb0ca62244c714ef793cb348a5054f86ed532957d6"
+    },
+    "parent_stage": "scheduled at 1M",
+    "branch": "fresh optimizer and stage RNG from the parent recipe"
+  },
+  "loss": "Original hidden-state negative log cosine plus dense-to-student KL plus dual alpha times realized gate use, beta=1, epsilon=.01, alpha starts at .1, dual learning rate .05, cap 100; target 0.3",
+  "gate_schedule": "Original Gumbel hard-forward gates for first 80% of 2M tokens, then deterministic hard gates. Temperature 1.0 to 0.1. Exact switch logged in history.",
+  "optimizer": {
+    "type": "AdamW",
+    "lr_copy_scheduled": 0.0003,
+    "lr_e2e": 3e-05,
+    "warmup_tokens": 20000,
+    "schedule": "min(1,(seen+batch_tokens)/warmup) * (0.1+0.45*(1+cos(pi*seen/total)))",
+    "weight_decay": 0.01,
+    "gradient_clip": 1,
+    "batch_size": 1,
+    "sequence_length": 512,
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "eps": 1e-08
+  },
+  "seeds": {
+    "training_seed": 20261113,
+    "data_seed": 20261113
+  },
+  "calibration_plan": "Use the parent recipe\u2019s training offsets and exact validation-only scalar search, original tolerance and trial budget. Preserve drift and failures; no test-based changes.",
+  "evaluation_plan": "Original final budget-specific checkpoint, cached sequential decoding on same native held-out documents, loss and retention weighted by scored tokens, domain-stratified paired document bootstrap.",
+  "baselines": "Same-input dense teacher plus archived budget-trained NT-50 and NT-40 from the same model and seed."
+}

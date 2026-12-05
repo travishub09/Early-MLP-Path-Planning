@@ -1,0 +1,5 @@
+{
+  "source": "native-worker.log",
+  "observations": 198,
+  "method": "Original E2E training progress JSON lines from stdout in emission order. Captures the logged intervals; intervening steps were not printed."
+}

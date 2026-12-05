@@ -1,0 +1,9 @@
+{
+  "collection": "planner--low-retention-checkpoints-v1",
+  "run": "qwen-20261123-nt20",
+  "start_utc": "2026-12-03T01:48:52.508999+00:00",
+  "end_utc": "2026-12-03T03:00:38.139219+00:00",
+  "git_commit": "444cd0a728936a2d30bbde6a78e6a4b998f9a820",
+  "branch": "research/reviewer-path-a",
+  "dirty_tree": true
+}

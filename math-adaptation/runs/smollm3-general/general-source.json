@@ -1,0 +1,82 @@
+{
+  "manifest": {
+    "model": {
+      "model_id": "HuggingFaceTB/SmolLM3-3B-Base",
+      "revision": "d78a42f79198603e614095753484a04c10c2b940"
+    },
+    "source_manifest": "9ecdd42fad837ce8b634f09ced799d6f56fccfcebf0e071e6ca72dc37463bc1b",
+    "sources": [
+      {
+        "domain": "web",
+        "tokens": 20000000,
+        "dataset": "HuggingFaceFW/fineweb-edu",
+        "config": "sample-10BT",
+        "revision": "87f09149ef4734204d70ed1d046ddc9ca3f2b8f9",
+        "split": "train",
+        "format": "text",
+        "field": "text",
+        "license": "odc-by"
+      },
+      {
+        "domain": "code",
+        "tokens": 2500000,
+        "dataset": "codeparrot/codeparrot-clean",
+        "config": null,
+        "revision": "35a59fb025bc0a102f7d96eac09d145b896d487b",
+        "split": "train",
+        "format": "text",
+        "field": "content",
+        "license": "per-file metadata"
+      },
+      {
+        "domain": "conversation",
+        "tokens": 2500000,
+        "dataset": "HuggingFaceH4/ultrachat_200k",
+        "config": null,
+        "revision": "8049631c405ae6576f93f445c6b8166f76f5505a",
+        "split": "train_sft",
+        "format": "messages",
+        "field": "messages",
+        "license": "mit"
+      }
+    ],
+    "source_tokenizer": {
+      "model_id": "mistralai/Mistral-7B-v0.1",
+      "revision": "27d67f1b5f57dc0953326b2601d68371d40ea8da"
+    },
+    "tokens_by_domain": {
+      "web": 2129920,
+      "code": 266240,
+      "conversation": 266240
+    },
+    "files": [
+      {
+        "file": "tokens.safetensors",
+        "bytes": 10649688,
+        "sha256": "0fbd19ce6864ba0fb2b2612cfaa2134edc7b4ad2282d73ff33be384f32dc81c7"
+      },
+      {
+        "file": "sequences.jsonl",
+        "bytes": 984483,
+        "sha256": "97448967e763d95ca68378f9df541c853904f55c714d6beafaaaf77a04047ec6"
+      }
+    ]
+  },
+  "native_tokens_by_domain": {
+    "web": 770538,
+    "code": 106133,
+    "conversation": 95797
+  },
+  "parent_overlap_tokens": 436348,
+  "heldout_overlap": false,
+  "reserved_documents": [
+    "30b6141adaa8fb53f1141615a1c534baed043d6d1dfe821867a86e783144b3b4",
+    "393f6fcd5ea10b35d6f13544f204adcdf24e2be78fda84e4c4375980db35b60f",
+    "506c25491f4ceb84f41f9d63c74afa79a917e1c41a39949b79cd16a106c7d4c8",
+    "6858852998b0e0f21f4cb7f25a38ccca6fd2777c33a17a48a473330decfcc497",
+    "6b52289f666f249b650afa06905a3c676f65d62cd94217d50ff668d7758e321f",
+    "7b60144cc4b0453690c048a74d9206e91c7679b91f3f162e76e98066cc86cf0a",
+    "a08eb8fc1e95c1d3121c3e908e0a1c88362855e285484dd9321fdcdd25069836",
+    "def3bcc97ae4ca2719f43e70e66476fde4ef953e6ccf8adff42bf75de6b9fed5"
+  ]
+}
