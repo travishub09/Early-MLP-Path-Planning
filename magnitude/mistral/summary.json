@@ -1,0 +1,41 @@
+{
+  "questions": 1319,
+  "executions": 206342,
+  "kept_sum": 102387.95028781891,
+  "retention": 0.4962050880955836,
+  "accuracy": 0.4025777103866566,
+  "ci95": [
+    0.37753980288097044,
+    0.4306292645943897
+  ],
+  "paired": {
+    "calibrated": {
+      "delta": 0.04473085670962851,
+      "ci95": [
+        0.02272554965883245,
+        0.06899166034874905
+      ],
+      "teal_only_correct": 168,
+      "control_only_correct": 109,
+      "control_accuracy": 0.35784685367702807,
+      "control_retention": 0.4988932323593706
+    },
+    "dense": {
+      "delta": 0.001516300227445034,
+      "ci95": [
+        -0.014404852160727824,
+        0.018953752843062926
+      ],
+      "teal_only_correct": 68,
+      "control_only_correct": 66,
+      "control_accuracy": 0.40106141015921154,
+      "control_retention": 1.0
+    }
+  },
+  "correct": 531,
+  "lenient_accuracy": 0.40333586050037906,
+  "stopped_at_token_cap": 84,
+  "frozen_sha256": "2b93889c5046bf07bc9cf8d139152b44af543797958b62201a7091fc6ef888a7",
+  "retention_difference_vs_nt": -0.0026881442637869957,
+  "within_one_percentage_point": true
+}

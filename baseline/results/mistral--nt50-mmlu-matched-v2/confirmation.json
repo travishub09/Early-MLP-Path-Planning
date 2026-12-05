@@ -1,0 +1,12 @@
+{
+  "questions": 114,
+  "executions": 114,
+  "kept_sum": 58.131261706352234,
+  "retention": 0.5099233483013353,
+  "passed": false,
+  "frozen_sha256": "5a72fdc0c4f0326a5d61c08a93e02f413e04bd577963693ab4fe1bc4f1d79320",
+  "ci95": [
+    0.5011312250309345,
+    0.5186807901908954
+  ]
+}

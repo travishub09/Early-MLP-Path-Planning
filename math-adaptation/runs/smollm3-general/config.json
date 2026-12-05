@@ -1,0 +1,67 @@
+{
+  "model": "smollm3",
+  "arm": "general",
+  "parent_checkpoint": "87fad6bed25586adeebb4dab71cccddaa933c84eeed77a0ad9e4869c33149921",
+  "parent_config_sha256": "65f41d8662ec8f6d265c55a0a09953d3d2d5adac4d71ac0d2ab51f7e0512ed65",
+  "inputs_sha256": "5935d30c642f16f0a647a4c348585dfff25d41fc858ea943dd7b49d4fbbbf8a9",
+  "split_sha256": "61b9f601917f8a272f2e41485dacedaa339afb820dc707c22f4cf5f0264e8cf3",
+  "counts": {
+    "examples": 6000,
+    "input_tokens": 972468,
+    "supervised_positions": 606472
+  },
+  "seed": 20261203,
+  "architecture_config": {
+    "seed": 20261113,
+    "variants": [
+      "autoregressive"
+    ],
+    "copy_tokens": 10000000,
+    "scheduled_tokens": 1000000,
+    "e2e_tokens_per_budget": 2000000,
+    "budgets": [
+      50,
+      40
+    ],
+    "sequence_length": 512,
+    "width": 256,
+    "depth": 2,
+    "heads": 4,
+    "copy_learning_rate": 0.0003,
+    "quality_learning_rate": 3e-05,
+    "weight_decay": 0.01,
+    "warmup_tokens": 20000,
+    "positive_weight": 2.0,
+    "beta": 1.0,
+    "epsilon": 0.01,
+    "alpha_initial": 0.1,
+    "dual_learning_rate": 0.05,
+    "maximum_alpha": 100.0,
+    "hard_fraction": 0.2,
+    "temperatures": [
+      1.0,
+      0.1
+    ],
+    "checkpoint_every_tokens": 250000,
+    "quality_checkpoint_tokens": [
+      1000000,
+      2000000
+    ],
+    "teacher_head_chunk_size": 32,
+    "copy_corpus": "data/smollm3-imitation-v1",
+    "quality_corpus": "data/smollm3-quality-v1",
+    "eval_batch_size": 16,
+    "validation_documents_per_domain": 8,
+    "calibration_tolerance": 0.0005,
+    "calibration_max_evaluations": 20,
+    "maximum_stage_hours": 8,
+    "maximum_pipeline_hours": 40,
+    "history_training": "Two-pass approximation: no-history current-policy recording pass, then shifted actual recorded observations. Exact sequential history at evaluation.",
+    "compute_scope": "Routed MLP neuron retention; attention and first two layers remain dense. Predictor overhead reported separately; no measured sparse speedup claimed.",
+    "run_previous_path_ablation": false,
+    "heldout_corpus": "data/smollm3-heldout-v1",
+    "preselected_validation": true,
+    "isolate_offset_documents": true
+  },
+  "task_retention": 0.47784243722414166
+}

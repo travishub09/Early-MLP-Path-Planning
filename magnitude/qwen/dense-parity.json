@@ -1,0 +1,53 @@
+{
+  "docs": [
+    "7e245d0230568cf739eeb94105228a83d514d56dd25eb4cd52e17f0d77317eb6",
+    "3aed7963c4f104fe2a85dd0ed84903b34cc32e28c9d686f5e5a27c281bba6f75",
+    "a7e8b7c510905d7076fe257d8b7048561864d592b511060ea7f471bca8217dfe",
+    "ce6dfb8d147129dcd2d5bb0b276c5ec10c580703683b1444294e3a08c7bf2dfe"
+  ],
+  "decoded_tokens": [
+    [
+      1416,
+      8677,
+      299,
+      702,
+      4743,
+      3039,
+      438,
+      1657
+    ],
+    [
+      6771,
+      594,
+      1618,
+      386,
+      11042,
+      301,
+      594,
+      40358
+    ],
+    [
+      34118,
+      482,
+      10788,
+      264,
+      20403,
+      512,
+      23570,
+      11
+    ],
+    [
+      576,
+      2790,
+      1372,
+      315,
+      2841,
+      374,
+      220,
+      21
+    ]
+  ],
+  "all_kept": true,
+  "dense_tokens_equal": true,
+  "scope": "first eight greedy predictions on four fit prompts"
+}

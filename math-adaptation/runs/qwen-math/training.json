@@ -1,0 +1,11 @@
+{
+  "tokens": 1115133,
+  "supervised_positions": 735134,
+  "updates": 2216,
+  "examples": 6000,
+  "checkpoint": "/tmp/nt-math-weights/qwen-math/planner.safetensors",
+  "sha256": "089806eadf3fb3f8ecfa3e768d7500e8f3e9ee75fba82e665c1740ad279d52e3",
+  "seconds_in_final_session": 1785.091195645975,
+  "backbone_frozen": true,
+  "peak_allocated_bytes": 10917726720
+}

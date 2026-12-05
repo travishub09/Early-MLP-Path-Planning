@@ -1,0 +1,12 @@
+{
+  "kind": "neuro",
+  "cap": 7168,
+  "target": 0.48046928690620666,
+  "validation_retention": 0.48046928690620666,
+  "native_release": true,
+  "adaptation": "none",
+  "split": "validation",
+  "documents": 24,
+  "prefix": 2,
+  "prompt_tokens": 64
+}

@@ -1,0 +1,129 @@
+{
+  "results": {
+    "hidden": {
+      "conditions": {
+        "imitation": {
+          "relative_ppl_increase_pct": 18.886973252391776,
+          "ci95": [
+            16.413359770770576,
+            21.50549431025936
+          ],
+          "retention": 0.5017003853293728,
+          "source": "results/qwen--imitation-flex-v1/raw/hidden/evaluation-documents.json",
+          "sha256": "af9865ef2f4552f25f38c8bf81d67b6627495490bcb843bd0e78cfef29ee294b"
+        },
+        "e2e_2m": {
+          "relative_ppl_increase_pct": 3.9150826291369705,
+          "ci95": [
+            3.5088171073528795,
+            4.35915025913232
+          ],
+          "retention": 0.5018811756863425,
+          "source": "results/core--hidden-native-calibration-v1/raw/evaluation-50-documents.json",
+          "sha256": "0ab7091ef1db7a1e6a331c11a3cdec7c0583f2ffefa068d0f58b5393a8d50c01"
+        },
+        "e2e_12m": {
+          "relative_ppl_increase_pct": 2.640604842764795,
+          "ci95": [
+            2.2450344206783615,
+            3.044102402580461
+          ],
+          "retention": 0.5059664818498698,
+          "source": "results/core--e2e-hidden-full-v1/raw/budget-50/evaluation-10000000-documents.json",
+          "sha256": "c439becc472e138c64fd49f10061e40765a39e50afff5db03764fa5492969df6"
+        }
+      },
+      "paired": {
+        "e2e_2m": {
+          "ratio": 4.824156995265044,
+          "ratio_ci95": [
+            4.111794845434797,
+            5.700413846842774
+          ],
+          "difference_pp": 14.971890623254806,
+          "paired_ci95_pp": [
+            12.542101691867265,
+            17.52635598131232
+          ],
+          "within_one_pp": true
+        },
+        "e2e_12m": {
+          "ratio": 7.152517842319993,
+          "ratio_ci95": [
+            5.9456916360709995,
+            8.619739702786573
+          ],
+          "difference_pp": 16.24636840962698,
+          "paired_ci95_pp": [
+            13.822730300133252,
+            18.814989871006976
+          ],
+          "within_one_pp": true
+        }
+      }
+    },
+    "binary": {
+      "conditions": {
+        "imitation": {
+          "relative_ppl_increase_pct": 24.494899017985286,
+          "ci95": [
+            22.076022276907253,
+            27.02467599642651
+          ],
+          "retention": 0.49676029576539177,
+          "source": "results/qwen--imitation-flex-v1/raw/binary/evaluation-documents.json",
+          "sha256": "f0546b4f9e1a1836bdc210c1ce4f2ea26bcb7e532b3b16e9193ca9bd17dd2f7a"
+        },
+        "e2e_2m": {
+          "relative_ppl_increase_pct": 5.353158721245348,
+          "ci95": [
+            4.81938881128058,
+            5.906565713096548
+          ],
+          "retention": 0.504457189843276,
+          "source": "results/core--native-calibration-v1/raw/evaluation-50-documents.json",
+          "sha256": "ddf85a96d894b0164e2521536c6002010a6e63d26be5b306e9939cb49478d466"
+        },
+        "e2e_12m": {
+          "relative_ppl_increase_pct": 3.8586578346818827,
+          "ci95": [
+            3.314960092121063,
+            4.391896961702001
+          ],
+          "retention": 0.5065131020085556,
+          "source": "results/core--e2e-full-v1/raw/budget-50/evaluation-10000000-documents.json",
+          "sha256": "10562f23f811a83b7955190d0ae995a5887f8eda4d952193d5172c8c375b9345"
+        }
+      },
+      "paired": {
+        "e2e_2m": {
+          "ratio": 4.575784185283196,
+          "ratio_ci95": [
+            4.057092588655527,
+            5.1723692891173965
+          ],
+          "difference_pp": 19.14174029673994,
+          "paired_ci95_pp": [
+            16.77234074176679,
+            21.481837801561074
+          ],
+          "within_one_pp": true
+        },
+        "e2e_12m": {
+          "ratio": 6.348036044508389,
+          "ratio_ci95": [
+            5.474211533409844,
+            7.451817931875136
+          ],
+          "difference_pp": 20.636241183303405,
+          "paired_ci95_pp": [
+            18.211417668724888,
+            23.01197511209636
+          ],
+          "within_one_pp": true
+        }
+      }
+    }
+  },
+  "method": "Single seed; paired 2000-draw domain-stratified percentile document bootstrap, seed 20261111. Identical document IDs, tokens and dense losses."
+}

@@ -1,0 +1,116 @@
+[
+  {
+    "file": "qwen-20261113-nt20.safetensors",
+    "sha256": "966a99f31f03f2f59344f472e1d7860a82fc8eb1300ea27bb30647aa21c17a38",
+    "bytes": 506111800,
+    "url": "https://github.com/travishub09/Early-MLP-Path-Planning/releases/download/planner-weights-v1/qwen-20261113-nt20.safetensors"
+  },
+  {
+    "file": "qwen-20261113-nt30.safetensors",
+    "sha256": "b741a0094d442d23c62eea115685c35cab278d7a444911b74a9b5691c7d2e418",
+    "bytes": 506111800,
+    "url": "https://github.com/travishub09/Early-MLP-Path-Planning/releases/download/planner-weights-v1/qwen-20261113-nt30.safetensors"
+  },
+  {
+    "file": "qwen-20261123-nt20.safetensors",
+    "sha256": "00cb1b998d148541f3133b12a7745163c48dd0bc09cd39d45ecace3103d0203f",
+    "bytes": 506111800,
+    "url": "https://github.com/travishub09/Early-MLP-Path-Planning/releases/download/planner-weights-v1/qwen-20261123-nt20.safetensors"
+  },
+  {
+    "file": "qwen-20261123-nt30.safetensors",
+    "sha256": "918dcc85c6d0f42a79dacfd4f36b1b14063eff9680f252af9eb67b245723f84e",
+    "bytes": 506111800,
+    "url": "https://github.com/travishub09/Early-MLP-Path-Planning/releases/download/planner-weights-v1/qwen-20261123-nt30.safetensors"
+  },
+  {
+    "file": "qwen-general--adapted.safetensors",
+    "sha256": "444c540a41233b6c6533107830b7b2f9d2d76455b08164bc520f1eeb8e9c64d2",
+    "bytes": 506111800,
+    "url": "https://github.com/travishub09/Early-MLP-Path-Planning/releases/download/planner-weights-v1/qwen-general--adapted.safetensors"
+  },
+  {
+    "file": "qwen-math--adapted.safetensors",
+    "sha256": "089806eadf3fb3f8ecfa3e768d7500e8f3e9ee75fba82e665c1740ad279d52e3",
+    "bytes": 506111800,
+    "url": "https://github.com/travishub09/Early-MLP-Path-Planning/releases/download/planner-weights-v1/qwen-math--adapted.safetensors"
+  },
+  {
+    "file": "smollm3-20261113-nt20.safetensors",
+    "sha256": "49f69f6c4a29fcd3b6abc2517b2a76b34e9e16515e2cefd4631006e65cdfb45b",
+    "bytes": 1170988864,
+    "url": "https://github.com/travishub09/Early-MLP-Path-Planning/releases/download/planner-weights-v1/smollm3-20261113-nt20.safetensors"
+  },
+  {
+    "file": "smollm3-20261113-nt30.safetensors",
+    "sha256": "00e1c62b8ef64fdf97d3278e702505eb41aeebd4fd2fd037e232662903050b34",
+    "bytes": 1170988864,
+    "url": "https://github.com/travishub09/Early-MLP-Path-Planning/releases/download/planner-weights-v1/smollm3-20261113-nt30.safetensors"
+  },
+  {
+    "file": "smollm3-general--adapted.safetensors",
+    "sha256": "86b492245d3ca62a25ca8712b3c0d4ea07256159a581bcf952b83ff2868961d9",
+    "bytes": 1170988864,
+    "url": "https://github.com/travishub09/Early-MLP-Path-Planning/releases/download/planner-weights-v1/smollm3-general--adapted.safetensors"
+  },
+  {
+    "file": "smollm3-math--adapted.safetensors",
+    "sha256": "1432afa153e4c06a3dbbeb7958e55f07eb912820db948d67b0a0c4ac275358bd",
+    "bytes": 1170988864,
+    "url": "https://github.com/travishub09/Early-MLP-Path-Planning/releases/download/planner-weights-v1/smollm3-math--adapted.safetensors"
+  },
+  {
+    "file": "d00-current--budget-50--planner-02000000.safetensors",
+    "sha256": "c862dc86c8da7ebdc248e402e6f9214261b78e8257c12c5bdff4989f4664e715",
+    "bytes": 329949832,
+    "url": "https://github.com/travishub09/Early-MLP-Path-Planning/releases/download/planner-weights-v1/d00-current--budget-50--planner-02000000.safetensors"
+  },
+  {
+    "file": "d00-history--budget-50--planner-02000000.safetensors",
+    "sha256": "03de0f7dda074089e54b0a2cbc6f90dd491bcdb1bf88433d1b917510b7147177",
+    "bytes": 506111800,
+    "url": "https://github.com/travishub09/Early-MLP-Path-Planning/releases/download/planner-weights-v1/d00-history--budget-50--planner-02000000.safetensors"
+  },
+  {
+    "file": "d02-current--budget-50--planner-02000000.safetensors",
+    "sha256": "e201e82e0e6c6b6e8ac766a7d637a3fc20c2114e6dbebb3cb47d6b1e07c029f1",
+    "bytes": 329949832,
+    "url": "https://github.com/travishub09/Early-MLP-Path-Planning/releases/download/planner-weights-v1/d02-current--budget-50--planner-02000000.safetensors"
+  },
+  {
+    "file": "d04-current--budget-50--planner-02000000.safetensors",
+    "sha256": "14207055bb9e2db9dcfec9946f87da5bc6e6c3d770b38133084561579407f4d0",
+    "bytes": 304732808,
+    "url": "https://github.com/travishub09/Early-MLP-Path-Planning/releases/download/planner-weights-v1/d04-current--budget-50--planner-02000000.safetensors"
+  },
+  {
+    "file": "d04-history--budget-50--planner-02000000.safetensors",
+    "sha256": "0686361f4fe09739807beeffb4c268f85270a13945958488945c28028aff4f43",
+    "bytes": 480894776,
+    "url": "https://github.com/travishub09/Early-MLP-Path-Planning/releases/download/planner-weights-v1/d04-history--budget-50--planner-02000000.safetensors"
+  },
+  {
+    "file": "d08-current--budget-50--planner-02000000.safetensors",
+    "sha256": "3fc8441ee273027007afec16726bf687c5ee5edec65eb51070e6465d7fc5a5a1",
+    "bytes": 254298760,
+    "url": "https://github.com/travishub09/Early-MLP-Path-Planning/releases/download/planner-weights-v1/d08-current--budget-50--planner-02000000.safetensors"
+  },
+  {
+    "file": "d08-history--budget-50--planner-02000000.safetensors",
+    "sha256": "cc2c578510cf8fc9515c31d6753af431624f30279e1a88c959a9573578b94941",
+    "bytes": 430460728,
+    "url": "https://github.com/travishub09/Early-MLP-Path-Planning/releases/download/planner-weights-v1/d08-history--budget-50--planner-02000000.safetensors"
+  },
+  {
+    "file": "d16-current--budget-50--planner-02000000.safetensors",
+    "sha256": "13a8823e9b4ee05441c6404cdd6c635fab10590dfc2c2b32b2a280a5368d79cd",
+    "bytes": 153430656,
+    "url": "https://github.com/travishub09/Early-MLP-Path-Planning/releases/download/planner-weights-v1/d16-current--budget-50--planner-02000000.safetensors"
+  },
+  {
+    "file": "d16-history--budget-50--planner-02000000.safetensors",
+    "sha256": "7d41da442a396356b2d645faacd4543ef9a86b6384a3d5d5e73db50b70ef6fcd",
+    "bytes": 329592632,
+    "url": "https://github.com/travishub09/Early-MLP-Path-Planning/releases/download/planner-weights-v1/d16-history--budget-50--planner-02000000.safetensors"
+  }
+]

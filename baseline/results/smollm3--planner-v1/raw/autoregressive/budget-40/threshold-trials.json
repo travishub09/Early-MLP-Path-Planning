@@ -1,0 +1,463 @@
+{
+  "identity": {
+    "target": 0.4,
+    "validation_documents": [
+      {
+        "sequence_id": 0,
+        "document_sha256": "c44ca89881c15fdbaf73a5561053ca7278fc534628cbf8101c38ac342a9e7fb8",
+        "split": "validation",
+        "domain": "web",
+        "source_index": 0,
+        "document_token_offset": 0,
+        "length": 503,
+        "provenance": {
+          "id": "<urn:uuid:b61141a1-83d2-4ed0-91ab-fe29249336ed>",
+          "url": "http://www.intelihealth.com/IH/ihtIH/WSIHW000/9273/35323/1462316.html?d=dmtHMSContent"
+        },
+        "sample_pair_start": 108,
+        "source_sequence_id": 7797,
+        "native_untruncated_tokens": 503,
+        "text_sha256": "36afcdd8624503ac04a9fc46d5b034fb723d8b77273380cc8c4acf09e2c61f6d"
+      },
+      {
+        "sequence_id": 1,
+        "document_sha256": "0ad5448bac3c2b8dd9f6073fbcef671cd68614023c4f8e499ee559104a25df3c",
+        "split": "validation",
+        "domain": "web",
+        "source_index": 0,
+        "document_token_offset": 0,
+        "length": 496,
+        "provenance": {
+          "id": "<urn:uuid:e1b8261e-09d0-437a-bc11-cd6572bbf83b>",
+          "url": "http://www.deltacountyindependent.com/index.php/delta-area-2/3878-colorado-is-experiencing-significant-flu-activity?reset-settings"
+        },
+        "sample_pair_start": 311,
+        "source_sequence_id": 11073,
+        "native_untruncated_tokens": 496,
+        "text_sha256": "0ad5448bac3c2b8dd9f6073fbcef671cd68614023c4f8e499ee559104a25df3c"
+      },
+      {
+        "sequence_id": 2,
+        "document_sha256": "66d6438a889ee8b31542ddd059b89c2dd0b749573db9596ca1e9a854edf09af2",
+        "split": "validation",
+        "domain": "web",
+        "source_index": 0,
+        "document_token_offset": 0,
+        "length": 508,
+        "provenance": {
+          "id": "<urn:uuid:7b194def-a735-46d6-8310-bd6761d97ac9>",
+          "url": "http://freemedprograms.com/free_medication_blog/tag/add-symptoms/"
+        },
+        "sample_pair_start": 20,
+        "source_sequence_id": 9244,
+        "native_untruncated_tokens": 508,
+        "text_sha256": "a5b40af238e9b755bb8121f05fca72e5b87c182dc423091a3acbae2180317d81"
+      },
+      {
+        "sequence_id": 3,
+        "document_sha256": "67dce4672bc2763d195b06d30907adbd24dd7d4b8074f25d38ab95c706463be6",
+        "split": "validation",
+        "domain": "web",
+        "source_index": 0,
+        "document_token_offset": 0,
+        "length": 501,
+        "provenance": {
+          "id": "<urn:uuid:65f4ee5f-797b-46c0-a696-b4b488991750>",
+          "url": "http://www.scienceblog.com/community/older/2001/B/200111767.html"
+        },
+        "sample_pair_start": 441,
+        "source_sequence_id": 7254,
+        "native_untruncated_tokens": 501,
+        "text_sha256": "d51cfbf2a2dcf554196f4ef5eb305bb78cad1c166bcec28b04263ed21ac17628"
+      },
+      {
+        "sequence_id": 4,
+        "document_sha256": "0a796bd45688a5e4e58c295de438d634cb12a9718866847718240956da5c55b7",
+        "split": "validation",
+        "domain": "web",
+        "source_index": 0,
+        "document_token_offset": 0,
+        "length": 512,
+        "provenance": {
+          "id": "<urn:uuid:8690d840-c12f-4bf0-8124-0798628a837b>",
+          "url": "http://www.massgrown.org/high_protein_vegetables.html"
+        },
+        "sample_pair_start": 149,
+        "source_sequence_id": 1461,
+        "native_untruncated_tokens": 512,
+        "text_sha256": "1760279ca48d9800ac05a334b750448611a93eb95afac3ddc04d6663106373af"
+      },
+      {
+        "sequence_id": 5,
+        "document_sha256": "f76fe7fdd2d43597e1a6c95ace08e305f694510de222a85b0a16cb6423ba2649",
+        "split": "validation",
+        "domain": "web",
+        "source_index": 0,
+        "document_token_offset": 0,
+        "length": 500,
+        "provenance": {
+          "id": "<urn:uuid:1b1ebe26-94c4-4b92-bb8f-ba22fa0f2460>",
+          "url": "http://www.oldandsold.com/articles31n/herbals-14.shtml"
+        },
+        "sample_pair_start": 127,
+        "source_sequence_id": 5513,
+        "native_untruncated_tokens": 500,
+        "text_sha256": "b07ab941c1dea76dd1e4bf93c1bbeb2b64f20258dfa6f865b600c9d3f853c17f"
+      },
+      {
+        "sequence_id": 6,
+        "document_sha256": "e478eac93e754b91696a4ac39306d3c1f4c22860a4931872a01df7d6d881b034",
+        "split": "validation",
+        "domain": "web",
+        "source_index": 0,
+        "document_token_offset": 0,
+        "length": 486,
+        "provenance": {
+          "id": "<urn:uuid:c5142607-ed8f-49d6-9f50-40c37dc76cf3>",
+          "url": "http://www.travelgrove.com/travel-guides/Czech-Republic/Prague-History-c434386.html"
+        },
+        "sample_pair_start": 361,
+        "source_sequence_id": 3423,
+        "native_untruncated_tokens": 486,
+        "text_sha256": "954a19f4d7d27edfb5ede24a7578b6f62bbd387b2d5a821c32527f3bae4db340"
+      },
+      {
+        "sequence_id": 7,
+        "document_sha256": "86b353a285b9e76340f35726befc8379f9c553484ad456e5cc5edbf108940faa",
+        "split": "validation",
+        "domain": "web",
+        "source_index": 0,
+        "document_token_offset": 0,
+        "length": 512,
+        "provenance": {
+          "id": "<urn:uuid:85f1268b-cf2c-46f4-9511-ba49f5ad2fa5>",
+          "url": "http://www.southeasternentallergy.com/ent-parathyroid.htm"
+        },
+        "sample_pair_start": 313,
+        "source_sequence_id": 870,
+        "native_untruncated_tokens": 512,
+        "text_sha256": "23760f6afc43c2663b4e5865c1ef7f86d2f78f25ce227b0e35a71ee4b336eb03"
+      },
+      {
+        "sequence_id": 8,
+        "document_sha256": "ce1cfdf010b21d8f336a6b7ae8a283c0785d56309dfd5f9c2849de22332d76ec",
+        "split": "validation",
+        "domain": "code",
+        "source_index": 1,
+        "document_token_offset": 0,
+        "length": 508,
+        "provenance": {
+          "repo_name": "xyzz/vcmi-build",
+          "path": "project/jni/python/src/Lib/idlelib/run.py",
+          "license": "lgpl-2.1"
+        },
+        "sample_pair_start": 157,
+        "source_sequence_id": 7517,
+        "native_untruncated_tokens": 508,
+        "text_sha256": "e1c4b628fc0467eccbae9e293f3161eb2d55c49bc6b591f53450349f4d3c6e34"
+      },
+      {
+        "sequence_id": 9,
+        "document_sha256": "fc00eeb99e8bda1da3d84cfcdc89ff2ea9d5014a29ce2cebe7c383781fedb520",
+        "split": "validation",
+        "domain": "code",
+        "source_index": 1,
+        "document_token_offset": 0,
+        "length": 509,
+        "provenance": {
+          "repo_name": "fyookball/electrum",
+          "path": "gui/qt/external_plugins_window.py",
+          "license": "mit"
+        },
+        "sample_pair_start": 72,
+        "source_sequence_id": 3732,
+        "native_untruncated_tokens": 509,
+        "text_sha256": "a29e3b48fa85c2a2a1204ad017c7f9a8c254129fe9c79dc11b85ad64e8030e02"
+      },
+      {
+        "sequence_id": 10,
+        "document_sha256": "4d3d99c4336d1c435c58c8d770bc5d748c171bc1f7e4348d1e51549a25ae1a74",
+        "split": "validation",
+        "domain": "code",
+        "source_index": 1,
+        "document_token_offset": 0,
+        "length": 504,
+        "provenance": {
+          "repo_name": "leongold/lago",
+          "path": "lago/dirlock.py",
+          "license": "gpl-2.0"
+        },
+        "sample_pair_start": 379,
+        "source_sequence_id": 9243,
+        "native_untruncated_tokens": 504,
+        "text_sha256": "8993b7b473fae88114bf9348961992412b660196b85b855fda1ee5a39ac11111"
+      },
+      {
+        "sequence_id": 11,
+        "document_sha256": "1a28256fed779d0276cf39232185f5288e2f3ee8b28eb2b4d8aa53f1cd3f96b9",
+        "split": "validation",
+        "domain": "code",
+        "source_index": 1,
+        "document_token_offset": 0,
+        "length": 512,
+        "provenance": {
+          "repo_name": "sharad1126/owtf",
+          "path": "framework/db/resource_manager.py",
+          "license": "bsd-3-clause"
+        },
+        "sample_pair_start": 12,
+        "source_sequence_id": 1735,
+        "native_untruncated_tokens": 512,
+        "text_sha256": "b616504a7d58aaec2aedabbf5ca0fdace9535a30bc9ba49fbede1ff62686496d"
+      },
+      {
+        "sequence_id": 12,
+        "document_sha256": "452aa8f90a876eb9441e86f587cfdaf9511ec2feaa9ca41bd478003dfc6d5a95",
+        "split": "validation",
+        "domain": "code",
+        "source_index": 1,
+        "document_token_offset": 0,
+        "length": 510,
+        "provenance": {
+          "repo_name": "tchernomax/ansible",
+          "path": "lib/ansible/modules/cloud/azure/azure_rm_managed_disk_facts.py",
+          "license": "gpl-3.0"
+        },
+        "sample_pair_start": null,
+        "source_sequence_id": 8406,
+        "native_untruncated_tokens": 510,
+        "text_sha256": "416133a2ef0429b2cfe318078055f32a5e68b194621f5c80c4c91ae875b4c1af"
+      },
+      {
+        "sequence_id": 13,
+        "document_sha256": "8bd2f02383602aefe59815c497321b26a20d31fa3e088fbc885858f7926e4137",
+        "split": "validation",
+        "domain": "code",
+        "source_index": 1,
+        "document_token_offset": 0,
+        "length": 512,
+        "provenance": {
+          "repo_name": "aaltay/beam",
+          "path": "sdks/python/apache_beam/examples/streaming_wordcount.py",
+          "license": "apache-2.0"
+        },
+        "sample_pair_start": null,
+        "source_sequence_id": 6108,
+        "native_untruncated_tokens": 512,
+        "text_sha256": "ce41f805203f375f10d68ec0a3ed63eb34c5610976287cc6e425877c1b744830"
+      },
+      {
+        "sequence_id": 14,
+        "document_sha256": "84fd82b7a015529ae64436d715995bc2d9a3676307998139e54f53f052b86bb0",
+        "split": "validation",
+        "domain": "code",
+        "source_index": 1,
+        "document_token_offset": 0,
+        "length": 398,
+        "provenance": {
+          "repo_name": "ant9000/yowsup",
+          "path": "yowsup/layers/protocol_receipts/protocolentities/receipt_incoming.py",
+          "license": "gpl-3.0"
+        },
+        "sample_pair_start": 349,
+        "source_sequence_id": 8550,
+        "native_untruncated_tokens": 398,
+        "text_sha256": "df1447d6bc27e84dceb96fbaea3b2291d461efeb2a6952306464f772ceb68178"
+      },
+      {
+        "sequence_id": 15,
+        "document_sha256": "0c3b262eb2dfee9a064b9013df25f33b6efed51d395599186d93b8ddda004444",
+        "split": "validation",
+        "domain": "code",
+        "source_index": 1,
+        "document_token_offset": 0,
+        "length": 456,
+        "provenance": {
+          "repo_name": "awslabs/aws-big-data-blog",
+          "path": "aws-blog-firehose-lambda-elasticsearch-near-real-time-discovery-platform/lambda-s3-twitter-to-es-python/twitter_to_es.py",
+          "license": "apache-2.0"
+        },
+        "sample_pair_start": 104,
+        "source_sequence_id": 4049,
+        "native_untruncated_tokens": 456,
+        "text_sha256": "0c3b262eb2dfee9a064b9013df25f33b6efed51d395599186d93b8ddda004444"
+      },
+      {
+        "sequence_id": 16,
+        "document_sha256": "6cee52f411886d6c39b9238861b02f656e68800c8b51973341b7fbd621c62492",
+        "split": "validation",
+        "domain": "conversation",
+        "source_index": 2,
+        "document_token_offset": 0,
+        "length": 512,
+        "provenance": {
+          "prompt_id": "691ff403df78367764fc6790418c9c0b88d970cba330fc31a5231ab8bd136907"
+        },
+        "sample_pair_start": null,
+        "source_sequence_id": 889,
+        "native_untruncated_tokens": 512,
+        "text_sha256": "245cba4dbac1cbda690e2376c34a45125f57dccfc51e7e9533ae3630b91eca5c"
+      },
+      {
+        "sequence_id": 17,
+        "document_sha256": "a36e5c8c6617ba5af2d9276d6d624a59d0ca807395ed7a220a47998e6dc6e455",
+        "split": "validation",
+        "domain": "conversation",
+        "source_index": 2,
+        "document_token_offset": 0,
+        "length": 512,
+        "provenance": {
+          "prompt_id": "0f3188a00d2678f51e579eab16d9e8c8514ffc337fff30020f94144d01f3a36b"
+        },
+        "sample_pair_start": 9,
+        "source_sequence_id": 9359,
+        "native_untruncated_tokens": 512,
+        "text_sha256": "493e00face72c0279c9743c25ec0392cf398ec15c922ddbcf19216ef424637a7"
+      },
+      {
+        "sequence_id": 18,
+        "document_sha256": "9e401140e737c180664a341cf12c9828faccc3c721a61ba1f74048352db939e2",
+        "split": "validation",
+        "domain": "conversation",
+        "source_index": 2,
+        "document_token_offset": 0,
+        "length": 512,
+        "provenance": {
+          "prompt_id": "da6915752064369023430824a5be221c784c364dd4b6e3b6f415f5e9e8922c32"
+        },
+        "sample_pair_start": 286,
+        "source_sequence_id": 6740,
+        "native_untruncated_tokens": 512,
+        "text_sha256": "38ae4e0f4849bf2a365b7b69b9b8ccf565869b903952a2737fced8da50ad8e1e"
+      },
+      {
+        "sequence_id": 19,
+        "document_sha256": "28153f2c0acc4acac980a1d088bea0f9c15df09345b738be858a61e11f52d72a",
+        "split": "validation",
+        "domain": "conversation",
+        "source_index": 2,
+        "document_token_offset": 0,
+        "length": 512,
+        "provenance": {
+          "prompt_id": "a2e5944cb8a319c1b0a33aefeea213302068247584958cf1ac1c95da48de49aa"
+        },
+        "sample_pair_start": 202,
+        "source_sequence_id": 5781,
+        "native_untruncated_tokens": 513,
+        "text_sha256": "6fa7b5e5d9a878de1f4f4e1f7e061ccb486c8c5a4470ef1c74f79cdae8511611"
+      },
+      {
+        "sequence_id": 20,
+        "document_sha256": "dccaf064b829fe4385bb4e571e11e87ab538cd2f2b13364b74437e45e03eaaf0",
+        "split": "validation",
+        "domain": "conversation",
+        "source_index": 2,
+        "document_token_offset": 0,
+        "length": 510,
+        "provenance": {
+          "prompt_id": "dd1d8696312f20a1e3ae5b5f14dbc147e7c82815463c4692f75cbb2753bda276"
+        },
+        "sample_pair_start": 367,
+        "source_sequence_id": 5350,
+        "native_untruncated_tokens": 510,
+        "text_sha256": "ab630e22007e110114000babefa99353d92acc3b7f133c180bddc61e4897fff7"
+      },
+      {
+        "sequence_id": 21,
+        "document_sha256": "2327939a9645644ca60c8cc432e5d486094d064d5fe7e05031947edddcb9800c",
+        "split": "validation",
+        "domain": "conversation",
+        "source_index": 2,
+        "document_token_offset": 0,
+        "length": 512,
+        "provenance": {
+          "prompt_id": "bec51a453f3fee05fada80c861cbb5a8aaa81f90c4ccabffc59d7188f2f18b0a"
+        },
+        "sample_pair_start": 123,
+        "source_sequence_id": 6187,
+        "native_untruncated_tokens": 512,
+        "text_sha256": "77703665fe3abd2cd1a5ec57550c67a99c93cc8ff24c6e54355aa556e695c1a9"
+      },
+      {
+        "sequence_id": 22,
+        "document_sha256": "1a1b4694b08bde4783e68952252f09bd77fdd866fccf357b788dba689216e21d",
+        "split": "validation",
+        "domain": "conversation",
+        "source_index": 2,
+        "document_token_offset": 0,
+        "length": 508,
+        "provenance": {
+          "prompt_id": "337ff84729e935fd4d5bee8de1e925d75be9ca5024dd6e75b214f3e2cc4a36f1"
+        },
+        "sample_pair_start": 324,
+        "source_sequence_id": 229,
+        "native_untruncated_tokens": 508,
+        "text_sha256": "86e1ba189d3a8dd2bb4c6ae5ca8c5a6318cf40836c395cde3f0322bc166e0661"
+      },
+      {
+        "sequence_id": 23,
+        "document_sha256": "6710f62657be21608701e971a1a443ef1eeedc35bfe382145e011facc7cd4592",
+        "split": "validation",
+        "domain": "conversation",
+        "source_index": 2,
+        "document_token_offset": 0,
+        "length": 508,
+        "provenance": {
+          "prompt_id": "03fd9e39d186507c0af048d809d004275f0fe3208204aa2f294e9fa373b91dc1"
+        },
+        "sample_pair_start": 292,
+        "source_sequence_id": 8374,
+        "native_untruncated_tokens": 508,
+        "text_sha256": "238d856180d920b4c9ae2cdfe4aac01e7af470c821051ea0323232cca5dfbfdb"
+      }
+    ],
+    "base_offsets": [
+      0.5478639602661133,
+      0.3707888424396515,
+      0.3623329997062683,
+      0.3083954155445099,
+      0.3231590688228607,
+      0.32298576831817627,
+      0.3467249572277069,
+      0.3432178497314453,
+      0.33446455001831055,
+      0.3135710656642914,
+      0.3089464604854584,
+      0.30628037452697754,
+      0.30583515763282776,
+      0.3088303804397583,
+      0.3031961917877197,
+      0.3252067267894745,
+      0.3438509404659271,
+      0.3333318829536438,
+      0.3123985528945923,
+      0.35160771012306213,
+      0.3239274024963379,
+      0.31971463561058044,
+      0.3444426655769348,
+      0.304704487323761,
+      0.2925703525543213,
+      0.2734226584434509,
+      0.27161523699760437,
+      0.28211545944213867,
+      0.29327481985092163,
+      0.2863103747367859,
+      0.2759581208229065,
+      0.23461253941059113,
+      0.17963826656341553,
+      0.18725094199180603
+    ],
+    "execution": "exact sequential language-token history; independent documents batched",
+    "batch_size": 16,
+    "drop_previous": false,
+    "closed_loop": false,
+    "tolerance": 0.0005,
+    "max_evaluations": 20
+  },
+  "measurements": {
+    "0.0": 0.4502238917954345,
+    "0.0625": 0.3831189499552941,
+    "0.03125": 0.4162403140949199,
+    "0.046875": 0.40030676146726324
+  }
+}

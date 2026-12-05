@@ -1,0 +1,71 @@
+{
+  "overall": {
+    "tokens": 34000.0,
+    "windows": 63,
+    "dense_nll": 1.410948798949648,
+    "student_nll": 1.9751213342203418,
+    "dense_perplexity": 4.099843486468934,
+    "student_perplexity": 7.207494116447511,
+    "relative_ppl_increase": 0.757992503917533,
+    "teacher_kl_nats": 0.5665218641466058,
+    "top1_agreement": 0.721764705882353,
+    "routed_kept": 0.400390625,
+    "previous_token_active_reuse": 0.7494050399700449,
+    "relative_ppl_increase_ci95": [
+      0.6955398588220899,
+      0.8295198715318052
+    ],
+    "teacher_kl_nats_ci95": [
+      0.5332037561390869,
+      0.6044146297035785
+    ],
+    "method": "paired document bootstrap within domains; random-mask seeds averaged first"
+  },
+  "domains": {
+    "code": {
+      "tokens": 9942.0,
+      "windows": 15,
+      "dense_nll": 0.8055885279603563,
+      "student_nll": 1.4047076014904232,
+      "dense_perplexity": 2.238013244681245,
+      "student_perplexity": 4.074335237528087,
+      "relative_ppl_increase": 0.8205143545110629,
+      "teacher_kl_nats": 0.5887363315923021,
+      "top1_agreement": 0.7700663850331925
+    },
+    "conversation": {
+      "tokens": 13422.0,
+      "windows": 24,
+      "dense_nll": 1.2891628616832154,
+      "student_nll": 1.827148447251552,
+      "dense_perplexity": 3.6297466835045857,
+      "student_perplexity": 6.2161357227831475,
+      "relative_ppl_increase": 0.7125535925227038,
+      "teacher_kl_nats": 0.5333190483912708,
+      "top1_agreement": 0.7323051706154076
+    },
+    "web": {
+      "tokens": 10636.0,
+      "windows": 24,
+      "dense_nll": 2.130495871548896,
+      "student_nll": 2.695048507941285,
+      "dense_perplexity": 8.419040539210576,
+      "student_perplexity": 14.806236955941229,
+      "relative_ppl_increase": 0.7586608458509165,
+      "teacher_kl_nats": 0.5876568733345519,
+      "top1_agreement": 0.6633132756675442
+    }
+  },
+  "method": "neuro",
+  "budget_nominal": 40,
+  "prefix": 20,
+  "prompt_tokens": 0,
+  "seconds": 1193.3581376075745,
+  "accounting": "all three MLP projections eligible; dense masked quality harness; attention always dense",
+  "backbone_parameters": 7241732096,
+  "predictor_parameters": 206726656,
+  "predictor_parameter_share": 0.028546576048316716,
+  "predictor_stored_weight_bytes": 413453312,
+  "predictor_weight_bytes_share": 0.028546576048316716,
+  "elapsed_is_quality_evaluation_not_decode_speed_benchmark": true
+}

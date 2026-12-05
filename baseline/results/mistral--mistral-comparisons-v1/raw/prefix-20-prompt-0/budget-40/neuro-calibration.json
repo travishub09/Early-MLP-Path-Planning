@@ -1,0 +1,12 @@
+{
+  "kind": "neuro",
+  "cap": 5740,
+  "target": 0.4,
+  "validation_retention": 0.400390625,
+  "native_release": false,
+  "adaptation": "validation-calibrated active-index cap; unchanged predictor and centroid bank",
+  "split": "validation",
+  "documents": 24,
+  "prefix": 20,
+  "prompt_tokens": 0
+}

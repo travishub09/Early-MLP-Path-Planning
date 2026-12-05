@@ -1,0 +1,278 @@
+{
+  "overall": {
+    "tokens": 28857.0,
+    "windows": 63,
+    "dense_nll": 1.7738305577069604,
+    "student_nll": 2.101731569426981,
+    "dense_perplexity": 5.893385131043404,
+    "student_perplexity": 8.180322452240123,
+    "relative_ppl_increase": 0.38805156465174434,
+    "teacher_kl_nats": 0.3365677107752429,
+    "top1_agreement": 0.7617215926811519,
+    "relative_ppl_increase_ci95": [
+      0.35023770798947634,
+      0.4293720878929054
+    ],
+    "teacher_kl_nats_ci95": [
+      0.30894345318408345,
+      0.36614069978315805
+    ],
+    "method": "paired document bootstrap within domains; random-mask seeds averaged first",
+    "routed_kept": 0.4033129587112052
+  },
+  "domains": {
+    "web": {
+      "tokens": 9578.0,
+      "windows": 24,
+      "dense_nll": 2.6228023976702186,
+      "student_nll": 2.9034364946873787,
+      "dense_perplexity": 13.774270531560871,
+      "student_perplexity": 18.236708160232315,
+      "relative_ppl_increase": 0.3239690710623621,
+      "teacher_kl_nats": 0.2971275815081618,
+      "top1_agreement": 0.7285445813322197,
+      "routed_kept": 0.41879053951869033
+    },
+    "code": {
+      "tokens": 7515.0,
+      "windows": 15,
+      "dense_nll": 1.0438476198469662,
+      "student_nll": 1.5086745807758908,
+      "dense_perplexity": 2.8401237348891395,
+      "student_perplexity": 4.5207349526767455,
+      "relative_ppl_increase": 0.591738732063801,
+      "teacher_kl_nats": 0.46093101281590326,
+      "top1_agreement": 0.7957418496340652,
+      "routed_kept": 0.36509765924881005
+    },
+    "conversation": {
+      "tokens": 11764.0,
+      "windows": 24,
+      "dense_nll": 1.5489384712440029,
+      "student_nll": 1.8278530838411988,
+      "dense_perplexity": 4.706471475114159,
+      "student_perplexity": 6.220517383017397,
+      "relative_ppl_increase": 0.321694482991956,
+      "teacher_kl_nats": 0.28923409493747854,
+      "top1_agreement": 0.7670010200612036,
+      "routed_kept": 0.41512388241792103
+    }
+  },
+  "per_layer_oracle_accuracy": [
+    {
+      "layer_one_based": 3,
+      "recall": 0.7242347883433963,
+      "precision": 0.6298583264641384,
+      "iou": 0.5080200325698319,
+      "reference": "dense full-model magnitude top-k, not a global optimum"
+    },
+    {
+      "layer_one_based": 4,
+      "recall": 0.7083984005415103,
+      "precision": 0.6229821032237288,
+      "iou": 0.4958306635852119,
+      "reference": "dense full-model magnitude top-k, not a global optimum"
+    },
+    {
+      "layer_one_based": 5,
+      "recall": 0.6779805997718387,
+      "precision": 0.5714020659634306,
+      "iou": 0.4494281764542828,
+      "reference": "dense full-model magnitude top-k, not a global optimum"
+    },
+    {
+      "layer_one_based": 6,
+      "recall": 0.5287630825585821,
+      "precision": 0.5150934368432352,
+      "iou": 0.35303236190202697,
+      "reference": "dense full-model magnitude top-k, not a global optimum"
+    },
+    {
+      "layer_one_based": 7,
+      "recall": 0.53426352266541,
+      "precision": 0.5114576150806837,
+      "iou": 0.35374041441908355,
+      "reference": "dense full-model magnitude top-k, not a global optimum"
+    },
+    {
+      "layer_one_based": 8,
+      "recall": 0.5396904964980794,
+      "precision": 0.5209126935921982,
+      "iou": 0.3606695160113561,
+      "reference": "dense full-model magnitude top-k, not a global optimum"
+    },
+    {
+      "layer_one_based": 9,
+      "recall": 0.515757507778106,
+      "precision": 0.5181925570838898,
+      "iou": 0.3485923546825968,
+      "reference": "dense full-model magnitude top-k, not a global optimum"
+    },
+    {
+      "layer_one_based": 10,
+      "recall": 0.5005523998376664,
+      "precision": 0.5620711072346946,
+      "iou": 0.360110273291584,
+      "reference": "dense full-model magnitude top-k, not a global optimum"
+    },
+    {
+      "layer_one_based": 11,
+      "recall": 0.5269229434229611,
+      "precision": 0.6199870876495458,
+      "iou": 0.39828775818232864,
+      "reference": "dense full-model magnitude top-k, not a global optimum"
+    },
+    {
+      "layer_one_based": 12,
+      "recall": 0.5208802824556193,
+      "precision": 0.5924310330432098,
+      "iou": 0.38346688155969794,
+      "reference": "dense full-model magnitude top-k, not a global optimum"
+    },
+    {
+      "layer_one_based": 13,
+      "recall": 0.5248351252421631,
+      "precision": 0.6086620015490078,
+      "iou": 0.3924172049423913,
+      "reference": "dense full-model magnitude top-k, not a global optimum"
+    },
+    {
+      "layer_one_based": 14,
+      "recall": 0.5332728346813147,
+      "precision": 0.6078692977207732,
+      "iou": 0.396777657023397,
+      "reference": "dense full-model magnitude top-k, not a global optimum"
+    },
+    {
+      "layer_one_based": 15,
+      "recall": 0.5432290162994184,
+      "precision": 0.6165985279698734,
+      "iou": 0.40606745134837463,
+      "reference": "dense full-model magnitude top-k, not a global optimum"
+    },
+    {
+      "layer_one_based": 16,
+      "recall": 0.5820512686036668,
+      "precision": 0.6427773351454635,
+      "iou": 0.4397904048627715,
+      "reference": "dense full-model magnitude top-k, not a global optimum"
+    },
+    {
+      "layer_one_based": 17,
+      "recall": 0.6316753330365358,
+      "precision": 0.6824737230779617,
+      "iou": 0.48819790933419505,
+      "reference": "dense full-model magnitude top-k, not a global optimum"
+    },
+    {
+      "layer_one_based": 18,
+      "recall": 0.6103425795383441,
+      "precision": 0.6601971518925763,
+      "iou": 0.46444161483813223,
+      "reference": "dense full-model magnitude top-k, not a global optimum"
+    },
+    {
+      "layer_one_based": 19,
+      "recall": 0.6426788073385519,
+      "precision": 0.6601791732987938,
+      "iou": 0.48292206373125873,
+      "reference": "dense full-model magnitude top-k, not a global optimum"
+    },
+    {
+      "layer_one_based": 20,
+      "recall": 0.6717203596432824,
+      "precision": 0.6688762179180678,
+      "iou": 0.5040933205435559,
+      "reference": "dense full-model magnitude top-k, not a global optimum"
+    },
+    {
+      "layer_one_based": 21,
+      "recall": 0.7095763845248757,
+      "precision": 0.6572293870337753,
+      "iou": 0.5179118984639124,
+      "reference": "dense full-model magnitude top-k, not a global optimum"
+    },
+    {
+      "layer_one_based": 22,
+      "recall": 0.7224640551697178,
+      "precision": 0.6491436353048162,
+      "iou": 0.5195768723824643,
+      "reference": "dense full-model magnitude top-k, not a global optimum"
+    },
+    {
+      "layer_one_based": 23,
+      "recall": 0.7210413950804185,
+      "precision": 0.6494248563537666,
+      "iou": 0.5190202881239873,
+      "reference": "dense full-model magnitude top-k, not a global optimum"
+    },
+    {
+      "layer_one_based": 24,
+      "recall": 0.7074103630390004,
+      "precision": 0.6493667212156381,
+      "iou": 0.5118837539643288,
+      "reference": "dense full-model magnitude top-k, not a global optimum"
+    },
+    {
+      "layer_one_based": 25,
+      "recall": 0.6927857528606944,
+      "precision": 0.6374297380716853,
+      "iou": 0.4969566242820813,
+      "reference": "dense full-model magnitude top-k, not a global optimum"
+    },
+    {
+      "layer_one_based": 26,
+      "recall": 0.6895815180001676,
+      "precision": 0.6402665002970596,
+      "iou": 0.49701677848901626,
+      "reference": "dense full-model magnitude top-k, not a global optimum"
+    },
+    {
+      "layer_one_based": 27,
+      "recall": 0.7017279278960734,
+      "precision": 0.6678973913916505,
+      "iou": 0.5202129521723521,
+      "reference": "dense full-model magnitude top-k, not a global optimum"
+    },
+    {
+      "layer_one_based": 28,
+      "recall": 0.7855174753723031,
+      "precision": 0.7447099002841016,
+      "iou": 0.6188689755754295,
+      "reference": "dense full-model magnitude top-k, not a global optimum"
+    }
+  ],
+  "offsets": [
+    0.3046875,
+    0.3046875,
+    0.3046875,
+    0.3046875,
+    0.3046875,
+    0.3046875,
+    0.3046875,
+    0.3046875,
+    0.3046875,
+    0.3046875,
+    0.3046875,
+    0.3046875,
+    0.3046875,
+    0.3046875,
+    0.3046875,
+    0.3046875,
+    0.3046875,
+    0.3046875,
+    0.3046875,
+    0.3046875,
+    0.3046875,
+    0.3046875,
+    0.3046875,
+    0.3046875,
+    0.3046875,
+    0.3046875
+  ],
+  "drop_previous": false,
+  "execution": "exact sequential history with independent-document batching",
+  "batch_size": 16,
+  "seconds": 163.49788593297126,
+  "historical_full_sequence_numbers_not_directly_substituted": true
+}

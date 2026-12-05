@@ -1,0 +1,5384 @@
+[
+  {
+    "section": "Table 1",
+    "arm": "Mistral",
+    "metric": "copy_tokens",
+    "value": 10000000,
+    "source": "baseline/configs/mistral-planner-phased.json",
+    "pointer": "/copy_tokens",
+    "multiplier": 1
+  },
+  {
+    "section": "Table 1",
+    "arm": "Mistral",
+    "metric": "scheduled_tokens",
+    "value": 2000000,
+    "source": "baseline/configs/mistral-planner-phased.json",
+    "pointer": "/scheduled_tokens",
+    "multiplier": 1
+  },
+  {
+    "section": "Table 1",
+    "arm": "Qwen",
+    "metric": "copy_tokens",
+    "value": 10000000,
+    "source": "baseline/configs/planner-pilot.json",
+    "pointer": "/copy_tokens",
+    "multiplier": 1
+  },
+  {
+    "section": "Table 1",
+    "arm": "Qwen",
+    "metric": "scheduled_tokens",
+    "value": 1000000,
+    "source": "baseline/configs/planner-pilot.json",
+    "pointer": "/scheduled_tokens",
+    "multiplier": 1
+  },
+  {
+    "section": "Table 1",
+    "arm": "Qwen",
+    "metric": "e2e_tokens_per_budget",
+    "value": 2000000,
+    "source": "baseline/configs/planner-pilot.json",
+    "pointer": "/e2e_tokens_per_budget",
+    "multiplier": 1
+  },
+  {
+    "section": "Table 1",
+    "arm": "SmolLM3",
+    "metric": "copy_tokens",
+    "value": 10000000,
+    "source": "baseline/configs/smollm3-planner.json",
+    "pointer": "/copy_tokens",
+    "multiplier": 1
+  },
+  {
+    "section": "Table 1",
+    "arm": "SmolLM3",
+    "metric": "scheduled_tokens",
+    "value": 1000000,
+    "source": "baseline/configs/smollm3-planner.json",
+    "pointer": "/scheduled_tokens",
+    "multiplier": 1
+  },
+  {
+    "section": "Table 1",
+    "arm": "SmolLM3",
+    "metric": "e2e_tokens_per_budget",
+    "value": 2000000,
+    "source": "baseline/configs/smollm3-planner.json",
+    "pointer": "/e2e_tokens_per_budget",
+    "multiplier": 1
+  },
+  {
+    "section": "Table 1",
+    "arm": "Mistral NT-50",
+    "metric": "cumulative E2E tokens",
+    "value": 25000000,
+    "source": "baseline/results/mistral--mistral-phased-v1/raw/budget-50/evaluation.json",
+    "pointer": "/lineage_e2e_tokens",
+    "multiplier": 1
+  },
+  {
+    "section": "Table 1",
+    "arm": "Mistral NT-40",
+    "metric": "cumulative E2E tokens",
+    "value": 40000000,
+    "source": "baseline/results/mistral--mistral-phased-v1/raw/budget-40/evaluation.json",
+    "pointer": "/lineage_e2e_tokens",
+    "multiplier": 1
+  },
+  {
+    "section": "Table 1",
+    "arm": "Mistral NT-30",
+    "metric": "cumulative E2E tokens",
+    "value": 50000000,
+    "source": "baseline/results/mistral--mistral-lower-v1/raw/budget-30/evaluation.json",
+    "pointer": "/lineage_e2e_tokens",
+    "multiplier": 1
+  },
+  {
+    "section": "Table 1",
+    "arm": "Mistral NT-20",
+    "metric": "cumulative E2E tokens",
+    "value": 60000000,
+    "source": "baseline/results/mistral--mistral-lower-v1/raw/budget-20/evaluation.json",
+    "pointer": "/lineage_e2e_tokens",
+    "multiplier": 1
+  },
+  {
+    "section": "Section 3",
+    "arm": "Mistral",
+    "metric": "Planner parameters",
+    "value": 337038080,
+    "source": "baseline/results/mistral--mistral-comparisons-v1/raw/prefix-2-prompt-64/budget-50/documents/planner.json",
+    "pointer": "/predictor_parameters",
+    "multiplier": 1
+  },
+  {
+    "section": "Section 3",
+    "arm": "Qwen",
+    "metric": "Planner parameters",
+    "value": 126527232,
+    "source": "baseline/results/planner--planner-v1/raw/autoregressive/budget-50/training.json",
+    "pointer": "/accounting/parameters",
+    "multiplier": 1
+  },
+  {
+    "section": "Section 3",
+    "arm": "SmolLM3",
+    "metric": "Planner parameters",
+    "value": 292746496,
+    "source": "baseline/results/smollm3--planner-v1/raw/autoregressive/budget-50/training.json",
+    "pointer": "/accounting/parameters",
+    "multiplier": 1
+  },
+  {
+    "section": "Calibration analysis",
+    "arm": "mistral gsm8k",
+    "metric": "Confirmation retention",
+    "value": 50.52040545752669,
+    "source": "baseline/results/mistral--nt50-gsm8k-matched-v2/confirmation.json",
+    "pointer": "/retention",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 8 / Figure 4",
+    "arm": "mistral gsm8k calibrated",
+    "metric": "Paired delta CI",
+    "value": -6.823351023502654,
+    "source": "baseline/results/mistral--nt50-gsm8k-matched-v2/summary.json",
+    "pointer": "/paired/dense/ci95/0",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 8 / Figure 4",
+    "arm": "mistral gsm8k calibrated",
+    "metric": "Paired delta CI",
+    "value": -2.0451099317665,
+    "source": "baseline/results/mistral--nt50-gsm8k-matched-v2/summary.json",
+    "pointer": "/paired/dense/ci95/1",
+    "multiplier": 100
+  },
+  {
+    "section": "Calibration analysis",
+    "arm": "mistral mmlu",
+    "metric": "Confirmation retention",
+    "value": 50.99233483013354,
+    "source": "baseline/results/mistral--nt50-mmlu-matched-v2/confirmation.json",
+    "pointer": "/retention",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 8 / Figure 4",
+    "arm": "mistral mmlu calibrated",
+    "metric": "Paired delta CI",
+    "value": -1.986896453496653,
+    "source": "baseline/results/mistral--nt50-mmlu-matched-v2/summary.json",
+    "pointer": "/paired/dense/ci95/0",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 8 / Figure 4",
+    "arm": "mistral mmlu calibrated",
+    "metric": "Paired delta CI",
+    "value": -0.9825879504344119,
+    "source": "baseline/results/mistral--nt50-mmlu-matched-v2/summary.json",
+    "pointer": "/paired/dense/ci95/1",
+    "multiplier": 100
+  },
+  {
+    "section": "Calibration analysis",
+    "arm": "qwen gsm8k",
+    "metric": "Confirmation retention",
+    "value": 50.136094210577795,
+    "source": "baseline/results/qwen--nt50-gsm8k-math-calibration-v1/confirmation.json",
+    "pointer": "/retention",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 8 / Figure 4",
+    "arm": "qwen gsm8k calibrated",
+    "metric": "Paired delta CI",
+    "value": -21.00075815011372,
+    "source": "baseline/results/qwen--nt50-gsm8k-math-calibration-v1/summary.json",
+    "pointer": "/comparisons/dense/paired_delta/ci95/0",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 8 / Figure 4",
+    "arm": "qwen gsm8k calibrated",
+    "metric": "Paired delta CI",
+    "value": -15.769522365428355,
+    "source": "baseline/results/qwen--nt50-gsm8k-math-calibration-v1/summary.json",
+    "pointer": "/comparisons/dense/paired_delta/ci95/1",
+    "multiplier": 100
+  },
+  {
+    "section": "Calibration analysis",
+    "arm": "smollm3 gsm8k",
+    "metric": "Confirmation retention",
+    "value": 47.4952212266519,
+    "source": "baseline/results/smollm3--nt50-gsm8k-matched-v2/confirmation.json",
+    "pointer": "/retention",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 8 / Figure 4",
+    "arm": "smollm3 gsm8k calibrated",
+    "metric": "Paired delta CI",
+    "value": -37.6800606520091,
+    "source": "baseline/results/smollm3--nt50-gsm8k-matched-v2/summary.json",
+    "pointer": "/paired/dense/ci95/0",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 8 / Figure 4",
+    "arm": "smollm3 gsm8k calibrated",
+    "metric": "Paired delta CI",
+    "value": -31.91811978771797,
+    "source": "baseline/results/smollm3--nt50-gsm8k-matched-v2/summary.json",
+    "pointer": "/paired/dense/ci95/1",
+    "multiplier": 100
+  },
+  {
+    "section": "Calibration analysis",
+    "arm": "smollm3 mmlu",
+    "metric": "Confirmation retention",
+    "value": 50.739690583003195,
+    "source": "baseline/results/smollm3--nt50-mmlu-matched-v2/confirmation.json",
+    "pointer": "/retention",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 8 / Figure 4",
+    "arm": "smollm3 mmlu calibrated",
+    "metric": "Paired delta CI",
+    "value": -3.774569149693775,
+    "source": "baseline/results/smollm3--nt50-mmlu-matched-v2/summary.json",
+    "pointer": "/paired/dense/ci95/0",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 8 / Figure 4",
+    "arm": "smollm3 mmlu calibrated",
+    "metric": "Paired delta CI",
+    "value": -2.5993448226748326,
+    "source": "baseline/results/smollm3--nt50-mmlu-matched-v2/summary.json",
+    "pointer": "/paired/dense/ci95/1",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 8 / Figure 4",
+    "arm": "qwen gsm8k original",
+    "metric": "Paired delta CI",
+    "value": -43.36808188021229,
+    "source": "baseline/results/qwen--nt50-reasoning-v1/summary.json",
+    "pointer": "/gsm8k/50/metrics/paired/ci95/0",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 8 / Figure 4",
+    "arm": "qwen gsm8k original",
+    "metric": "Paired delta CI",
+    "value": -37.6781652767248,
+    "source": "baseline/results/qwen--nt50-reasoning-v1/summary.json",
+    "pointer": "/gsm8k/50/metrics/paired/ci95/1",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 8 / Figure 4",
+    "arm": "qwen mmlu original",
+    "metric": "Paired delta CI",
+    "value": -2.0367469021506905,
+    "source": "baseline/results/qwen--nt50-reasoning-v1/summary.json",
+    "pointer": "/mmlu/50/metrics/paired/ci95/0",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 8 / Figure 4",
+    "arm": "qwen mmlu original",
+    "metric": "Paired delta CI",
+    "value": -0.897308075772682,
+    "source": "baseline/results/qwen--nt50-reasoning-v1/summary.json",
+    "pointer": "/mmlu/50/metrics/paired/ci95/1",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 8 / Figure 4",
+    "arm": "mistral gsm8k original",
+    "metric": "Paired delta CI",
+    "value": -17.664897649734648,
+    "source": "baseline/results/mistral--nt50-reasoning-v1/summary.json",
+    "pointer": "/gsm8k/50/metrics/paired/ci95/0",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 8 / Figure 4",
+    "arm": "mistral gsm8k original",
+    "metric": "Paired delta CI",
+    "value": -12.357846853677028,
+    "source": "baseline/results/mistral--nt50-reasoning-v1/summary.json",
+    "pointer": "/gsm8k/50/metrics/paired/ci95/1",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 8 / Figure 4",
+    "arm": "mistral mmlu original",
+    "metric": "Paired delta CI",
+    "value": -4.985400940037032,
+    "source": "baseline/results/mistral--nt50-reasoning-v1/summary.json",
+    "pointer": "/mmlu/50/metrics/paired/ci95/0",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 8 / Figure 4",
+    "arm": "mistral mmlu original",
+    "metric": "Paired delta CI",
+    "value": -3.6177182737501776,
+    "source": "baseline/results/mistral--nt50-reasoning-v1/summary.json",
+    "pointer": "/mmlu/50/metrics/paired/ci95/1",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 7 / Figure 3",
+    "arm": "Mistral-7B-v0.1, Original seed, NT-50",
+    "metric": "dense_perplexity",
+    "value": 4.099843486468934,
+    "source": "baseline/results/mistral--mistral-phased-v1/raw/budget-50/evaluation.json",
+    "pointer": "/overall/dense_perplexity",
+    "multiplier": 1
+  },
+  {
+    "section": "Table 7 / Figure 3",
+    "arm": "Mistral-7B-v0.1, Original seed, NT-50",
+    "metric": "student_perplexity",
+    "value": 4.301871848869323,
+    "source": "baseline/results/mistral--mistral-phased-v1/raw/budget-50/evaluation.json",
+    "pointer": "/overall/student_perplexity",
+    "multiplier": 1
+  },
+  {
+    "section": "Table 7 / Figure 3",
+    "arm": "Mistral-7B-v0.1, Original seed, NT-50",
+    "metric": "tokens",
+    "value": 34000.0,
+    "source": "baseline/results/mistral--mistral-phased-v1/raw/budget-50/evaluation.json",
+    "pointer": "/overall/tokens",
+    "multiplier": 1
+  },
+  {
+    "section": "Table 7 / Figure 3",
+    "arm": "Mistral-7B-v0.1, Original seed, NT-50",
+    "metric": "top1_agreement",
+    "value": 90.49117647058823,
+    "source": "baseline/results/mistral--mistral-phased-v1/raw/budget-50/evaluation.json",
+    "pointer": "/overall/top1_agreement",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 7 / Figure 3",
+    "arm": "Mistral-7B-v0.1, Original seed, NT-50",
+    "metric": "routed_kept",
+    "value": 51.355427423899236,
+    "source": "baseline/results/mistral--mistral-phased-v1/raw/budget-50/evaluation.json",
+    "pointer": "/overall/routed_kept",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 7 / Figure 3",
+    "arm": "Mistral-7B-v0.1, Original seed, NT-50",
+    "metric": "relative_ppl_increase",
+    "value": 4.927709144682205,
+    "source": "baseline/results/mistral--mistral-phased-v1/raw/budget-50/evaluation.json",
+    "pointer": "/overall/relative_ppl_increase",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 7 / Figure 3",
+    "arm": "Mistral-7B-v0.1, Original seed, NT-50",
+    "metric": "relative_ppl_increase_ci95/0",
+    "value": 4.524607296816501,
+    "source": "baseline/results/mistral--mistral-phased-v1/raw/budget-50/evaluation.json",
+    "pointer": "/overall/relative_ppl_increase_ci95/0",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 7 / Figure 3",
+    "arm": "Mistral-7B-v0.1, Original seed, NT-50",
+    "metric": "relative_ppl_increase_ci95/1",
+    "value": 5.338694438948066,
+    "source": "baseline/results/mistral--mistral-phased-v1/raw/budget-50/evaluation.json",
+    "pointer": "/overall/relative_ppl_increase_ci95/1",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 7 / Figure 3",
+    "arm": "Mistral-7B-v0.1, Original seed, NT-40",
+    "metric": "dense_perplexity",
+    "value": 4.099843486468934,
+    "source": "baseline/results/mistral--mistral-phased-v1/raw/budget-40/evaluation.json",
+    "pointer": "/overall/dense_perplexity",
+    "multiplier": 1
+  },
+  {
+    "section": "Table 7 / Figure 3",
+    "arm": "Mistral-7B-v0.1, Original seed, NT-40",
+    "metric": "student_perplexity",
+    "value": 4.4196749959071235,
+    "source": "baseline/results/mistral--mistral-phased-v1/raw/budget-40/evaluation.json",
+    "pointer": "/overall/student_perplexity",
+    "multiplier": 1
+  },
+  {
+    "section": "Table 7 / Figure 3",
+    "arm": "Mistral-7B-v0.1, Original seed, NT-40",
+    "metric": "tokens",
+    "value": 34000.0,
+    "source": "baseline/results/mistral--mistral-phased-v1/raw/budget-40/evaluation.json",
+    "pointer": "/overall/tokens",
+    "multiplier": 1
+  },
+  {
+    "section": "Table 7 / Figure 3",
+    "arm": "Mistral-7B-v0.1, Original seed, NT-40",
+    "metric": "top1_agreement",
+    "value": 88.48529411764706,
+    "source": "baseline/results/mistral--mistral-phased-v1/raw/budget-40/evaluation.json",
+    "pointer": "/overall/top1_agreement",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 7 / Figure 3",
+    "arm": "Mistral-7B-v0.1, Original seed, NT-40",
+    "metric": "routed_kept",
+    "value": 41.49410101540615,
+    "source": "baseline/results/mistral--mistral-phased-v1/raw/budget-40/evaluation.json",
+    "pointer": "/overall/routed_kept",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 7 / Figure 3",
+    "arm": "Mistral-7B-v0.1, Original seed, NT-40",
+    "metric": "relative_ppl_increase",
+    "value": 7.801066321037764,
+    "source": "baseline/results/mistral--mistral-phased-v1/raw/budget-40/evaluation.json",
+    "pointer": "/overall/relative_ppl_increase",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 7 / Figure 3",
+    "arm": "Mistral-7B-v0.1, Original seed, NT-40",
+    "metric": "relative_ppl_increase_ci95/0",
+    "value": 7.251570024882051,
+    "source": "baseline/results/mistral--mistral-phased-v1/raw/budget-40/evaluation.json",
+    "pointer": "/overall/relative_ppl_increase_ci95/0",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 7 / Figure 3",
+    "arm": "Mistral-7B-v0.1, Original seed, NT-40",
+    "metric": "relative_ppl_increase_ci95/1",
+    "value": 8.321872260062214,
+    "source": "baseline/results/mistral--mistral-phased-v1/raw/budget-40/evaluation.json",
+    "pointer": "/overall/relative_ppl_increase_ci95/1",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 7 / Figure 3",
+    "arm": "Mistral-7B-v0.1, Original seed, NT-30",
+    "metric": "dense_perplexity",
+    "value": 4.099843486468934,
+    "source": "baseline/results/mistral--mistral-lower-v1/raw/budget-30/evaluation.json",
+    "pointer": "/overall/dense_perplexity",
+    "multiplier": 1
+  },
+  {
+    "section": "Table 7 / Figure 3",
+    "arm": "Mistral-7B-v0.1, Original seed, NT-30",
+    "metric": "student_perplexity",
+    "value": 4.612474538924252,
+    "source": "baseline/results/mistral--mistral-lower-v1/raw/budget-30/evaluation.json",
+    "pointer": "/overall/student_perplexity",
+    "multiplier": 1
+  },
+  {
+    "section": "Table 7 / Figure 3",
+    "arm": "Mistral-7B-v0.1, Original seed, NT-30",
+    "metric": "tokens",
+    "value": 34000.0,
+    "source": "baseline/results/mistral--mistral-lower-v1/raw/budget-30/evaluation.json",
+    "pointer": "/overall/tokens",
+    "multiplier": 1
+  },
+  {
+    "section": "Table 7 / Figure 3",
+    "arm": "Mistral-7B-v0.1, Original seed, NT-30",
+    "metric": "top1_agreement",
+    "value": 85.56470588235294,
+    "source": "baseline/results/mistral--mistral-lower-v1/raw/budget-30/evaluation.json",
+    "pointer": "/overall/top1_agreement",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 7 / Figure 3",
+    "arm": "Mistral-7B-v0.1, Original seed, NT-30",
+    "metric": "routed_kept",
+    "value": 31.476711651457457,
+    "source": "baseline/results/mistral--mistral-lower-v1/raw/budget-30/evaluation.json",
+    "pointer": "/overall/routed_kept",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 7 / Figure 3",
+    "arm": "Mistral-7B-v0.1, Original seed, NT-30",
+    "metric": "relative_ppl_increase",
+    "value": 12.503673716989377,
+    "source": "baseline/results/mistral--mistral-lower-v1/raw/budget-30/evaluation.json",
+    "pointer": "/overall/relative_ppl_increase",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 7 / Figure 3",
+    "arm": "Mistral-7B-v0.1, Original seed, NT-30",
+    "metric": "relative_ppl_increase_ci95/0",
+    "value": 11.779913623960713,
+    "source": "baseline/results/mistral--mistral-lower-v1/raw/budget-30/evaluation.json",
+    "pointer": "/overall/relative_ppl_increase_ci95/0",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 7 / Figure 3",
+    "arm": "Mistral-7B-v0.1, Original seed, NT-30",
+    "metric": "relative_ppl_increase_ci95/1",
+    "value": 13.237107355767815,
+    "source": "baseline/results/mistral--mistral-lower-v1/raw/budget-30/evaluation.json",
+    "pointer": "/overall/relative_ppl_increase_ci95/1",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 7 / Figure 3",
+    "arm": "Mistral-7B-v0.1, Original seed, NT-20",
+    "metric": "dense_perplexity",
+    "value": 4.099843486468934,
+    "source": "baseline/results/mistral--mistral-lower-v1/raw/budget-20/evaluation.json",
+    "pointer": "/overall/dense_perplexity",
+    "multiplier": 1
+  },
+  {
+    "section": "Table 7 / Figure 3",
+    "arm": "Mistral-7B-v0.1, Original seed, NT-20",
+    "metric": "student_perplexity",
+    "value": 4.973633673808428,
+    "source": "baseline/results/mistral--mistral-lower-v1/raw/budget-20/evaluation.json",
+    "pointer": "/overall/student_perplexity",
+    "multiplier": 1
+  },
+  {
+    "section": "Table 7 / Figure 3",
+    "arm": "Mistral-7B-v0.1, Original seed, NT-20",
+    "metric": "tokens",
+    "value": 34000.0,
+    "source": "baseline/results/mistral--mistral-lower-v1/raw/budget-20/evaluation.json",
+    "pointer": "/overall/tokens",
+    "multiplier": 1
+  },
+  {
+    "section": "Table 7 / Figure 3",
+    "arm": "Mistral-7B-v0.1, Original seed, NT-20",
+    "metric": "top1_agreement",
+    "value": 81.96764705882353,
+    "source": "baseline/results/mistral--mistral-lower-v1/raw/budget-20/evaluation.json",
+    "pointer": "/overall/top1_agreement",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 7 / Figure 3",
+    "arm": "Mistral-7B-v0.1, Original seed, NT-20",
+    "metric": "routed_kept",
+    "value": 21.45558324990152,
+    "source": "baseline/results/mistral--mistral-lower-v1/raw/budget-20/evaluation.json",
+    "pointer": "/overall/routed_kept",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 7 / Figure 3",
+    "arm": "Mistral-7B-v0.1, Original seed, NT-20",
+    "metric": "relative_ppl_increase",
+    "value": 21.312769383107867,
+    "source": "baseline/results/mistral--mistral-lower-v1/raw/budget-20/evaluation.json",
+    "pointer": "/overall/relative_ppl_increase",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 7 / Figure 3",
+    "arm": "Mistral-7B-v0.1, Original seed, NT-20",
+    "metric": "relative_ppl_increase_ci95/0",
+    "value": 20.15569697550369,
+    "source": "baseline/results/mistral--mistral-lower-v1/raw/budget-20/evaluation.json",
+    "pointer": "/overall/relative_ppl_increase_ci95/0",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 7 / Figure 3",
+    "arm": "Mistral-7B-v0.1, Original seed, NT-20",
+    "metric": "relative_ppl_increase_ci95/1",
+    "value": 22.472089816768896,
+    "source": "baseline/results/mistral--mistral-lower-v1/raw/budget-20/evaluation.json",
+    "pointer": "/overall/relative_ppl_increase_ci95/1",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 7 / Figure 3",
+    "arm": "Qwen3-1.7B-Base, Original seed, NT-50",
+    "metric": "dense_perplexity",
+    "value": 5.893385131043404,
+    "source": "baseline/results/planner--planner-v1/raw/autoregressive/budget-50/evaluation.json",
+    "pointer": "/overall/dense_perplexity",
+    "multiplier": 1
+  },
+  {
+    "section": "Table 7 / Figure 3",
+    "arm": "Qwen3-1.7B-Base, Original seed, NT-50",
+    "metric": "student_perplexity",
+    "value": 6.400238566148949,
+    "source": "baseline/results/planner--planner-v1/raw/autoregressive/budget-50/evaluation.json",
+    "pointer": "/overall/student_perplexity",
+    "multiplier": 1
+  },
+  {
+    "section": "Table 7 / Figure 3",
+    "arm": "Qwen3-1.7B-Base, Original seed, NT-50",
+    "metric": "tokens",
+    "value": 28857.0,
+    "source": "baseline/results/planner--planner-v1/raw/autoregressive/budget-50/evaluation.json",
+    "pointer": "/overall/tokens",
+    "multiplier": 1
+  },
+  {
+    "section": "Table 7 / Figure 3",
+    "arm": "Qwen3-1.7B-Base, Original seed, NT-50",
+    "metric": "top1_agreement",
+    "value": 86.5578542468032,
+    "source": "baseline/results/planner--planner-v1/raw/autoregressive/budget-50/evaluation.json",
+    "pointer": "/overall/top1_agreement",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 7 / Figure 3",
+    "arm": "Qwen3-1.7B-Base, Original seed, NT-50",
+    "metric": "routed_kept",
+    "value": 51.618308378029035,
+    "source": "baseline/results/planner--planner-v1/raw/autoregressive/budget-50/evaluation.json",
+    "pointer": "/overall/routed_kept",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 7 / Figure 3",
+    "arm": "Qwen3-1.7B-Base, Original seed, NT-50",
+    "metric": "relative_ppl_increase",
+    "value": 8.600378625107908,
+    "source": "baseline/results/planner--planner-v1/raw/autoregressive/budget-50/evaluation.json",
+    "pointer": "/overall/relative_ppl_increase",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 7 / Figure 3",
+    "arm": "Qwen3-1.7B-Base, Original seed, NT-50",
+    "metric": "relative_ppl_increase_ci95/0",
+    "value": 7.890196276896484,
+    "source": "baseline/results/planner--planner-v1/raw/autoregressive/budget-50/evaluation.json",
+    "pointer": "/overall/relative_ppl_increase_ci95/0",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 7 / Figure 3",
+    "arm": "Qwen3-1.7B-Base, Original seed, NT-50",
+    "metric": "relative_ppl_increase_ci95/1",
+    "value": 9.353217975510772,
+    "source": "baseline/results/planner--planner-v1/raw/autoregressive/budget-50/evaluation.json",
+    "pointer": "/overall/relative_ppl_increase_ci95/1",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 7 / Figure 3",
+    "arm": "Qwen3-1.7B-Base, Original seed, NT-40",
+    "metric": "dense_perplexity",
+    "value": 5.893385131043404,
+    "source": "baseline/results/planner--planner-v1/raw/autoregressive/budget-40/evaluation.json",
+    "pointer": "/overall/dense_perplexity",
+    "multiplier": 1
+  },
+  {
+    "section": "Table 7 / Figure 3",
+    "arm": "Qwen3-1.7B-Base, Original seed, NT-40",
+    "metric": "student_perplexity",
+    "value": 6.818867801787792,
+    "source": "baseline/results/planner--planner-v1/raw/autoregressive/budget-40/evaluation.json",
+    "pointer": "/overall/student_perplexity",
+    "multiplier": 1
+  },
+  {
+    "section": "Table 7 / Figure 3",
+    "arm": "Qwen3-1.7B-Base, Original seed, NT-40",
+    "metric": "tokens",
+    "value": 28857.0,
+    "source": "baseline/results/planner--planner-v1/raw/autoregressive/budget-40/evaluation.json",
+    "pointer": "/overall/tokens",
+    "multiplier": 1
+  },
+  {
+    "section": "Table 7 / Figure 3",
+    "arm": "Qwen3-1.7B-Base, Original seed, NT-40",
+    "metric": "top1_agreement",
+    "value": 82.36129881831098,
+    "source": "baseline/results/planner--planner-v1/raw/autoregressive/budget-40/evaluation.json",
+    "pointer": "/overall/top1_agreement",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 7 / Figure 3",
+    "arm": "Qwen3-1.7B-Base, Original seed, NT-40",
+    "metric": "routed_kept",
+    "value": 41.14275705945675,
+    "source": "baseline/results/planner--planner-v1/raw/autoregressive/budget-40/evaluation.json",
+    "pointer": "/overall/routed_kept",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 7 / Figure 3",
+    "arm": "Qwen3-1.7B-Base, Original seed, NT-40",
+    "metric": "relative_ppl_increase",
+    "value": 15.703753448411298,
+    "source": "baseline/results/planner--planner-v1/raw/autoregressive/budget-40/evaluation.json",
+    "pointer": "/overall/relative_ppl_increase",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 7 / Figure 3",
+    "arm": "Qwen3-1.7B-Base, Original seed, NT-40",
+    "metric": "relative_ppl_increase_ci95/0",
+    "value": 14.725709202400342,
+    "source": "baseline/results/planner--planner-v1/raw/autoregressive/budget-40/evaluation.json",
+    "pointer": "/overall/relative_ppl_increase_ci95/0",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 7 / Figure 3",
+    "arm": "Qwen3-1.7B-Base, Original seed, NT-40",
+    "metric": "relative_ppl_increase_ci95/1",
+    "value": 16.744819716220338,
+    "source": "baseline/results/planner--planner-v1/raw/autoregressive/budget-40/evaluation.json",
+    "pointer": "/overall/relative_ppl_increase_ci95/1",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 7 / Figure 3",
+    "arm": "Qwen3-1.7B-Base, Original seed, NT-30",
+    "metric": "dense_perplexity",
+    "value": 5.893385131043404,
+    "source": "baseline/results/planner--low-retention-checkpoints-v1/runs/qwen-20261113-nt30/raw/autoregressive/budget-30/evaluation.json",
+    "pointer": "/overall/dense_perplexity",
+    "multiplier": 1
+  },
+  {
+    "section": "Table 7 / Figure 3",
+    "arm": "Qwen3-1.7B-Base, Original seed, NT-30",
+    "metric": "student_perplexity",
+    "value": 7.7395365889978684,
+    "source": "baseline/results/planner--low-retention-checkpoints-v1/runs/qwen-20261113-nt30/raw/autoregressive/budget-30/evaluation.json",
+    "pointer": "/overall/student_perplexity",
+    "multiplier": 1
+  },
+  {
+    "section": "Table 7 / Figure 3",
+    "arm": "Qwen3-1.7B-Base, Original seed, NT-30",
+    "metric": "tokens",
+    "value": 28857.0,
+    "source": "baseline/results/planner--low-retention-checkpoints-v1/runs/qwen-20261113-nt30/raw/autoregressive/budget-30/evaluation.json",
+    "pointer": "/overall/tokens",
+    "multiplier": 1
+  },
+  {
+    "section": "Table 7 / Figure 3",
+    "arm": "Qwen3-1.7B-Base, Original seed, NT-30",
+    "metric": "top1_agreement",
+    "value": 76.70929064005267,
+    "source": "baseline/results/planner--low-retention-checkpoints-v1/runs/qwen-20261113-nt30/raw/autoregressive/budget-30/evaluation.json",
+    "pointer": "/overall/top1_agreement",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 7 / Figure 3",
+    "arm": "Qwen3-1.7B-Base, Original seed, NT-30",
+    "metric": "routed_kept",
+    "value": 30.54090047558784,
+    "source": "baseline/results/planner--low-retention-checkpoints-v1/runs/qwen-20261113-nt30/raw/autoregressive/budget-30/evaluation.json",
+    "pointer": "/overall/routed_kept",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 7 / Figure 3",
+    "arm": "Qwen3-1.7B-Base, Original seed, NT-30",
+    "metric": "relative_ppl_increase",
+    "value": 31.32582407061541,
+    "source": "baseline/results/planner--low-retention-checkpoints-v1/runs/qwen-20261113-nt30/raw/autoregressive/budget-30/evaluation.json",
+    "pointer": "/overall/relative_ppl_increase",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 7 / Figure 3",
+    "arm": "Qwen3-1.7B-Base, Original seed, NT-30",
+    "metric": "relative_ppl_increase_ci95/0",
+    "value": 29.38484302883665,
+    "source": "baseline/results/planner--low-retention-checkpoints-v1/runs/qwen-20261113-nt30/raw/autoregressive/budget-30/evaluation.json",
+    "pointer": "/overall/relative_ppl_increase_ci95/0",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 7 / Figure 3",
+    "arm": "Qwen3-1.7B-Base, Original seed, NT-30",
+    "metric": "relative_ppl_increase_ci95/1",
+    "value": 33.420158006289434,
+    "source": "baseline/results/planner--low-retention-checkpoints-v1/runs/qwen-20261113-nt30/raw/autoregressive/budget-30/evaluation.json",
+    "pointer": "/overall/relative_ppl_increase_ci95/1",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 7 / Figure 3",
+    "arm": "Qwen3-1.7B-Base, Original seed, NT-20",
+    "metric": "dense_perplexity",
+    "value": 5.893385131043404,
+    "source": "baseline/results/planner--low-retention-checkpoints-v1/runs/qwen-20261113-nt20/raw/autoregressive/budget-20/evaluation.json",
+    "pointer": "/overall/dense_perplexity",
+    "multiplier": 1
+  },
+  {
+    "section": "Table 7 / Figure 3",
+    "arm": "Qwen3-1.7B-Base, Original seed, NT-20",
+    "metric": "student_perplexity",
+    "value": 9.765426563876112,
+    "source": "baseline/results/planner--low-retention-checkpoints-v1/runs/qwen-20261113-nt20/raw/autoregressive/budget-20/evaluation.json",
+    "pointer": "/overall/student_perplexity",
+    "multiplier": 1
+  },
+  {
+    "section": "Table 7 / Figure 3",
+    "arm": "Qwen3-1.7B-Base, Original seed, NT-20",
+    "metric": "tokens",
+    "value": 28857.0,
+    "source": "baseline/results/planner--low-retention-checkpoints-v1/runs/qwen-20261113-nt20/raw/autoregressive/budget-20/evaluation.json",
+    "pointer": "/overall/tokens",
+    "multiplier": 1
+  },
+  {
+    "section": "Table 7 / Figure 3",
+    "arm": "Qwen3-1.7B-Base, Original seed, NT-20",
+    "metric": "top1_agreement",
+    "value": 68.89143015559483,
+    "source": "baseline/results/planner--low-retention-checkpoints-v1/runs/qwen-20261113-nt20/raw/autoregressive/budget-20/evaluation.json",
+    "pointer": "/overall/top1_agreement",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 7 / Figure 3",
+    "arm": "Qwen3-1.7B-Base, Original seed, NT-20",
+    "metric": "routed_kept",
+    "value": 20.376582740826947,
+    "source": "baseline/results/planner--low-retention-checkpoints-v1/runs/qwen-20261113-nt20/raw/autoregressive/budget-20/evaluation.json",
+    "pointer": "/overall/routed_kept",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 7 / Figure 3",
+    "arm": "Qwen3-1.7B-Base, Original seed, NT-20",
+    "metric": "relative_ppl_increase",
+    "value": 65.7014830481166,
+    "source": "baseline/results/planner--low-retention-checkpoints-v1/runs/qwen-20261113-nt20/raw/autoregressive/budget-20/evaluation.json",
+    "pointer": "/overall/relative_ppl_increase",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 7 / Figure 3",
+    "arm": "Qwen3-1.7B-Base, Original seed, NT-20",
+    "metric": "relative_ppl_increase_ci95/0",
+    "value": 60.542292970577996,
+    "source": "baseline/results/planner--low-retention-checkpoints-v1/runs/qwen-20261113-nt20/raw/autoregressive/budget-20/evaluation.json",
+    "pointer": "/overall/relative_ppl_increase_ci95/0",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 7 / Figure 3",
+    "arm": "Qwen3-1.7B-Base, Original seed, NT-20",
+    "metric": "relative_ppl_increase_ci95/1",
+    "value": 70.85338715418017,
+    "source": "baseline/results/planner--low-retention-checkpoints-v1/runs/qwen-20261113-nt20/raw/autoregressive/budget-20/evaluation.json",
+    "pointer": "/overall/relative_ppl_increase_ci95/1",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 7 / Figure 3",
+    "arm": "Qwen3-1.7B-Base, Second seed, NT-50",
+    "metric": "dense_perplexity",
+    "value": 5.893385131043404,
+    "source": "baseline/results/qwen--planner-seed2-v3/raw/autoregressive/budget-50/evaluation.json",
+    "pointer": "/overall/dense_perplexity",
+    "multiplier": 1
+  },
+  {
+    "section": "Table 7 / Figure 3",
+    "arm": "Qwen3-1.7B-Base, Second seed, NT-50",
+    "metric": "student_perplexity",
+    "value": 6.404353727085209,
+    "source": "baseline/results/qwen--planner-seed2-v3/raw/autoregressive/budget-50/evaluation.json",
+    "pointer": "/overall/student_perplexity",
+    "multiplier": 1
+  },
+  {
+    "section": "Table 7 / Figure 3",
+    "arm": "Qwen3-1.7B-Base, Second seed, NT-50",
+    "metric": "tokens",
+    "value": 28857.0,
+    "source": "baseline/results/qwen--planner-seed2-v3/raw/autoregressive/budget-50/evaluation.json",
+    "pointer": "/overall/tokens",
+    "multiplier": 1
+  },
+  {
+    "section": "Table 7 / Figure 3",
+    "arm": "Qwen3-1.7B-Base, Second seed, NT-50",
+    "metric": "top1_agreement",
+    "value": 86.41923969920643,
+    "source": "baseline/results/qwen--planner-seed2-v3/raw/autoregressive/budget-50/evaluation.json",
+    "pointer": "/overall/top1_agreement",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 7 / Figure 3",
+    "arm": "Qwen3-1.7B-Base, Second seed, NT-50",
+    "metric": "routed_kept",
+    "value": 51.368508010432535,
+    "source": "baseline/results/qwen--planner-seed2-v3/raw/autoregressive/budget-50/evaluation.json",
+    "pointer": "/overall/routed_kept",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 7 / Figure 3",
+    "arm": "Qwen3-1.7B-Base, Second seed, NT-50",
+    "metric": "relative_ppl_increase",
+    "value": 8.67020540283849,
+    "source": "baseline/results/qwen--planner-seed2-v3/raw/autoregressive/budget-50/evaluation.json",
+    "pointer": "/overall/relative_ppl_increase",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 7 / Figure 3",
+    "arm": "Qwen3-1.7B-Base, Second seed, NT-50",
+    "metric": "relative_ppl_increase_ci95/0",
+    "value": 7.928042042044677,
+    "source": "baseline/results/qwen--planner-seed2-v3/raw/autoregressive/budget-50/evaluation.json",
+    "pointer": "/overall/relative_ppl_increase_ci95/0",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 7 / Figure 3",
+    "arm": "Qwen3-1.7B-Base, Second seed, NT-50",
+    "metric": "relative_ppl_increase_ci95/1",
+    "value": 9.407135798304294,
+    "source": "baseline/results/qwen--planner-seed2-v3/raw/autoregressive/budget-50/evaluation.json",
+    "pointer": "/overall/relative_ppl_increase_ci95/1",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 7 / Figure 3",
+    "arm": "Qwen3-1.7B-Base, Second seed, NT-40",
+    "metric": "dense_perplexity",
+    "value": 5.893385131043404,
+    "source": "baseline/results/qwen--planner-seed2-v3/raw/autoregressive/budget-40/evaluation.json",
+    "pointer": "/overall/dense_perplexity",
+    "multiplier": 1
+  },
+  {
+    "section": "Table 7 / Figure 3",
+    "arm": "Qwen3-1.7B-Base, Second seed, NT-40",
+    "metric": "student_perplexity",
+    "value": 6.8007754178231705,
+    "source": "baseline/results/qwen--planner-seed2-v3/raw/autoregressive/budget-40/evaluation.json",
+    "pointer": "/overall/student_perplexity",
+    "multiplier": 1
+  },
+  {
+    "section": "Table 7 / Figure 3",
+    "arm": "Qwen3-1.7B-Base, Second seed, NT-40",
+    "metric": "tokens",
+    "value": 28857.0,
+    "source": "baseline/results/qwen--planner-seed2-v3/raw/autoregressive/budget-40/evaluation.json",
+    "pointer": "/overall/tokens",
+    "multiplier": 1
+  },
+  {
+    "section": "Table 7 / Figure 3",
+    "arm": "Qwen3-1.7B-Base, Second seed, NT-40",
+    "metric": "top1_agreement",
+    "value": 82.53803236649686,
+    "source": "baseline/results/qwen--planner-seed2-v3/raw/autoregressive/budget-40/evaluation.json",
+    "pointer": "/overall/top1_agreement",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 7 / Figure 3",
+    "arm": "Qwen3-1.7B-Base, Second seed, NT-40",
+    "metric": "routed_kept",
+    "value": 41.07657217934668,
+    "source": "baseline/results/qwen--planner-seed2-v3/raw/autoregressive/budget-40/evaluation.json",
+    "pointer": "/overall/routed_kept",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 7 / Figure 3",
+    "arm": "Qwen3-1.7B-Base, Second seed, NT-40",
+    "metric": "relative_ppl_increase",
+    "value": 15.396758681187976,
+    "source": "baseline/results/qwen--planner-seed2-v3/raw/autoregressive/budget-40/evaluation.json",
+    "pointer": "/overall/relative_ppl_increase",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 7 / Figure 3",
+    "arm": "Qwen3-1.7B-Base, Second seed, NT-40",
+    "metric": "relative_ppl_increase_ci95/0",
+    "value": 14.297475374563797,
+    "source": "baseline/results/qwen--planner-seed2-v3/raw/autoregressive/budget-40/evaluation.json",
+    "pointer": "/overall/relative_ppl_increase_ci95/0",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 7 / Figure 3",
+    "arm": "Qwen3-1.7B-Base, Second seed, NT-40",
+    "metric": "relative_ppl_increase_ci95/1",
+    "value": 16.518243722233443,
+    "source": "baseline/results/qwen--planner-seed2-v3/raw/autoregressive/budget-40/evaluation.json",
+    "pointer": "/overall/relative_ppl_increase_ci95/1",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 7 / Figure 3",
+    "arm": "Qwen3-1.7B-Base, Second seed, NT-30",
+    "metric": "dense_perplexity",
+    "value": 5.893385131043404,
+    "source": "baseline/results/planner--low-retention-checkpoints-v1/runs/qwen-20261123-nt30/raw/autoregressive/budget-30/evaluation.json",
+    "pointer": "/overall/dense_perplexity",
+    "multiplier": 1
+  },
+  {
+    "section": "Table 7 / Figure 3",
+    "arm": "Qwen3-1.7B-Base, Second seed, NT-30",
+    "metric": "student_perplexity",
+    "value": 7.698478130003769,
+    "source": "baseline/results/planner--low-retention-checkpoints-v1/runs/qwen-20261123-nt30/raw/autoregressive/budget-30/evaluation.json",
+    "pointer": "/overall/student_perplexity",
+    "multiplier": 1
+  },
+  {
+    "section": "Table 7 / Figure 3",
+    "arm": "Qwen3-1.7B-Base, Second seed, NT-30",
+    "metric": "tokens",
+    "value": 28857.0,
+    "source": "baseline/results/planner--low-retention-checkpoints-v1/runs/qwen-20261123-nt30/raw/autoregressive/budget-30/evaluation.json",
+    "pointer": "/overall/tokens",
+    "multiplier": 1
+  },
+  {
+    "section": "Table 7 / Figure 3",
+    "arm": "Qwen3-1.7B-Base, Second seed, NT-30",
+    "metric": "top1_agreement",
+    "value": 77.14939182867242,
+    "source": "baseline/results/planner--low-retention-checkpoints-v1/runs/qwen-20261123-nt30/raw/autoregressive/budget-30/evaluation.json",
+    "pointer": "/overall/top1_agreement",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 7 / Figure 3",
+    "arm": "Qwen3-1.7B-Base, Second seed, NT-30",
+    "metric": "routed_kept",
+    "value": 30.548124842559194,
+    "source": "baseline/results/planner--low-retention-checkpoints-v1/runs/qwen-20261123-nt30/raw/autoregressive/budget-30/evaluation.json",
+    "pointer": "/overall/routed_kept",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 7 / Figure 3",
+    "arm": "Qwen3-1.7B-Base, Second seed, NT-30",
+    "metric": "relative_ppl_increase",
+    "value": 30.62913688521794,
+    "source": "baseline/results/planner--low-retention-checkpoints-v1/runs/qwen-20261123-nt30/raw/autoregressive/budget-30/evaluation.json",
+    "pointer": "/overall/relative_ppl_increase",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 7 / Figure 3",
+    "arm": "Qwen3-1.7B-Base, Second seed, NT-30",
+    "metric": "relative_ppl_increase_ci95/0",
+    "value": 28.56956387524464,
+    "source": "baseline/results/planner--low-retention-checkpoints-v1/runs/qwen-20261123-nt30/raw/autoregressive/budget-30/evaluation.json",
+    "pointer": "/overall/relative_ppl_increase_ci95/0",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 7 / Figure 3",
+    "arm": "Qwen3-1.7B-Base, Second seed, NT-30",
+    "metric": "relative_ppl_increase_ci95/1",
+    "value": 32.774700790376095,
+    "source": "baseline/results/planner--low-retention-checkpoints-v1/runs/qwen-20261123-nt30/raw/autoregressive/budget-30/evaluation.json",
+    "pointer": "/overall/relative_ppl_increase_ci95/1",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 7 / Figure 3",
+    "arm": "Qwen3-1.7B-Base, Second seed, NT-20",
+    "metric": "dense_perplexity",
+    "value": 5.893385131043404,
+    "source": "baseline/results/planner--low-retention-checkpoints-v1/runs/qwen-20261123-nt20/raw/autoregressive/budget-20/evaluation.json",
+    "pointer": "/overall/dense_perplexity",
+    "multiplier": 1
+  },
+  {
+    "section": "Table 7 / Figure 3",
+    "arm": "Qwen3-1.7B-Base, Second seed, NT-20",
+    "metric": "student_perplexity",
+    "value": 9.975209361213592,
+    "source": "baseline/results/planner--low-retention-checkpoints-v1/runs/qwen-20261123-nt20/raw/autoregressive/budget-20/evaluation.json",
+    "pointer": "/overall/student_perplexity",
+    "multiplier": 1
+  },
+  {
+    "section": "Table 7 / Figure 3",
+    "arm": "Qwen3-1.7B-Base, Second seed, NT-20",
+    "metric": "tokens",
+    "value": 28857.0,
+    "source": "baseline/results/planner--low-retention-checkpoints-v1/runs/qwen-20261123-nt20/raw/autoregressive/budget-20/evaluation.json",
+    "pointer": "/overall/tokens",
+    "multiplier": 1
+  },
+  {
+    "section": "Table 7 / Figure 3",
+    "arm": "Qwen3-1.7B-Base, Second seed, NT-20",
+    "metric": "top1_agreement",
+    "value": 68.15677305333195,
+    "source": "baseline/results/planner--low-retention-checkpoints-v1/runs/qwen-20261123-nt20/raw/autoregressive/budget-20/evaluation.json",
+    "pointer": "/overall/top1_agreement",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 7 / Figure 3",
+    "arm": "Qwen3-1.7B-Base, Second seed, NT-20",
+    "metric": "routed_kept",
+    "value": 20.20092396213885,
+    "source": "baseline/results/planner--low-retention-checkpoints-v1/runs/qwen-20261123-nt20/raw/autoregressive/budget-20/evaluation.json",
+    "pointer": "/overall/routed_kept",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 7 / Figure 3",
+    "arm": "Qwen3-1.7B-Base, Second seed, NT-20",
+    "metric": "relative_ppl_increase",
+    "value": 69.26111461253701,
+    "source": "baseline/results/planner--low-retention-checkpoints-v1/runs/qwen-20261123-nt20/raw/autoregressive/budget-20/evaluation.json",
+    "pointer": "/overall/relative_ppl_increase",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 7 / Figure 3",
+    "arm": "Qwen3-1.7B-Base, Second seed, NT-20",
+    "metric": "relative_ppl_increase_ci95/0",
+    "value": 64.24374700521682,
+    "source": "baseline/results/planner--low-retention-checkpoints-v1/runs/qwen-20261123-nt20/raw/autoregressive/budget-20/evaluation.json",
+    "pointer": "/overall/relative_ppl_increase_ci95/0",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 7 / Figure 3",
+    "arm": "Qwen3-1.7B-Base, Second seed, NT-20",
+    "metric": "relative_ppl_increase_ci95/1",
+    "value": 74.25059059207157,
+    "source": "baseline/results/planner--low-retention-checkpoints-v1/runs/qwen-20261123-nt20/raw/autoregressive/budget-20/evaluation.json",
+    "pointer": "/overall/relative_ppl_increase_ci95/1",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 7 / Figure 3",
+    "arm": "SmolLM3-3B-Base, Original seed, NT-50",
+    "metric": "dense_perplexity",
+    "value": 5.64208310390747,
+    "source": "baseline/results/smollm3--planner-v1/raw/autoregressive/budget-50/evaluation.json",
+    "pointer": "/overall/dense_perplexity",
+    "multiplier": 1
+  },
+  {
+    "section": "Table 7 / Figure 3",
+    "arm": "SmolLM3-3B-Base, Original seed, NT-50",
+    "metric": "student_perplexity",
+    "value": 7.553962253480901,
+    "source": "baseline/results/smollm3--planner-v1/raw/autoregressive/budget-50/evaluation.json",
+    "pointer": "/overall/student_perplexity",
+    "multiplier": 1
+  },
+  {
+    "section": "Table 7 / Figure 3",
+    "arm": "SmolLM3-3B-Base, Original seed, NT-50",
+    "metric": "tokens",
+    "value": 28472.0,
+    "source": "baseline/results/smollm3--planner-v1/raw/autoregressive/budget-50/evaluation.json",
+    "pointer": "/overall/tokens",
+    "multiplier": 1
+  },
+  {
+    "section": "Table 7 / Figure 3",
+    "arm": "SmolLM3-3B-Base, Original seed, NT-50",
+    "metric": "top1_agreement",
+    "value": 76.78772127001967,
+    "source": "baseline/results/smollm3--planner-v1/raw/autoregressive/budget-50/evaluation.json",
+    "pointer": "/overall/top1_agreement",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 7 / Figure 3",
+    "arm": "SmolLM3-3B-Base, Original seed, NT-50",
+    "metric": "routed_kept",
+    "value": 50.35492718876807,
+    "source": "baseline/results/smollm3--planner-v1/raw/autoregressive/budget-50/evaluation.json",
+    "pointer": "/overall/routed_kept",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 7 / Figure 3",
+    "arm": "SmolLM3-3B-Base, Original seed, NT-50",
+    "metric": "relative_ppl_increase",
+    "value": 33.886050849717975,
+    "source": "baseline/results/smollm3--planner-v1/raw/autoregressive/budget-50/evaluation.json",
+    "pointer": "/overall/relative_ppl_increase",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 7 / Figure 3",
+    "arm": "SmolLM3-3B-Base, Original seed, NT-50",
+    "metric": "relative_ppl_increase_ci95/0",
+    "value": 31.47533561629382,
+    "source": "baseline/results/smollm3--planner-v1/raw/autoregressive/budget-50/evaluation.json",
+    "pointer": "/overall/relative_ppl_increase_ci95/0",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 7 / Figure 3",
+    "arm": "SmolLM3-3B-Base, Original seed, NT-50",
+    "metric": "relative_ppl_increase_ci95/1",
+    "value": 36.22865809103143,
+    "source": "baseline/results/smollm3--planner-v1/raw/autoregressive/budget-50/evaluation.json",
+    "pointer": "/overall/relative_ppl_increase_ci95/1",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 7 / Figure 3",
+    "arm": "SmolLM3-3B-Base, Original seed, NT-40",
+    "metric": "dense_perplexity",
+    "value": 5.64208310390747,
+    "source": "baseline/results/smollm3--planner-v1/raw/autoregressive/budget-40/evaluation.json",
+    "pointer": "/overall/dense_perplexity",
+    "multiplier": 1
+  },
+  {
+    "section": "Table 7 / Figure 3",
+    "arm": "SmolLM3-3B-Base, Original seed, NT-40",
+    "metric": "student_perplexity",
+    "value": 8.86992931907088,
+    "source": "baseline/results/smollm3--planner-v1/raw/autoregressive/budget-40/evaluation.json",
+    "pointer": "/overall/student_perplexity",
+    "multiplier": 1
+  },
+  {
+    "section": "Table 7 / Figure 3",
+    "arm": "SmolLM3-3B-Base, Original seed, NT-40",
+    "metric": "tokens",
+    "value": 28472.0,
+    "source": "baseline/results/smollm3--planner-v1/raw/autoregressive/budget-40/evaluation.json",
+    "pointer": "/overall/tokens",
+    "multiplier": 1
+  },
+  {
+    "section": "Table 7 / Figure 3",
+    "arm": "SmolLM3-3B-Base, Original seed, NT-40",
+    "metric": "top1_agreement",
+    "value": 70.8626018544535,
+    "source": "baseline/results/smollm3--planner-v1/raw/autoregressive/budget-40/evaluation.json",
+    "pointer": "/overall/top1_agreement",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 7 / Figure 3",
+    "arm": "SmolLM3-3B-Base, Original seed, NT-40",
+    "metric": "routed_kept",
+    "value": 39.77130112930867,
+    "source": "baseline/results/smollm3--planner-v1/raw/autoregressive/budget-40/evaluation.json",
+    "pointer": "/overall/routed_kept",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 7 / Figure 3",
+    "arm": "SmolLM3-3B-Base, Original seed, NT-40",
+    "metric": "relative_ppl_increase",
+    "value": 57.210185594890305,
+    "source": "baseline/results/smollm3--planner-v1/raw/autoregressive/budget-40/evaluation.json",
+    "pointer": "/overall/relative_ppl_increase",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 7 / Figure 3",
+    "arm": "SmolLM3-3B-Base, Original seed, NT-40",
+    "metric": "relative_ppl_increase_ci95/0",
+    "value": 53.44404126588375,
+    "source": "baseline/results/smollm3--planner-v1/raw/autoregressive/budget-40/evaluation.json",
+    "pointer": "/overall/relative_ppl_increase_ci95/0",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 7 / Figure 3",
+    "arm": "SmolLM3-3B-Base, Original seed, NT-40",
+    "metric": "relative_ppl_increase_ci95/1",
+    "value": 61.16278992338236,
+    "source": "baseline/results/smollm3--planner-v1/raw/autoregressive/budget-40/evaluation.json",
+    "pointer": "/overall/relative_ppl_increase_ci95/1",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 7 / Figure 3",
+    "arm": "SmolLM3-3B-Base, Original seed, NT-30",
+    "metric": "dense_perplexity",
+    "value": 5.64208310390747,
+    "source": "baseline/results/planner--low-retention-checkpoints-v1/runs/smollm3-20261113-nt30/raw/autoregressive/budget-30/evaluation.json",
+    "pointer": "/overall/dense_perplexity",
+    "multiplier": 1
+  },
+  {
+    "section": "Table 7 / Figure 3",
+    "arm": "SmolLM3-3B-Base, Original seed, NT-30",
+    "metric": "student_perplexity",
+    "value": 11.1145779074815,
+    "source": "baseline/results/planner--low-retention-checkpoints-v1/runs/smollm3-20261113-nt30/raw/autoregressive/budget-30/evaluation.json",
+    "pointer": "/overall/student_perplexity",
+    "multiplier": 1
+  },
+  {
+    "section": "Table 7 / Figure 3",
+    "arm": "SmolLM3-3B-Base, Original seed, NT-30",
+    "metric": "tokens",
+    "value": 28472.0,
+    "source": "baseline/results/planner--low-retention-checkpoints-v1/runs/smollm3-20261113-nt30/raw/autoregressive/budget-30/evaluation.json",
+    "pointer": "/overall/tokens",
+    "multiplier": 1
+  },
+  {
+    "section": "Table 7 / Figure 3",
+    "arm": "SmolLM3-3B-Base, Original seed, NT-30",
+    "metric": "top1_agreement",
+    "value": 65.16577690362462,
+    "source": "baseline/results/planner--low-retention-checkpoints-v1/runs/smollm3-20261113-nt30/raw/autoregressive/budget-30/evaluation.json",
+    "pointer": "/overall/top1_agreement",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 7 / Figure 3",
+    "arm": "SmolLM3-3B-Base, Original seed, NT-30",
+    "metric": "routed_kept",
+    "value": 29.890010101303353,
+    "source": "baseline/results/planner--low-retention-checkpoints-v1/runs/smollm3-20261113-nt30/raw/autoregressive/budget-30/evaluation.json",
+    "pointer": "/overall/routed_kept",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 7 / Figure 3",
+    "arm": "SmolLM3-3B-Base, Original seed, NT-30",
+    "metric": "relative_ppl_increase",
+    "value": 96.99422540912259,
+    "source": "baseline/results/planner--low-retention-checkpoints-v1/runs/smollm3-20261113-nt30/raw/autoregressive/budget-30/evaluation.json",
+    "pointer": "/overall/relative_ppl_increase",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 7 / Figure 3",
+    "arm": "SmolLM3-3B-Base, Original seed, NT-30",
+    "metric": "relative_ppl_increase_ci95/0",
+    "value": 89.81108927796078,
+    "source": "baseline/results/planner--low-retention-checkpoints-v1/runs/smollm3-20261113-nt30/raw/autoregressive/budget-30/evaluation.json",
+    "pointer": "/overall/relative_ppl_increase_ci95/0",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 7 / Figure 3",
+    "arm": "SmolLM3-3B-Base, Original seed, NT-30",
+    "metric": "relative_ppl_increase_ci95/1",
+    "value": 105.80032488497054,
+    "source": "baseline/results/planner--low-retention-checkpoints-v1/runs/smollm3-20261113-nt30/raw/autoregressive/budget-30/evaluation.json",
+    "pointer": "/overall/relative_ppl_increase_ci95/1",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 7 / Figure 3",
+    "arm": "SmolLM3-3B-Base, Original seed, NT-20",
+    "metric": "dense_perplexity",
+    "value": 5.64208310390747,
+    "source": "baseline/results/planner--low-retention-checkpoints-v1/runs/smollm3-20261113-nt20/raw/autoregressive/budget-20/evaluation.json",
+    "pointer": "/overall/dense_perplexity",
+    "multiplier": 1
+  },
+  {
+    "section": "Table 7 / Figure 3",
+    "arm": "SmolLM3-3B-Base, Original seed, NT-20",
+    "metric": "student_perplexity",
+    "value": 16.11168215816675,
+    "source": "baseline/results/planner--low-retention-checkpoints-v1/runs/smollm3-20261113-nt20/raw/autoregressive/budget-20/evaluation.json",
+    "pointer": "/overall/student_perplexity",
+    "multiplier": 1
+  },
+  {
+    "section": "Table 7 / Figure 3",
+    "arm": "SmolLM3-3B-Base, Original seed, NT-20",
+    "metric": "tokens",
+    "value": 28472.0,
+    "source": "baseline/results/planner--low-retention-checkpoints-v1/runs/smollm3-20261113-nt20/raw/autoregressive/budget-20/evaluation.json",
+    "pointer": "/overall/tokens",
+    "multiplier": 1
+  },
+  {
+    "section": "Table 7 / Figure 3",
+    "arm": "SmolLM3-3B-Base, Original seed, NT-20",
+    "metric": "top1_agreement",
+    "value": 56.80317504917112,
+    "source": "baseline/results/planner--low-retention-checkpoints-v1/runs/smollm3-20261113-nt20/raw/autoregressive/budget-20/evaluation.json",
+    "pointer": "/overall/top1_agreement",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 7 / Figure 3",
+    "arm": "SmolLM3-3B-Base, Original seed, NT-20",
+    "metric": "routed_kept",
+    "value": 20.34141041903758,
+    "source": "baseline/results/planner--low-retention-checkpoints-v1/runs/smollm3-20261113-nt20/raw/autoregressive/budget-20/evaluation.json",
+    "pointer": "/overall/routed_kept",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 7 / Figure 3",
+    "arm": "SmolLM3-3B-Base, Original seed, NT-20",
+    "metric": "relative_ppl_increase",
+    "value": 185.56265232974815,
+    "source": "baseline/results/planner--low-retention-checkpoints-v1/runs/smollm3-20261113-nt20/raw/autoregressive/budget-20/evaluation.json",
+    "pointer": "/overall/relative_ppl_increase",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 7 / Figure 3",
+    "arm": "SmolLM3-3B-Base, Original seed, NT-20",
+    "metric": "relative_ppl_increase_ci95/0",
+    "value": 171.24372991379175,
+    "source": "baseline/results/planner--low-retention-checkpoints-v1/runs/smollm3-20261113-nt20/raw/autoregressive/budget-20/evaluation.json",
+    "pointer": "/overall/relative_ppl_increase_ci95/0",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 7 / Figure 3",
+    "arm": "SmolLM3-3B-Base, Original seed, NT-20",
+    "metric": "relative_ppl_increase_ci95/1",
+    "value": 200.45664201471715,
+    "source": "baseline/results/planner--low-retention-checkpoints-v1/runs/smollm3-20261113-nt20/raw/autoregressive/budget-20/evaluation.json",
+    "pointer": "/overall/relative_ppl_increase_ci95/1",
+    "multiplier": 100
+  },
+  {
+    "section": "Figure 3",
+    "arm": "Observed magnitude, 50",
+    "metric": "relative_ppl_increase",
+    "value": 0.5295813770153791,
+    "source": "baseline/results/mistral--exact-systems-v1/quality-summary.json",
+    "pointer": "/threshold-50/values/2",
+    "multiplier": 100
+  },
+  {
+    "section": "Figure 3",
+    "arm": "Observed magnitude, 50",
+    "metric": "retention",
+    "value": 49.18962166503319,
+    "source": "baseline/results/mistral--exact-systems-v1/quality-summary.json",
+    "pointer": "/threshold-50/values/5",
+    "multiplier": 100
+  },
+  {
+    "section": "Figure 3",
+    "arm": "Observed magnitude, 40",
+    "metric": "relative_ppl_increase",
+    "value": 1.2707198859650704,
+    "source": "baseline/results/mistral--exact-systems-v1/quality-summary.json",
+    "pointer": "/threshold-40/values/2",
+    "multiplier": 100
+  },
+  {
+    "section": "Figure 3",
+    "arm": "Observed magnitude, 40",
+    "metric": "retention",
+    "value": 39.44624547232645,
+    "source": "baseline/results/mistral--exact-systems-v1/quality-summary.json",
+    "pointer": "/threshold-40/values/5",
+    "multiplier": 100
+  },
+  {
+    "section": "Figure 3",
+    "arm": "Observed magnitude, 30",
+    "metric": "relative_ppl_increase",
+    "value": 3.0596126889226647,
+    "source": "baseline/results/mistral--exact-systems-v1/quality-summary.json",
+    "pointer": "/threshold-30/values/2",
+    "multiplier": 100
+  },
+  {
+    "section": "Figure 3",
+    "arm": "Observed magnitude, 30",
+    "metric": "retention",
+    "value": 29.920947945324095,
+    "source": "baseline/results/mistral--exact-systems-v1/quality-summary.json",
+    "pointer": "/threshold-30/values/5",
+    "multiplier": 100
+  },
+  {
+    "section": "Figure 3",
+    "arm": "Observed magnitude, 20",
+    "metric": "relative_ppl_increase",
+    "value": 7.581893760792248,
+    "source": "baseline/results/mistral--exact-systems-v1/quality-summary.json",
+    "pointer": "/threshold-20/values/2",
+    "multiplier": 100
+  },
+  {
+    "section": "Figure 3",
+    "arm": "Observed magnitude, 20",
+    "metric": "retention",
+    "value": 20.64553656042487,
+    "source": "baseline/results/mistral--exact-systems-v1/quality-summary.json",
+    "pointer": "/threshold-20/values/5",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 4",
+    "arm": "2 dense, 64 prompt, 50, planner",
+    "metric": "relative_ppl_increase",
+    "value": 5.206903095466296,
+    "source": "baseline/results/mistral--mistral-comparisons-v1/raw/prefix-2-prompt-64/budget-50/documents/planner.json",
+    "pointer": "/overall/relative_ppl_increase",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 4",
+    "arm": "2 dense, 64 prompt, 50, planner",
+    "metric": "routed_kept",
+    "value": 49.14892631970879,
+    "source": "baseline/results/mistral--mistral-comparisons-v1/raw/prefix-2-prompt-64/budget-50/documents/planner.json",
+    "pointer": "/overall/routed_kept",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 4",
+    "arm": "2 dense, 64 prompt, 50, neuro",
+    "metric": "relative_ppl_increase",
+    "value": 227.96067874987713,
+    "source": "baseline/results/mistral--mistral-comparisons-v1/raw/prefix-2-prompt-64/budget-50/documents/neuro.json",
+    "pointer": "/overall/relative_ppl_increase",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 4",
+    "arm": "2 dense, 64 prompt, 50, neuro",
+    "metric": "routed_kept",
+    "value": 48.06248316656815,
+    "source": "baseline/results/mistral--mistral-comparisons-v1/raw/prefix-2-prompt-64/budget-50/documents/neuro.json",
+    "pointer": "/overall/routed_kept",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 4",
+    "arm": "2 dense, 64 prompt, 50, griffin",
+    "metric": "relative_ppl_increase",
+    "value": 72.46945526385396,
+    "source": "baseline/results/mistral--mistral-comparisons-v1/raw/prefix-2-prompt-64/budget-50/documents/griffin.json",
+    "pointer": "/overall/relative_ppl_increase",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 4",
+    "arm": "2 dense, 64 prompt, 50, griffin",
+    "metric": "routed_kept",
+    "value": 48.04687500000001,
+    "source": "baseline/results/mistral--mistral-comparisons-v1/raw/prefix-2-prompt-64/budget-50/documents/griffin.json",
+    "pointer": "/overall/routed_kept",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 4",
+    "arm": "2 dense, 64 prompt, 40, planner",
+    "metric": "relative_ppl_increase",
+    "value": 7.290389345160256,
+    "source": "baseline/results/mistral--mistral-comparisons-v1/raw/prefix-2-prompt-64/budget-40/documents/planner.json",
+    "pointer": "/overall/relative_ppl_increase",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 4",
+    "arm": "2 dense, 64 prompt, 40, planner",
+    "metric": "routed_kept",
+    "value": 41.2686282841082,
+    "source": "baseline/results/mistral--mistral-comparisons-v1/raw/prefix-2-prompt-64/budget-40/documents/planner.json",
+    "pointer": "/overall/routed_kept",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 4",
+    "arm": "2 dense, 64 prompt, 40, neuro",
+    "metric": "relative_ppl_increase",
+    "value": 594.5891221246146,
+    "source": "baseline/results/mistral--mistral-comparisons-v1/raw/prefix-2-prompt-64/budget-40/documents/neuro.json",
+    "pointer": "/overall/relative_ppl_increase",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 4",
+    "arm": "2 dense, 64 prompt, 40, neuro",
+    "metric": "routed_kept",
+    "value": 40.03906250000001,
+    "source": "baseline/results/mistral--mistral-comparisons-v1/raw/prefix-2-prompt-64/budget-40/documents/neuro.json",
+    "pointer": "/overall/routed_kept",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 4",
+    "arm": "2 dense, 64 prompt, 40, griffin",
+    "metric": "relative_ppl_increase",
+    "value": 117.0974579838078,
+    "source": "baseline/results/mistral--mistral-comparisons-v1/raw/prefix-2-prompt-64/budget-40/documents/griffin.json",
+    "pointer": "/overall/relative_ppl_increase",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 4",
+    "arm": "2 dense, 64 prompt, 40, griffin",
+    "metric": "routed_kept",
+    "value": 40.03906250000001,
+    "source": "baseline/results/mistral--mistral-comparisons-v1/raw/prefix-2-prompt-64/budget-40/documents/griffin.json",
+    "pointer": "/overall/routed_kept",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 4",
+    "arm": "2 dense, 512 prompt, 50, planner",
+    "metric": "relative_ppl_increase",
+    "value": 10.615158666640417,
+    "source": "baseline/results/mistral--mistral-comparisons-v1/raw/long-prompt-v1/prompt-512/planner-50.json",
+    "pointer": "/overall/relative_ppl_increase",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 4",
+    "arm": "2 dense, 512 prompt, 50, planner",
+    "metric": "routed_kept",
+    "value": 48.38821280314752,
+    "source": "baseline/results/mistral--mistral-comparisons-v1/raw/long-prompt-v1/prompt-512/planner-50.json",
+    "pointer": "/overall/routed_kept",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 4",
+    "arm": "2 dense, 512 prompt, 50, neuro",
+    "metric": "relative_ppl_increase",
+    "value": 169.7573074985025,
+    "source": "baseline/results/mistral--mistral-comparisons-v1/raw/long-prompt-v1/prompt-512/neuro-50.json",
+    "pointer": "/overall/relative_ppl_increase",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 4",
+    "arm": "2 dense, 512 prompt, 50, neuro",
+    "metric": "routed_kept",
+    "value": 47.999613179530414,
+    "source": "baseline/results/mistral--mistral-comparisons-v1/raw/long-prompt-v1/prompt-512/neuro-50.json",
+    "pointer": "/overall/routed_kept",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 4",
+    "arm": "2 dense, 512 prompt, 50, griffin",
+    "metric": "relative_ppl_increase",
+    "value": 71.44414628605628,
+    "source": "baseline/results/mistral--mistral-comparisons-v1/raw/long-prompt-v1/prompt-512/griffin-50.json",
+    "pointer": "/overall/relative_ppl_increase",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 4",
+    "arm": "2 dense, 512 prompt, 50, griffin",
+    "metric": "routed_kept",
+    "value": 47.99804687500001,
+    "source": "baseline/results/mistral--mistral-comparisons-v1/raw/long-prompt-v1/prompt-512/griffin-50.json",
+    "pointer": "/overall/routed_kept",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 4",
+    "arm": "2 dense, 512 prompt, 40, planner",
+    "metric": "relative_ppl_increase",
+    "value": 14.524975026333035,
+    "source": "baseline/results/mistral--mistral-comparisons-v1/raw/long-prompt-v1/prompt-512/planner-40.json",
+    "pointer": "/overall/relative_ppl_increase",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 4",
+    "arm": "2 dense, 512 prompt, 40, planner",
+    "metric": "routed_kept",
+    "value": 40.32248846361038,
+    "source": "baseline/results/mistral--mistral-comparisons-v1/raw/long-prompt-v1/prompt-512/planner-40.json",
+    "pointer": "/overall/routed_kept",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 4",
+    "arm": "2 dense, 512 prompt, 40, neuro",
+    "metric": "relative_ppl_increase",
+    "value": 490.898361359016,
+    "source": "baseline/results/mistral--mistral-comparisons-v1/raw/long-prompt-v1/prompt-512/neuro-40.json",
+    "pointer": "/overall/relative_ppl_increase",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 4",
+    "arm": "2 dense, 512 prompt, 40, neuro",
+    "metric": "routed_kept",
+    "value": 39.997209821428434,
+    "source": "baseline/results/mistral--mistral-comparisons-v1/raw/long-prompt-v1/prompt-512/neuro-40.json",
+    "pointer": "/overall/routed_kept",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 4",
+    "arm": "2 dense, 512 prompt, 40, griffin",
+    "metric": "relative_ppl_increase",
+    "value": 113.99856050058955,
+    "source": "baseline/results/mistral--mistral-comparisons-v1/raw/long-prompt-v1/prompt-512/griffin-40.json",
+    "pointer": "/overall/relative_ppl_increase",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 4",
+    "arm": "2 dense, 512 prompt, 40, griffin",
+    "metric": "routed_kept",
+    "value": 39.997209821428434,
+    "source": "baseline/results/mistral--mistral-comparisons-v1/raw/long-prompt-v1/prompt-512/griffin-40.json",
+    "pointer": "/overall/routed_kept",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 4",
+    "arm": "2 dense, 1024 prompt, 50, planner",
+    "metric": "relative_ppl_increase",
+    "value": 10.49591030697057,
+    "source": "baseline/results/mistral--mistral-comparisons-v1/raw/long-prompt-v1/prompt-1024/planner-50.json",
+    "pointer": "/overall/relative_ppl_increase",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 4",
+    "arm": "2 dense, 1024 prompt, 50, planner",
+    "metric": "routed_kept",
+    "value": 48.165039362528375,
+    "source": "baseline/results/mistral--mistral-comparisons-v1/raw/long-prompt-v1/prompt-1024/planner-50.json",
+    "pointer": "/overall/routed_kept",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 4",
+    "arm": "2 dense, 1024 prompt, 50, neuro",
+    "metric": "relative_ppl_increase",
+    "value": 157.44624432515377,
+    "source": "baseline/results/mistral--mistral-comparisons-v1/raw/long-prompt-v1/prompt-1024/neuro-50.json",
+    "pointer": "/overall/relative_ppl_increase",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 4",
+    "arm": "2 dense, 1024 prompt, 50, neuro",
+    "metric": "routed_kept",
+    "value": 47.999772734904646,
+    "source": "baseline/results/mistral--mistral-comparisons-v1/raw/long-prompt-v1/prompt-1024/neuro-50.json",
+    "pointer": "/overall/routed_kept",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 4",
+    "arm": "2 dense, 1024 prompt, 50, griffin",
+    "metric": "relative_ppl_increase",
+    "value": 66.62486761715856,
+    "source": "baseline/results/mistral--mistral-comparisons-v1/raw/long-prompt-v1/prompt-1024/griffin-50.json",
+    "pointer": "/overall/relative_ppl_increase",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 4",
+    "arm": "2 dense, 1024 prompt, 50, griffin",
+    "metric": "routed_kept",
+    "value": 47.99804687500001,
+    "source": "baseline/results/mistral--mistral-comparisons-v1/raw/long-prompt-v1/prompt-1024/griffin-50.json",
+    "pointer": "/overall/routed_kept",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 4",
+    "arm": "2 dense, 1024 prompt, 40, planner",
+    "metric": "relative_ppl_increase",
+    "value": 14.103265071252299,
+    "source": "baseline/results/mistral--mistral-comparisons-v1/raw/long-prompt-v1/prompt-1024/planner-40.json",
+    "pointer": "/overall/relative_ppl_increase",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 4",
+    "arm": "2 dense, 1024 prompt, 40, planner",
+    "metric": "routed_kept",
+    "value": 40.26160789307027,
+    "source": "baseline/results/mistral--mistral-comparisons-v1/raw/long-prompt-v1/prompt-1024/planner-40.json",
+    "pointer": "/overall/routed_kept",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 4",
+    "arm": "2 dense, 1024 prompt, 40, neuro",
+    "metric": "relative_ppl_increase",
+    "value": 475.13124371362227,
+    "source": "baseline/results/mistral--mistral-comparisons-v1/raw/long-prompt-v1/prompt-1024/neuro-40.json",
+    "pointer": "/overall/relative_ppl_increase",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 4",
+    "arm": "2 dense, 1024 prompt, 40, neuro",
+    "metric": "routed_kept",
+    "value": 39.997209821428434,
+    "source": "baseline/results/mistral--mistral-comparisons-v1/raw/long-prompt-v1/prompt-1024/neuro-40.json",
+    "pointer": "/overall/routed_kept",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 4",
+    "arm": "2 dense, 1024 prompt, 40, griffin",
+    "metric": "relative_ppl_increase",
+    "value": 106.47522655548126,
+    "source": "baseline/results/mistral--mistral-comparisons-v1/raw/long-prompt-v1/prompt-1024/griffin-40.json",
+    "pointer": "/overall/relative_ppl_increase",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 4",
+    "arm": "2 dense, 1024 prompt, 40, griffin",
+    "metric": "routed_kept",
+    "value": 39.997209821428434,
+    "source": "baseline/results/mistral--mistral-comparisons-v1/raw/long-prompt-v1/prompt-1024/griffin-40.json",
+    "pointer": "/overall/routed_kept",
+    "multiplier": 100
+  },
+  {
+    "section": "Section 5 controls",
+    "arm": "2 dense, 0 prompt, 50, planner",
+    "metric": "relative_ppl_increase",
+    "value": 5.409241023209638,
+    "source": "baseline/results/mistral--mistral-comparisons-v1/raw/prefix-2-prompt-0/budget-50/documents/planner.json",
+    "pointer": "/overall/relative_ppl_increase",
+    "multiplier": 100
+  },
+  {
+    "section": "Section 5 controls",
+    "arm": "2 dense, 0 prompt, 50, planner",
+    "metric": "routed_kept",
+    "value": 49.49155108625482,
+    "source": "baseline/results/mistral--mistral-comparisons-v1/raw/prefix-2-prompt-0/budget-50/documents/planner.json",
+    "pointer": "/overall/routed_kept",
+    "multiplier": 100
+  },
+  {
+    "section": "Section 5 controls",
+    "arm": "2 dense, 0 prompt, 50, neuro",
+    "metric": "relative_ppl_increase",
+    "value": 277.6154268541525,
+    "source": "baseline/results/mistral--mistral-comparisons-v1/raw/prefix-2-prompt-0/budget-50/documents/neuro.json",
+    "pointer": "/overall/relative_ppl_increase",
+    "multiplier": 100
+  },
+  {
+    "section": "Section 5 controls",
+    "arm": "2 dense, 0 prompt, 50, neuro",
+    "metric": "routed_kept",
+    "value": 48.06271240918243,
+    "source": "baseline/results/mistral--mistral-comparisons-v1/raw/prefix-2-prompt-0/budget-50/documents/neuro.json",
+    "pointer": "/overall/routed_kept",
+    "multiplier": 100
+  },
+  {
+    "section": "Section 5 controls",
+    "arm": "2 dense, 0 prompt, 40, planner",
+    "metric": "relative_ppl_increase",
+    "value": 7.801066321037764,
+    "source": "baseline/results/mistral--mistral-comparisons-v1/raw/prefix-2-prompt-0/budget-40/documents/planner.json",
+    "pointer": "/overall/relative_ppl_increase",
+    "multiplier": 100
+  },
+  {
+    "section": "Section 5 controls",
+    "arm": "2 dense, 0 prompt, 40, planner",
+    "metric": "routed_kept",
+    "value": 41.49410101540615,
+    "source": "baseline/results/mistral--mistral-comparisons-v1/raw/prefix-2-prompt-0/budget-40/documents/planner.json",
+    "pointer": "/overall/routed_kept",
+    "multiplier": 100
+  },
+  {
+    "section": "Section 5 controls",
+    "arm": "2 dense, 0 prompt, 40, neuro",
+    "metric": "relative_ppl_increase",
+    "value": 799.7513341676823,
+    "source": "baseline/results/mistral--mistral-comparisons-v1/raw/prefix-2-prompt-0/budget-40/documents/neuro.json",
+    "pointer": "/overall/relative_ppl_increase",
+    "multiplier": 100
+  },
+  {
+    "section": "Section 5 controls",
+    "arm": "2 dense, 0 prompt, 40, neuro",
+    "metric": "routed_kept",
+    "value": 40.03906250000001,
+    "source": "baseline/results/mistral--mistral-comparisons-v1/raw/prefix-2-prompt-0/budget-40/documents/neuro.json",
+    "pointer": "/overall/routed_kept",
+    "multiplier": 100
+  },
+  {
+    "section": "Section 5 controls",
+    "arm": "20 dense, 0 prompt, 50, planner",
+    "metric": "relative_ppl_increase",
+    "value": 5.752245681375487,
+    "source": "baseline/results/mistral--mistral-comparisons-v1/raw/prefix-20-prompt-0/budget-50/documents/planner.json",
+    "pointer": "/overall/relative_ppl_increase",
+    "multiplier": 100
+  },
+  {
+    "section": "Section 5 controls",
+    "arm": "20 dense, 0 prompt, 50, planner",
+    "metric": "routed_kept",
+    "value": 48.70168930609353,
+    "source": "baseline/results/mistral--mistral-comparisons-v1/raw/prefix-20-prompt-0/budget-50/documents/planner.json",
+    "pointer": "/overall/routed_kept",
+    "multiplier": 100
+  },
+  {
+    "section": "Section 5 controls",
+    "arm": "20 dense, 0 prompt, 50, neuro",
+    "metric": "relative_ppl_increase",
+    "value": 38.61243970950162,
+    "source": "baseline/results/mistral--mistral-comparisons-v1/raw/prefix-20-prompt-0/budget-50/documents/neuro.json",
+    "pointer": "/overall/relative_ppl_increase",
+    "multiplier": 100
+  },
+  {
+    "section": "Section 5 controls",
+    "arm": "20 dense, 0 prompt, 50, neuro",
+    "metric": "routed_kept",
+    "value": 49.657684907459064,
+    "source": "baseline/results/mistral--mistral-comparisons-v1/raw/prefix-20-prompt-0/budget-50/documents/neuro.json",
+    "pointer": "/overall/routed_kept",
+    "multiplier": 100
+  },
+  {
+    "section": "Section 5 controls",
+    "arm": "20 dense, 0 prompt, 40, planner",
+    "metric": "relative_ppl_increase",
+    "value": 7.6575082212446866,
+    "source": "baseline/results/mistral--mistral-comparisons-v1/raw/prefix-20-prompt-0/budget-40/documents/planner.json",
+    "pointer": "/overall/relative_ppl_increase",
+    "multiplier": 100
+  },
+  {
+    "section": "Section 5 controls",
+    "arm": "20 dense, 0 prompt, 40, planner",
+    "metric": "routed_kept",
+    "value": 39.50660879097733,
+    "source": "baseline/results/mistral--mistral-comparisons-v1/raw/prefix-20-prompt-0/budget-40/documents/planner.json",
+    "pointer": "/overall/routed_kept",
+    "multiplier": 100
+  },
+  {
+    "section": "Section 5 controls",
+    "arm": "20 dense, 0 prompt, 40, neuro",
+    "metric": "relative_ppl_increase",
+    "value": 75.7992503917533,
+    "source": "baseline/results/mistral--mistral-comparisons-v1/raw/prefix-20-prompt-0/budget-40/documents/neuro.json",
+    "pointer": "/overall/relative_ppl_increase",
+    "multiplier": 100
+  },
+  {
+    "section": "Section 5 controls",
+    "arm": "20 dense, 0 prompt, 40, neuro",
+    "metric": "routed_kept",
+    "value": 40.0390625,
+    "source": "baseline/results/mistral--mistral-comparisons-v1/raw/prefix-20-prompt-0/budget-40/documents/neuro.json",
+    "pointer": "/overall/routed_kept",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 5",
+    "arm": "dense",
+    "metric": "accuracy_normalized",
+    "value": 81.1790479984067,
+    "source": "baseline/results/mistral--mistral-comparisons-v1/raw/hellaswag/dense.json",
+    "pointer": "/accuracy_normalized",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 5",
+    "arm": "dense",
+    "metric": "suffix_kept",
+    "value": 100.0,
+    "source": "baseline/results/mistral--mistral-comparisons-v1/raw/hellaswag/dense.json",
+    "pointer": "/suffix_kept",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 5",
+    "arm": "griffin-50",
+    "metric": "accuracy_normalized",
+    "value": 74.09878510256921,
+    "source": "baseline/results/mistral--mistral-comparisons-v1/raw/hellaswag/griffin-50.json",
+    "pointer": "/accuracy_normalized",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 5",
+    "arm": "griffin-50",
+    "metric": "suffix_kept",
+    "value": 48.046875000000014,
+    "source": "baseline/results/mistral--mistral-comparisons-v1/raw/hellaswag/griffin-50.json",
+    "pointer": "/suffix_kept",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 5",
+    "arm": "neuro-50",
+    "metric": "accuracy_normalized",
+    "value": 60.92411870145389,
+    "source": "baseline/results/mistral--mistral-comparisons-v1/raw/hellaswag/neuro-50.json",
+    "pointer": "/accuracy_normalized",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 5",
+    "arm": "neuro-50",
+    "metric": "suffix_kept",
+    "value": 47.966796024379796,
+    "source": "baseline/results/mistral--mistral-comparisons-v1/raw/hellaswag/neuro-50.json",
+    "pointer": "/suffix_kept",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 5",
+    "arm": "griffin-40",
+    "metric": "accuracy_normalized",
+    "value": 70.93208524198367,
+    "source": "baseline/results/mistral--mistral-comparisons-v1/raw/hellaswag/griffin-40.json",
+    "pointer": "/accuracy_normalized",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 5",
+    "arm": "griffin-40",
+    "metric": "suffix_kept",
+    "value": 40.039062500000014,
+    "source": "baseline/results/mistral--mistral-comparisons-v1/raw/hellaswag/griffin-40.json",
+    "pointer": "/suffix_kept",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 5",
+    "arm": "neuro-40",
+    "metric": "accuracy_normalized",
+    "value": 52.54929296952798,
+    "source": "baseline/results/mistral--mistral-comparisons-v1/raw/hellaswag/neuro-40.json",
+    "pointer": "/accuracy_normalized",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 5",
+    "arm": "neuro-40",
+    "metric": "suffix_kept",
+    "value": 40.039062500000014,
+    "source": "baseline/results/mistral--mistral-comparisons-v1/raw/hellaswag/neuro-40.json",
+    "pointer": "/suffix_kept",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 5",
+    "arm": "planner-50",
+    "metric": "accuracy_normalized",
+    "value": 79.48615813582953,
+    "source": "baseline/results/mistral--mistral-comparisons-v1/raw/hellaswag-matched-v1/evaluation/planner-50.json",
+    "pointer": "/accuracy_normalized",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 5",
+    "arm": "planner-50",
+    "metric": "suffix_kept",
+    "value": 47.645785066272865,
+    "source": "baseline/results/mistral--mistral-comparisons-v1/raw/hellaswag-matched-v1/evaluation/planner-50.json",
+    "pointer": "/suffix_kept",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 5",
+    "arm": "planner-40",
+    "metric": "accuracy_normalized",
+    "value": 79.1077474606652,
+    "source": "baseline/results/mistral--mistral-comparisons-v1/raw/hellaswag-matched-v1/evaluation/planner-40.json",
+    "pointer": "/accuracy_normalized",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 5",
+    "arm": "planner-40",
+    "metric": "suffix_kept",
+    "value": 39.6609746690858,
+    "source": "baseline/results/mistral--mistral-comparisons-v1/raw/hellaswag-matched-v1/evaluation/planner-40.json",
+    "pointer": "/suffix_kept",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 5",
+    "arm": "planner-30",
+    "metric": "accuracy_normalized",
+    "value": 77.08623780123482,
+    "source": "baseline/results/mistral--mistral-comparisons-v1/raw/hellaswag-lower-v1/evaluation/planner-30.json",
+    "pointer": "/accuracy_normalized",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 5",
+    "arm": "planner-30",
+    "metric": "suffix_kept",
+    "value": 29.7032226426502,
+    "source": "baseline/results/mistral--mistral-comparisons-v1/raw/hellaswag-lower-v1/evaluation/planner-30.json",
+    "pointer": "/suffix_kept",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 5",
+    "arm": "planner-20",
+    "metric": "accuracy_normalized",
+    "value": 73.9892451702848,
+    "source": "baseline/results/mistral--mistral-comparisons-v1/raw/hellaswag-lower-v1/evaluation/planner-20.json",
+    "pointer": "/accuracy_normalized",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 5",
+    "arm": "planner-20",
+    "metric": "suffix_kept",
+    "value": 19.737630362497153,
+    "source": "baseline/results/mistral--mistral-comparisons-v1/raw/hellaswag-lower-v1/evaluation/planner-20.json",
+    "pointer": "/suffix_kept",
+    "multiplier": 100
+  },
+  {
+    "section": "Section 5 controls",
+    "arm": "planner-50-vs-dense",
+    "metric": "gap_percentage_points",
+    "value": -1.6928898625771758,
+    "source": "baseline/results/mistral--mistral-comparisons-v1/raw/hellaswag-matched-v1/results.json",
+    "pointer": "/paired/planner-50-vs-dense/gap_percentage_points",
+    "multiplier": 1
+  },
+  {
+    "section": "Section 5 controls",
+    "arm": "planner-50-vs-dense",
+    "metric": "ci95_percentage_points/0",
+    "value": -2.101175064728142,
+    "source": "baseline/results/mistral--mistral-comparisons-v1/raw/hellaswag-matched-v1/results.json",
+    "pointer": "/paired/planner-50-vs-dense/ci95_percentage_points/0",
+    "multiplier": 1
+  },
+  {
+    "section": "Section 5 controls",
+    "arm": "planner-50-vs-dense",
+    "metric": "ci95_percentage_points/1",
+    "value": -1.2945628360884287,
+    "source": "baseline/results/mistral--mistral-comparisons-v1/raw/hellaswag-matched-v1/results.json",
+    "pointer": "/paired/planner-50-vs-dense/ci95_percentage_points/1",
+    "multiplier": 1
+  },
+  {
+    "section": "Section 5 controls",
+    "arm": "planner-40-vs-dense",
+    "metric": "gap_percentage_points",
+    "value": -2.0713005377414855,
+    "source": "baseline/results/mistral--mistral-comparisons-v1/raw/hellaswag-matched-v1/results.json",
+    "pointer": "/paired/planner-40-vs-dense/gap_percentage_points",
+    "multiplier": 1
+  },
+  {
+    "section": "Section 5 controls",
+    "arm": "planner-40-vs-dense",
+    "metric": "ci95_percentage_points/0",
+    "value": -2.509460266879108,
+    "source": "baseline/results/mistral--mistral-comparisons-v1/raw/hellaswag-matched-v1/results.json",
+    "pointer": "/paired/planner-40-vs-dense/ci95_percentage_points/0",
+    "multiplier": 1
+  },
+  {
+    "section": "Section 5 controls",
+    "arm": "planner-40-vs-dense",
+    "metric": "ci95_percentage_points/1",
+    "value": -1.6331408086038637,
+    "source": "baseline/results/mistral--mistral-comparisons-v1/raw/hellaswag-matched-v1/results.json",
+    "pointer": "/paired/planner-40-vs-dense/ci95_percentage_points/1",
+    "multiplier": 1
+  },
+  {
+    "section": "Section 5 controls",
+    "arm": "planner-20-vs-griffin-50",
+    "metric": "gap_percentage_points",
+    "value": -0.1095399322844055,
+    "source": "baseline/results/mistral--mistral-comparisons-v1/raw/hellaswag-lower-v1/results.json",
+    "pointer": "/paired/planner-20-vs-griffin-50/gap_percentage_points",
+    "multiplier": 1
+  },
+  {
+    "section": "Section 5 controls",
+    "arm": "planner-20-vs-griffin-50",
+    "metric": "ci95_percentage_points/0",
+    "value": -0.7667795259908384,
+    "source": "baseline/results/mistral--mistral-comparisons-v1/raw/hellaswag-lower-v1/results.json",
+    "pointer": "/paired/planner-20-vs-griffin-50/ci95_percentage_points/0",
+    "multiplier": 1
+  },
+  {
+    "section": "Section 5 controls",
+    "arm": "planner-20-vs-griffin-50",
+    "metric": "ci95_percentage_points/1",
+    "value": 0.5277833100975902,
+    "source": "baseline/results/mistral--mistral-comparisons-v1/raw/hellaswag-lower-v1/results.json",
+    "pointer": "/paired/planner-20-vs-griffin-50/ci95_percentage_points/1",
+    "multiplier": 1
+  },
+  {
+    "section": "Table 8 / Figure 4",
+    "arm": "mistral gsm8k dense",
+    "metric": "accuracy",
+    "value": 40.10614101592115,
+    "source": "baseline/results/mistral--nt50-gsm8k-matched-v2/summary.json",
+    "pointer": "/arms/dense/accuracy",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 8 / Figure 4",
+    "arm": "mistral gsm8k dense",
+    "metric": "retention",
+    "value": 100.0,
+    "source": "baseline/results/mistral--nt50-gsm8k-matched-v2/summary.json",
+    "pointer": "/arms/dense/retention",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 8 / Figure 4",
+    "arm": "mistral gsm8k nt50",
+    "metric": "accuracy",
+    "value": 25.094768764215313,
+    "source": "baseline/results/mistral--nt50-gsm8k-matched-v2/summary.json",
+    "pointer": "/arms/nt50/accuracy",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 8 / Figure 4",
+    "arm": "mistral gsm8k nt50",
+    "metric": "retention",
+    "value": 28.589934853049165,
+    "source": "baseline/results/mistral--nt50-gsm8k-matched-v2/summary.json",
+    "pointer": "/arms/nt50/retention",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 8 / Figure 4",
+    "arm": "mistral gsm8k calibrated",
+    "metric": "accuracy",
+    "value": 35.78468536770281,
+    "source": "baseline/results/mistral--nt50-gsm8k-matched-v2/summary.json",
+    "pointer": "/arms/calibrated/accuracy",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 8 / Figure 4",
+    "arm": "mistral gsm8k calibrated",
+    "metric": "retention",
+    "value": 49.88932323593706,
+    "source": "baseline/results/mistral--nt50-gsm8k-matched-v2/summary.json",
+    "pointer": "/arms/calibrated/retention",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 8 / Figure 4",
+    "arm": "mistral gsm8k",
+    "metric": "dense (derived)",
+    "value": 0.0,
+    "source": "baseline/reasoning/mistral/gsm8k",
+    "pointer": "Per-question accuracy; see reasoning() formula",
+    "multiplier": 1
+  },
+  {
+    "section": "Table 8 / Figure 4",
+    "arm": "mistral gsm8k",
+    "metric": "nt50 (derived)",
+    "value": -15.01137225170584,
+    "source": "baseline/reasoning/mistral/gsm8k",
+    "pointer": "Per-question accuracy; see reasoning() formula",
+    "multiplier": 1
+  },
+  {
+    "section": "Table 8 / Figure 4",
+    "arm": "mistral gsm8k",
+    "metric": "calibrated (derived)",
+    "value": -4.321455648218348,
+    "source": "baseline/reasoning/mistral/gsm8k",
+    "pointer": "Per-question accuracy; see reasoning() formula",
+    "multiplier": 1
+  },
+  {
+    "section": "Table 8 / Figure 4",
+    "arm": "mistral gsm8k",
+    "metric": "percent_gap_recovered (derived)",
+    "value": 71.21212121212122,
+    "source": "baseline/reasoning/mistral/gsm8k",
+    "pointer": "Per-question accuracy; see reasoning() formula",
+    "multiplier": 1
+  },
+  {
+    "section": "Table 8 / Figure 4",
+    "arm": "mistral mmlu dense",
+    "metric": "accuracy",
+    "value": 62.427004700185165,
+    "source": "baseline/results/mistral--nt50-mmlu-matched-v2/summary.json",
+    "pointer": "/arms/dense/accuracy",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 8 / Figure 4",
+    "arm": "mistral mmlu dense",
+    "metric": "retention",
+    "value": 100.0,
+    "source": "baseline/results/mistral--nt50-mmlu-matched-v2/summary.json",
+    "pointer": "/arms/dense/retention",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 8 / Figure 4",
+    "arm": "mistral mmlu nt50",
+    "metric": "accuracy",
+    "value": 58.132744623273034,
+    "source": "baseline/results/mistral--nt50-mmlu-matched-v2/summary.json",
+    "pointer": "/arms/nt50/accuracy",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 8 / Figure 4",
+    "arm": "mistral mmlu nt50",
+    "metric": "retention",
+    "value": 27.132842575250706,
+    "source": "baseline/results/mistral--nt50-mmlu-matched-v2/summary.json",
+    "pointer": "/arms/nt50/retention",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 8 / Figure 4",
+    "arm": "mistral mmlu calibrated",
+    "metric": "accuracy",
+    "value": 60.931491240564014,
+    "source": "baseline/results/mistral--nt50-mmlu-matched-v2/summary.json",
+    "pointer": "/arms/calibrated/accuracy",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 8 / Figure 4",
+    "arm": "mistral mmlu calibrated",
+    "metric": "retention",
+    "value": 51.10314297970672,
+    "source": "baseline/results/mistral--nt50-mmlu-matched-v2/summary.json",
+    "pointer": "/arms/calibrated/retention",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 8 / Figure 4",
+    "arm": "mistral mmlu",
+    "metric": "dense (derived)",
+    "value": 0.0,
+    "source": "baseline/reasoning/mistral/mmlu",
+    "pointer": "Per-question accuracy; see reasoning() formula",
+    "multiplier": 1
+  },
+  {
+    "section": "Table 8 / Figure 4",
+    "arm": "mistral mmlu",
+    "metric": "nt50 (derived)",
+    "value": -4.294260076912126,
+    "source": "baseline/reasoning/mistral/mmlu",
+    "pointer": "Per-question accuracy; see reasoning() formula",
+    "multiplier": 1
+  },
+  {
+    "section": "Table 8 / Figure 4",
+    "arm": "mistral mmlu",
+    "metric": "calibrated (derived)",
+    "value": -1.495513459621145,
+    "source": "baseline/reasoning/mistral/mmlu",
+    "pointer": "Per-question accuracy; see reasoning() formula",
+    "multiplier": 1
+  },
+  {
+    "section": "Table 8 / Figure 4",
+    "arm": "mistral mmlu",
+    "metric": "percent_gap_recovered (derived)",
+    "value": 65.17412935323368,
+    "source": "baseline/reasoning/mistral/mmlu",
+    "pointer": "Per-question accuracy; see reasoning() formula",
+    "multiplier": 1
+  },
+  {
+    "section": "Table 8 / Figure 4",
+    "arm": "qwen gsm8k dense",
+    "metric": "accuracy",
+    "value": 73.69219105382867,
+    "source": "baseline/results/qwen--nt50-reasoning-v1/summary.json",
+    "pointer": "/gsm8k/50/metrics/dense/value",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 8 / Figure 4",
+    "arm": "qwen gsm8k nt50",
+    "metric": "accuracy",
+    "value": 33.131159969673995,
+    "source": "baseline/results/qwen--nt50-reasoning-v1/summary.json",
+    "pointer": "/gsm8k/50/metrics/planner/value",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 8 / Figure 4",
+    "arm": "qwen gsm8k nt50",
+    "metric": "retention",
+    "value": 30.73284046580539,
+    "source": "baseline/results/qwen--nt50-reasoning-v1/summary.json",
+    "pointer": "/gsm8k/50/realized_retention",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 8 / Figure 4",
+    "arm": "qwen gsm8k calibrated",
+    "metric": "accuracy",
+    "value": 55.193328278999246,
+    "source": "baseline/results/qwen--nt50-gsm8k-math-calibration-v1/summary.json",
+    "pointer": "/strict_accuracy/value",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 8 / Figure 4",
+    "arm": "qwen gsm8k calibrated",
+    "metric": "retention",
+    "value": 49.434042232270656,
+    "source": "baseline/results/qwen--nt50-gsm8k-math-calibration-v1/summary.json",
+    "pointer": "/test/retention",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 8 / Figure 4",
+    "arm": "qwen gsm8k",
+    "metric": "dense (derived)",
+    "value": 0.0,
+    "source": "baseline/reasoning/qwen/gsm8k",
+    "pointer": "Per-question accuracy; see reasoning() formula",
+    "multiplier": 1
+  },
+  {
+    "section": "Table 8 / Figure 4",
+    "arm": "qwen gsm8k",
+    "metric": "nt50 (derived)",
+    "value": -40.56103108415466,
+    "source": "baseline/reasoning/qwen/gsm8k",
+    "pointer": "Per-question accuracy; see reasoning() formula",
+    "multiplier": 1
+  },
+  {
+    "section": "Table 8 / Figure 4",
+    "arm": "qwen gsm8k",
+    "metric": "calibrated (derived)",
+    "value": -18.498862774829416,
+    "source": "baseline/reasoning/qwen/gsm8k",
+    "pointer": "Per-question accuracy; see reasoning() formula",
+    "multiplier": 1
+  },
+  {
+    "section": "Table 8 / Figure 4",
+    "arm": "qwen gsm8k",
+    "metric": "percent_gap_recovered (derived)",
+    "value": 54.39252336448598,
+    "source": "baseline/reasoning/qwen/gsm8k",
+    "pointer": "Per-question accuracy; see reasoning() formula",
+    "multiplier": 1
+  },
+  {
+    "section": "Table 8 / Figure 4",
+    "arm": "qwen mmlu dense",
+    "metric": "accuracy",
+    "value": 62.43412619285002,
+    "source": "baseline/results/qwen--nt50-reasoning-v1/summary.json",
+    "pointer": "/mmlu/50/metrics/dense/value",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 8 / Figure 4",
+    "arm": "qwen mmlu nt50",
+    "metric": "accuracy",
+    "value": 60.9742201965532,
+    "source": "baseline/results/qwen--nt50-reasoning-v1/summary.json",
+    "pointer": "/mmlu/50/metrics/planner/value",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 8 / Figure 4",
+    "arm": "qwen mmlu nt50",
+    "metric": "retention",
+    "value": 56.22727114868001,
+    "source": "baseline/results/qwen--nt50-reasoning-v1/summary.json",
+    "pointer": "/mmlu/50/realized_retention",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 8 / Figure 4",
+    "arm": "qwen mmlu",
+    "metric": "dense (derived)",
+    "value": 0.0,
+    "source": "baseline/reasoning/qwen/mmlu",
+    "pointer": "Per-question accuracy; see reasoning() formula",
+    "multiplier": 1
+  },
+  {
+    "section": "Table 8 / Figure 4",
+    "arm": "qwen mmlu",
+    "metric": "nt50 (derived)",
+    "value": -1.4599059962968286,
+    "source": "baseline/reasoning/qwen/mmlu",
+    "pointer": "Per-question accuracy; see reasoning() formula",
+    "multiplier": 1
+  },
+  {
+    "section": "Table 8 / Figure 4",
+    "arm": "smollm3 gsm8k dense",
+    "metric": "accuracy",
+    "value": 71.03866565579985,
+    "source": "baseline/results/smollm3--nt50-gsm8k-matched-v2/summary.json",
+    "pointer": "/arms/dense/accuracy",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 8 / Figure 4",
+    "arm": "smollm3 gsm8k dense",
+    "metric": "retention",
+    "value": 100.0,
+    "source": "baseline/results/smollm3--nt50-gsm8k-matched-v2/summary.json",
+    "pointer": "/arms/dense/retention",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 8 / Figure 4",
+    "arm": "smollm3 gsm8k nt50",
+    "metric": "accuracy",
+    "value": 8.718726307808947,
+    "source": "baseline/results/smollm3--nt50-gsm8k-matched-v2/summary.json",
+    "pointer": "/arms/nt50/accuracy",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 8 / Figure 4",
+    "arm": "smollm3 gsm8k nt50",
+    "metric": "retention",
+    "value": 24.201470977231082,
+    "source": "baseline/results/smollm3--nt50-gsm8k-matched-v2/summary.json",
+    "pointer": "/arms/nt50/retention",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 8 / Figure 4",
+    "arm": "smollm3 gsm8k calibrated",
+    "metric": "accuracy",
+    "value": 36.23957543593632,
+    "source": "baseline/results/smollm3--nt50-gsm8k-matched-v2/summary.json",
+    "pointer": "/arms/calibrated/accuracy",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 8 / Figure 4",
+    "arm": "smollm3 gsm8k calibrated",
+    "metric": "retention",
+    "value": 47.78424372241417,
+    "source": "baseline/results/smollm3--nt50-gsm8k-matched-v2/summary.json",
+    "pointer": "/arms/calibrated/retention",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 8 / Figure 4",
+    "arm": "smollm3 gsm8k",
+    "metric": "dense (derived)",
+    "value": 0.0,
+    "source": "baseline/reasoning/smollm3/gsm8k",
+    "pointer": "Per-question accuracy; see reasoning() formula",
+    "multiplier": 1
+  },
+  {
+    "section": "Table 8 / Figure 4",
+    "arm": "smollm3 gsm8k",
+    "metric": "nt50 (derived)",
+    "value": -62.3199393479909,
+    "source": "baseline/reasoning/smollm3/gsm8k",
+    "pointer": "Per-question accuracy; see reasoning() formula",
+    "multiplier": 1
+  },
+  {
+    "section": "Table 8 / Figure 4",
+    "arm": "smollm3 gsm8k",
+    "metric": "calibrated (derived)",
+    "value": -34.79909021986353,
+    "source": "baseline/reasoning/smollm3/gsm8k",
+    "pointer": "Per-question accuracy; see reasoning() formula",
+    "multiplier": 1
+  },
+  {
+    "section": "Table 8 / Figure 4",
+    "arm": "smollm3 gsm8k",
+    "metric": "percent_gap_recovered (derived)",
+    "value": 44.160583941605836,
+    "source": "baseline/reasoning/smollm3/gsm8k",
+    "pointer": "Per-question accuracy; see reasoning() formula",
+    "multiplier": 1
+  },
+  {
+    "section": "Table 8 / Figure 4",
+    "arm": "smollm3 mmlu dense",
+    "metric": "accuracy",
+    "value": 61.3730237857855,
+    "source": "baseline/results/smollm3--nt50-mmlu-matched-v2/summary.json",
+    "pointer": "/arms/dense/accuracy",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 8 / Figure 4",
+    "arm": "smollm3 mmlu dense",
+    "metric": "retention",
+    "value": 100.0,
+    "source": "baseline/results/smollm3--nt50-mmlu-matched-v2/summary.json",
+    "pointer": "/arms/dense/retention",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 8 / Figure 4",
+    "arm": "smollm3 mmlu nt50",
+    "metric": "accuracy",
+    "value": 53.6889332003988,
+    "source": "baseline/results/smollm3--nt50-mmlu-matched-v2/summary.json",
+    "pointer": "/arms/nt50/accuracy",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 8 / Figure 4",
+    "arm": "smollm3 mmlu nt50",
+    "metric": "retention",
+    "value": 29.383715126902743,
+    "source": "baseline/results/smollm3--nt50-mmlu-matched-v2/summary.json",
+    "pointer": "/arms/nt50/retention",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 8 / Figure 4",
+    "arm": "smollm3 mmlu calibrated",
+    "metric": "accuracy",
+    "value": 58.20395954992167,
+    "source": "baseline/results/smollm3--nt50-mmlu-matched-v2/summary.json",
+    "pointer": "/arms/calibrated/accuracy",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 8 / Figure 4",
+    "arm": "smollm3 mmlu calibrated",
+    "metric": "retention",
+    "value": 49.961258877233774,
+    "source": "baseline/results/smollm3--nt50-mmlu-matched-v2/summary.json",
+    "pointer": "/arms/calibrated/retention",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 8 / Figure 4",
+    "arm": "smollm3 mmlu",
+    "metric": "dense (derived)",
+    "value": 0.0,
+    "source": "baseline/reasoning/smollm3/mmlu",
+    "pointer": "Per-question accuracy; see reasoning() formula",
+    "multiplier": 1
+  },
+  {
+    "section": "Table 8 / Figure 4",
+    "arm": "smollm3 mmlu",
+    "metric": "nt50 (derived)",
+    "value": -7.684090585386693,
+    "source": "baseline/reasoning/smollm3/mmlu",
+    "pointer": "Per-question accuracy; see reasoning() formula",
+    "multiplier": 1
+  },
+  {
+    "section": "Table 8 / Figure 4",
+    "arm": "smollm3 mmlu",
+    "metric": "calibrated (derived)",
+    "value": -3.1690642358638277,
+    "source": "baseline/reasoning/smollm3/mmlu",
+    "pointer": "Per-question accuracy; see reasoning() formula",
+    "multiplier": 1
+  },
+  {
+    "section": "Table 8 / Figure 4",
+    "arm": "smollm3 mmlu",
+    "metric": "percent_gap_recovered (derived)",
+    "value": 58.75810936051911,
+    "source": "baseline/reasoning/smollm3/mmlu",
+    "pointer": "Per-question accuracy; see reasoning() formula",
+    "multiplier": 1
+  },
+  {
+    "section": "Tables 3 and 6 / Section 6",
+    "arm": "autoregressive-imitation-50",
+    "metric": "routed_kept",
+    "value": 47.52295691073628,
+    "source": "baseline/results/qwen--planner-seed2-v3/raw/summary.json",
+    "pointer": "/conditions/autoregressive-imitation-50/routed_kept",
+    "multiplier": 100
+  },
+  {
+    "section": "Tables 3 and 6 / Section 6",
+    "arm": "autoregressive-imitation-50",
+    "metric": "relative_ppl_increase",
+    "value": 76.7441825212894,
+    "source": "baseline/results/qwen--planner-seed2-v3/raw/summary.json",
+    "pointer": "/conditions/autoregressive-imitation-50/relative_ppl_increase",
+    "multiplier": 100
+  },
+  {
+    "section": "Tables 3 and 6 / Section 6",
+    "arm": "autoregressive-e2e-50",
+    "metric": "routed_kept",
+    "value": 51.368508010432535,
+    "source": "baseline/results/qwen--planner-seed2-v3/raw/summary.json",
+    "pointer": "/conditions/autoregressive-e2e-50/routed_kept",
+    "multiplier": 100
+  },
+  {
+    "section": "Tables 3 and 6 / Section 6",
+    "arm": "autoregressive-e2e-50",
+    "metric": "relative_ppl_increase",
+    "value": 8.67020540283849,
+    "source": "baseline/results/qwen--planner-seed2-v3/raw/summary.json",
+    "pointer": "/conditions/autoregressive-e2e-50/relative_ppl_increase",
+    "multiplier": 100
+  },
+  {
+    "section": "Tables 3 and 6 / Section 6",
+    "arm": "autoregressive-imitation-40",
+    "metric": "routed_kept",
+    "value": 40.04077433464878,
+    "source": "baseline/results/qwen--planner-seed2-v3/raw/summary.json",
+    "pointer": "/conditions/autoregressive-imitation-40/routed_kept",
+    "multiplier": 100
+  },
+  {
+    "section": "Tables 3 and 6 / Section 6",
+    "arm": "autoregressive-imitation-40",
+    "metric": "relative_ppl_increase",
+    "value": 112.5410397614784,
+    "source": "baseline/results/qwen--planner-seed2-v3/raw/summary.json",
+    "pointer": "/conditions/autoregressive-imitation-40/relative_ppl_increase",
+    "multiplier": 100
+  },
+  {
+    "section": "Tables 3 and 6 / Section 6",
+    "arm": "autoregressive-e2e-40",
+    "metric": "routed_kept",
+    "value": 41.07657217934668,
+    "source": "baseline/results/qwen--planner-seed2-v3/raw/summary.json",
+    "pointer": "/conditions/autoregressive-e2e-40/routed_kept",
+    "multiplier": 100
+  },
+  {
+    "section": "Tables 3 and 6 / Section 6",
+    "arm": "autoregressive-e2e-40",
+    "metric": "relative_ppl_increase",
+    "value": 15.396758681187976,
+    "source": "baseline/results/qwen--planner-seed2-v3/raw/summary.json",
+    "pointer": "/conditions/autoregressive-e2e-40/relative_ppl_increase",
+    "multiplier": 100
+  },
+  {
+    "section": "Tables 3 and 6 / Section 6",
+    "arm": "one_shot_history-imitation-50",
+    "metric": "routed_kept",
+    "value": 50.353231681415565,
+    "source": "baseline/results/qwen--planner-seed2-v3/raw/summary.json",
+    "pointer": "/conditions/one_shot_history-imitation-50/routed_kept",
+    "multiplier": 100
+  },
+  {
+    "section": "Tables 3 and 6 / Section 6",
+    "arm": "one_shot_history-imitation-50",
+    "metric": "relative_ppl_increase",
+    "value": 19.90314919251965,
+    "source": "baseline/results/qwen--planner-seed2-v3/raw/summary.json",
+    "pointer": "/conditions/one_shot_history-imitation-50/relative_ppl_increase",
+    "multiplier": 100
+  },
+  {
+    "section": "Tables 3 and 6 / Section 6",
+    "arm": "one_shot_history-e2e-50",
+    "metric": "routed_kept",
+    "value": 51.1233341801677,
+    "source": "baseline/results/qwen--planner-seed2-v3/raw/summary.json",
+    "pointer": "/conditions/one_shot_history-e2e-50/routed_kept",
+    "multiplier": 100
+  },
+  {
+    "section": "Tables 3 and 6 / Section 6",
+    "arm": "one_shot_history-e2e-50",
+    "metric": "relative_ppl_increase",
+    "value": 12.073379506774925,
+    "source": "baseline/results/qwen--planner-seed2-v3/raw/summary.json",
+    "pointer": "/conditions/one_shot_history-e2e-50/relative_ppl_increase",
+    "multiplier": 100
+  },
+  {
+    "section": "Tables 3 and 6 / Section 6",
+    "arm": "one_shot_history-imitation-40",
+    "metric": "routed_kept",
+    "value": 40.33129587112052,
+    "source": "baseline/results/qwen--planner-seed2-v3/raw/summary.json",
+    "pointer": "/conditions/one_shot_history-imitation-40/routed_kept",
+    "multiplier": 100
+  },
+  {
+    "section": "Tables 3 and 6 / Section 6",
+    "arm": "one_shot_history-imitation-40",
+    "metric": "relative_ppl_increase",
+    "value": 38.805156465174434,
+    "source": "baseline/results/qwen--planner-seed2-v3/raw/summary.json",
+    "pointer": "/conditions/one_shot_history-imitation-40/relative_ppl_increase",
+    "multiplier": 100
+  },
+  {
+    "section": "Tables 3 and 6 / Section 6",
+    "arm": "one_shot_history-e2e-40",
+    "metric": "routed_kept",
+    "value": 41.37608733942426,
+    "source": "baseline/results/qwen--planner-seed2-v3/raw/summary.json",
+    "pointer": "/conditions/one_shot_history-e2e-40/routed_kept",
+    "multiplier": 100
+  },
+  {
+    "section": "Tables 3 and 6 / Section 6",
+    "arm": "one_shot_history-e2e-40",
+    "metric": "relative_ppl_increase",
+    "value": 21.432195880882002,
+    "source": "baseline/results/qwen--planner-seed2-v3/raw/summary.json",
+    "pointer": "/conditions/one_shot_history-e2e-40/relative_ppl_increase",
+    "multiplier": 100
+  },
+  {
+    "section": "Tables 3 and 6 / Section 6",
+    "arm": "seed1-autoregressive-imitation-50",
+    "metric": "routed_kept",
+    "value": 47.806098973626185,
+    "source": "baseline/results/qwen--planner-seed2-v3/raw/summary.json",
+    "pointer": "/conditions/seed1-autoregressive-imitation-50/routed_kept",
+    "multiplier": 100
+  },
+  {
+    "section": "Tables 3 and 6 / Section 6",
+    "arm": "seed1-autoregressive-imitation-50",
+    "metric": "relative_ppl_increase",
+    "value": 81.00029704382948,
+    "source": "baseline/results/qwen--planner-seed2-v3/raw/summary.json",
+    "pointer": "/conditions/seed1-autoregressive-imitation-50/relative_ppl_increase",
+    "multiplier": 100
+  },
+  {
+    "section": "Tables 3 and 6 / Section 6",
+    "arm": "seed1-autoregressive-e2e-50",
+    "metric": "routed_kept",
+    "value": 51.618308378029035,
+    "source": "baseline/results/qwen--planner-seed2-v3/raw/summary.json",
+    "pointer": "/conditions/seed1-autoregressive-e2e-50/routed_kept",
+    "multiplier": 100
+  },
+  {
+    "section": "Tables 3 and 6 / Section 6",
+    "arm": "seed1-autoregressive-e2e-50",
+    "metric": "relative_ppl_increase",
+    "value": 8.600378625107908,
+    "source": "baseline/results/qwen--planner-seed2-v3/raw/summary.json",
+    "pointer": "/conditions/seed1-autoregressive-e2e-50/relative_ppl_increase",
+    "multiplier": 100
+  },
+  {
+    "section": "Tables 3 and 6 / Section 6",
+    "arm": "seed1-autoregressive-imitation-40",
+    "metric": "routed_kept",
+    "value": 38.83923097606272,
+    "source": "baseline/results/qwen--planner-seed2-v3/raw/summary.json",
+    "pointer": "/conditions/seed1-autoregressive-imitation-40/routed_kept",
+    "multiplier": 100
+  },
+  {
+    "section": "Tables 3 and 6 / Section 6",
+    "arm": "seed1-autoregressive-imitation-40",
+    "metric": "relative_ppl_increase",
+    "value": 133.05894155191726,
+    "source": "baseline/results/qwen--planner-seed2-v3/raw/summary.json",
+    "pointer": "/conditions/seed1-autoregressive-imitation-40/relative_ppl_increase",
+    "multiplier": 100
+  },
+  {
+    "section": "Tables 3 and 6 / Section 6",
+    "arm": "seed1-autoregressive-e2e-40",
+    "metric": "routed_kept",
+    "value": 41.14275705945675,
+    "source": "baseline/results/qwen--planner-seed2-v3/raw/summary.json",
+    "pointer": "/conditions/seed1-autoregressive-e2e-40/routed_kept",
+    "multiplier": 100
+  },
+  {
+    "section": "Tables 3 and 6 / Section 6",
+    "arm": "seed1-autoregressive-e2e-40",
+    "metric": "relative_ppl_increase",
+    "value": 15.703753448411298,
+    "source": "baseline/results/qwen--planner-seed2-v3/raw/summary.json",
+    "pointer": "/conditions/seed1-autoregressive-e2e-40/relative_ppl_increase",
+    "multiplier": 100
+  },
+  {
+    "section": "Tables 3 and 6 / Section 6",
+    "arm": "seed1-one_shot_history-imitation-50",
+    "metric": "routed_kept",
+    "value": 50.52375495615732,
+    "source": "baseline/results/qwen--planner-seed2-v3/raw/summary.json",
+    "pointer": "/conditions/seed1-one_shot_history-imitation-50/routed_kept",
+    "multiplier": 100
+  },
+  {
+    "section": "Tables 3 and 6 / Section 6",
+    "arm": "seed1-one_shot_history-imitation-50",
+    "metric": "relative_ppl_increase",
+    "value": 20.336829798095142,
+    "source": "baseline/results/qwen--planner-seed2-v3/raw/summary.json",
+    "pointer": "/conditions/seed1-one_shot_history-imitation-50/relative_ppl_increase",
+    "multiplier": 100
+  },
+  {
+    "section": "Tables 3 and 6 / Section 6",
+    "arm": "seed1-one_shot_history-e2e-50",
+    "metric": "routed_kept",
+    "value": 51.095112521546056,
+    "source": "baseline/results/qwen--planner-seed2-v3/raw/summary.json",
+    "pointer": "/conditions/seed1-one_shot_history-e2e-50/routed_kept",
+    "multiplier": 100
+  },
+  {
+    "section": "Tables 3 and 6 / Section 6",
+    "arm": "seed1-one_shot_history-e2e-50",
+    "metric": "relative_ppl_increase",
+    "value": 12.36811103537316,
+    "source": "baseline/results/qwen--planner-seed2-v3/raw/summary.json",
+    "pointer": "/conditions/seed1-one_shot_history-e2e-50/relative_ppl_increase",
+    "multiplier": 100
+  },
+  {
+    "section": "Tables 3 and 6 / Section 6",
+    "arm": "seed1-one_shot_history-imitation-40",
+    "metric": "routed_kept",
+    "value": 40.51090908741924,
+    "source": "baseline/results/qwen--planner-seed2-v3/raw/summary.json",
+    "pointer": "/conditions/seed1-one_shot_history-imitation-40/routed_kept",
+    "multiplier": 100
+  },
+  {
+    "section": "Tables 3 and 6 / Section 6",
+    "arm": "seed1-one_shot_history-imitation-40",
+    "metric": "relative_ppl_increase",
+    "value": 38.12223989967134,
+    "source": "baseline/results/qwen--planner-seed2-v3/raw/summary.json",
+    "pointer": "/conditions/seed1-one_shot_history-imitation-40/relative_ppl_increase",
+    "multiplier": 100
+  },
+  {
+    "section": "Tables 3 and 6 / Section 6",
+    "arm": "seed1-one_shot_history-e2e-40",
+    "metric": "routed_kept",
+    "value": 40.90463502650087,
+    "source": "baseline/results/qwen--planner-seed2-v3/raw/summary.json",
+    "pointer": "/conditions/seed1-one_shot_history-e2e-40/routed_kept",
+    "multiplier": 100
+  },
+  {
+    "section": "Tables 3 and 6 / Section 6",
+    "arm": "seed1-one_shot_history-e2e-40",
+    "metric": "relative_ppl_increase",
+    "value": 22.199666432084506,
+    "source": "baseline/results/qwen--planner-seed2-v3/raw/summary.json",
+    "pointer": "/conditions/seed1-one_shot_history-e2e-40/relative_ppl_increase",
+    "multiplier": 100
+  },
+  {
+    "section": "Section 6 ablations",
+    "arm": "autoregressive-e2e-50-minus-one_shot_history-e2e-50",
+    "metric": "relative_ppl_gap",
+    "value": -3.403174103936435,
+    "source": "baseline/results/qwen--planner-seed2-v3/raw/summary.json",
+    "pointer": "/paired/autoregressive-e2e-50-minus-one_shot_history-e2e-50/relative_ppl_gap",
+    "multiplier": 100
+  },
+  {
+    "section": "Section 6 ablations",
+    "arm": "autoregressive-e2e-50-minus-one_shot_history-e2e-50",
+    "metric": "ci95/0",
+    "value": -4.441063322682192,
+    "source": "baseline/results/qwen--planner-seed2-v3/raw/summary.json",
+    "pointer": "/paired/autoregressive-e2e-50-minus-one_shot_history-e2e-50/ci95/0",
+    "multiplier": 100
+  },
+  {
+    "section": "Section 6 ablations",
+    "arm": "autoregressive-e2e-50-minus-one_shot_history-e2e-50",
+    "metric": "ci95/1",
+    "value": -2.3892036724000842,
+    "source": "baseline/results/qwen--planner-seed2-v3/raw/summary.json",
+    "pointer": "/paired/autoregressive-e2e-50-minus-one_shot_history-e2e-50/ci95/1",
+    "multiplier": 100
+  },
+  {
+    "section": "Section 6 ablations",
+    "arm": "autoregressive-e2e-50-minus-autoregressive-imitation-50",
+    "metric": "relative_ppl_gap",
+    "value": -68.07397711845091,
+    "source": "baseline/results/qwen--planner-seed2-v3/raw/summary.json",
+    "pointer": "/paired/autoregressive-e2e-50-minus-autoregressive-imitation-50/relative_ppl_gap",
+    "multiplier": 100
+  },
+  {
+    "section": "Section 6 ablations",
+    "arm": "autoregressive-e2e-50-minus-autoregressive-imitation-50",
+    "metric": "ci95/0",
+    "value": -79.3352322726454,
+    "source": "baseline/results/qwen--planner-seed2-v3/raw/summary.json",
+    "pointer": "/paired/autoregressive-e2e-50-minus-autoregressive-imitation-50/ci95/0",
+    "multiplier": 100
+  },
+  {
+    "section": "Section 6 ablations",
+    "arm": "autoregressive-e2e-50-minus-autoregressive-imitation-50",
+    "metric": "ci95/1",
+    "value": -58.850582635342086,
+    "source": "baseline/results/qwen--planner-seed2-v3/raw/summary.json",
+    "pointer": "/paired/autoregressive-e2e-50-minus-autoregressive-imitation-50/ci95/1",
+    "multiplier": 100
+  },
+  {
+    "section": "Section 6 ablations",
+    "arm": "one_shot_history-e2e-50-minus-one_shot_history-imitation-50",
+    "metric": "relative_ppl_gap",
+    "value": -7.829769685744726,
+    "source": "baseline/results/qwen--planner-seed2-v3/raw/summary.json",
+    "pointer": "/paired/one_shot_history-e2e-50-minus-one_shot_history-imitation-50/relative_ppl_gap",
+    "multiplier": 100
+  },
+  {
+    "section": "Section 6 ablations",
+    "arm": "one_shot_history-e2e-50-minus-one_shot_history-imitation-50",
+    "metric": "ci95/0",
+    "value": -11.069750079629491,
+    "source": "baseline/results/qwen--planner-seed2-v3/raw/summary.json",
+    "pointer": "/paired/one_shot_history-e2e-50-minus-one_shot_history-imitation-50/ci95/0",
+    "multiplier": 100
+  },
+  {
+    "section": "Section 6 ablations",
+    "arm": "one_shot_history-e2e-50-minus-one_shot_history-imitation-50",
+    "metric": "ci95/1",
+    "value": -5.19444971203066,
+    "source": "baseline/results/qwen--planner-seed2-v3/raw/summary.json",
+    "pointer": "/paired/one_shot_history-e2e-50-minus-one_shot_history-imitation-50/ci95/1",
+    "multiplier": 100
+  },
+  {
+    "section": "Section 6 ablations",
+    "arm": "autoregressive-e2e-40-minus-one_shot_history-e2e-40",
+    "metric": "relative_ppl_gap",
+    "value": -6.035437199694027,
+    "source": "baseline/results/qwen--planner-seed2-v3/raw/summary.json",
+    "pointer": "/paired/autoregressive-e2e-40-minus-one_shot_history-e2e-40/relative_ppl_gap",
+    "multiplier": 100
+  },
+  {
+    "section": "Section 6 ablations",
+    "arm": "autoregressive-e2e-40-minus-one_shot_history-e2e-40",
+    "metric": "ci95/0",
+    "value": -7.612951811654583,
+    "source": "baseline/results/qwen--planner-seed2-v3/raw/summary.json",
+    "pointer": "/paired/autoregressive-e2e-40-minus-one_shot_history-e2e-40/ci95/0",
+    "multiplier": 100
+  },
+  {
+    "section": "Section 6 ablations",
+    "arm": "autoregressive-e2e-40-minus-one_shot_history-e2e-40",
+    "metric": "ci95/1",
+    "value": -4.582909647974659,
+    "source": "baseline/results/qwen--planner-seed2-v3/raw/summary.json",
+    "pointer": "/paired/autoregressive-e2e-40-minus-one_shot_history-e2e-40/ci95/1",
+    "multiplier": 100
+  },
+  {
+    "section": "Section 6 ablations",
+    "arm": "autoregressive-e2e-40-minus-autoregressive-imitation-40",
+    "metric": "relative_ppl_gap",
+    "value": -97.14428108029043,
+    "source": "baseline/results/qwen--planner-seed2-v3/raw/summary.json",
+    "pointer": "/paired/autoregressive-e2e-40-minus-autoregressive-imitation-40/relative_ppl_gap",
+    "multiplier": 100
+  },
+  {
+    "section": "Section 6 ablations",
+    "arm": "autoregressive-e2e-40-minus-autoregressive-imitation-40",
+    "metric": "ci95/0",
+    "value": -114.26012645133623,
+    "source": "baseline/results/qwen--planner-seed2-v3/raw/summary.json",
+    "pointer": "/paired/autoregressive-e2e-40-minus-autoregressive-imitation-40/ci95/0",
+    "multiplier": 100
+  },
+  {
+    "section": "Section 6 ablations",
+    "arm": "autoregressive-e2e-40-minus-autoregressive-imitation-40",
+    "metric": "ci95/1",
+    "value": -83.21414590145548,
+    "source": "baseline/results/qwen--planner-seed2-v3/raw/summary.json",
+    "pointer": "/paired/autoregressive-e2e-40-minus-autoregressive-imitation-40/ci95/1",
+    "multiplier": 100
+  },
+  {
+    "section": "Section 6 ablations",
+    "arm": "one_shot_history-e2e-40-minus-one_shot_history-imitation-40",
+    "metric": "relative_ppl_gap",
+    "value": -17.372960584292432,
+    "source": "baseline/results/qwen--planner-seed2-v3/raw/summary.json",
+    "pointer": "/paired/one_shot_history-e2e-40-minus-one_shot_history-imitation-40/relative_ppl_gap",
+    "multiplier": 100
+  },
+  {
+    "section": "Section 6 ablations",
+    "arm": "one_shot_history-e2e-40-minus-one_shot_history-imitation-40",
+    "metric": "ci95/0",
+    "value": -22.40642753804191,
+    "source": "baseline/results/qwen--planner-seed2-v3/raw/summary.json",
+    "pointer": "/paired/one_shot_history-e2e-40-minus-one_shot_history-imitation-40/ci95/0",
+    "multiplier": 100
+  },
+  {
+    "section": "Section 6 ablations",
+    "arm": "one_shot_history-e2e-40-minus-one_shot_history-imitation-40",
+    "metric": "ci95/1",
+    "value": -13.287886913800207,
+    "source": "baseline/results/qwen--planner-seed2-v3/raw/summary.json",
+    "pointer": "/paired/one_shot_history-e2e-40-minus-one_shot_history-imitation-40/ci95/1",
+    "multiplier": 100
+  },
+  {
+    "section": "Section 6 ablations",
+    "arm": "seed1-autoregressive-e2e-minus-imitation-50",
+    "metric": "relative_ppl_gap",
+    "value": -72.39991841872157,
+    "source": "baseline/results/qwen--planner-seed2-v3/raw/summary.json",
+    "pointer": "/paired/seed1-autoregressive-e2e-minus-imitation-50/relative_ppl_gap",
+    "multiplier": 100
+  },
+  {
+    "section": "Section 6 ablations",
+    "arm": "seed1-autoregressive-e2e-minus-imitation-50",
+    "metric": "ci95/0",
+    "value": -82.40030144442952,
+    "source": "baseline/results/qwen--planner-seed2-v3/raw/summary.json",
+    "pointer": "/paired/seed1-autoregressive-e2e-minus-imitation-50/ci95/0",
+    "multiplier": 100
+  },
+  {
+    "section": "Section 6 ablations",
+    "arm": "seed1-autoregressive-e2e-minus-imitation-50",
+    "metric": "ci95/1",
+    "value": -63.323056869582174,
+    "source": "baseline/results/qwen--planner-seed2-v3/raw/summary.json",
+    "pointer": "/paired/seed1-autoregressive-e2e-minus-imitation-50/ci95/1",
+    "multiplier": 100
+  },
+  {
+    "section": "Section 6 ablations",
+    "arm": "seed1-autoregressive-e2e-minus-imitation-40",
+    "metric": "relative_ppl_gap",
+    "value": -117.35518810350595,
+    "source": "baseline/results/qwen--planner-seed2-v3/raw/summary.json",
+    "pointer": "/paired/seed1-autoregressive-e2e-minus-imitation-40/relative_ppl_gap",
+    "multiplier": 100
+  },
+  {
+    "section": "Section 6 ablations",
+    "arm": "seed1-autoregressive-e2e-minus-imitation-40",
+    "metric": "ci95/0",
+    "value": -135.87640191059336,
+    "source": "baseline/results/qwen--planner-seed2-v3/raw/summary.json",
+    "pointer": "/paired/seed1-autoregressive-e2e-minus-imitation-40/ci95/0",
+    "multiplier": 100
+  },
+  {
+    "section": "Section 6 ablations",
+    "arm": "seed1-autoregressive-e2e-minus-imitation-40",
+    "metric": "ci95/1",
+    "value": -102.10231971518635,
+    "source": "baseline/results/qwen--planner-seed2-v3/raw/summary.json",
+    "pointer": "/paired/seed1-autoregressive-e2e-minus-imitation-40/ci95/1",
+    "multiplier": 100
+  },
+  {
+    "section": "Section 6 ablations",
+    "arm": "seed1-one_shot_history-e2e-minus-imitation-50",
+    "metric": "relative_ppl_gap",
+    "value": -7.968718762721984,
+    "source": "baseline/results/qwen--planner-seed2-v3/raw/summary.json",
+    "pointer": "/paired/seed1-one_shot_history-e2e-minus-imitation-50/relative_ppl_gap",
+    "multiplier": 100
+  },
+  {
+    "section": "Section 6 ablations",
+    "arm": "seed1-one_shot_history-e2e-minus-imitation-50",
+    "metric": "ci95/0",
+    "value": -11.682873156278557,
+    "source": "baseline/results/qwen--planner-seed2-v3/raw/summary.json",
+    "pointer": "/paired/seed1-one_shot_history-e2e-minus-imitation-50/ci95/0",
+    "multiplier": 100
+  },
+  {
+    "section": "Section 6 ablations",
+    "arm": "seed1-one_shot_history-e2e-minus-imitation-50",
+    "metric": "ci95/1",
+    "value": -4.824054586446979,
+    "source": "baseline/results/qwen--planner-seed2-v3/raw/summary.json",
+    "pointer": "/paired/seed1-one_shot_history-e2e-minus-imitation-50/ci95/1",
+    "multiplier": 100
+  },
+  {
+    "section": "Section 6 ablations",
+    "arm": "seed1-one_shot_history-e2e-minus-imitation-40",
+    "metric": "relative_ppl_gap",
+    "value": -15.92257346758684,
+    "source": "baseline/results/qwen--planner-seed2-v3/raw/summary.json",
+    "pointer": "/paired/seed1-one_shot_history-e2e-minus-imitation-40/relative_ppl_gap",
+    "multiplier": 100
+  },
+  {
+    "section": "Section 6 ablations",
+    "arm": "seed1-one_shot_history-e2e-minus-imitation-40",
+    "metric": "ci95/0",
+    "value": -21.08566281573414,
+    "source": "baseline/results/qwen--planner-seed2-v3/raw/summary.json",
+    "pointer": "/paired/seed1-one_shot_history-e2e-minus-imitation-40/ci95/0",
+    "multiplier": 100
+  },
+  {
+    "section": "Section 6 ablations",
+    "arm": "seed1-one_shot_history-e2e-minus-imitation-40",
+    "metric": "ci95/1",
+    "value": -11.657247262343901,
+    "source": "baseline/results/qwen--planner-seed2-v3/raw/summary.json",
+    "pointer": "/paired/seed1-one_shot_history-e2e-minus-imitation-40/ci95/1",
+    "multiplier": 100
+  },
+  {
+    "section": "Section 6 ablations",
+    "arm": "seed1-autoregressive-minus-one-shot-50",
+    "metric": "relative_ppl_gap",
+    "value": -3.7677324102652525,
+    "source": "baseline/results/qwen--planner-seed2-v3/raw/summary.json",
+    "pointer": "/paired/seed1-autoregressive-minus-one-shot-50/relative_ppl_gap",
+    "multiplier": 100
+  },
+  {
+    "section": "Section 6 ablations",
+    "arm": "seed1-autoregressive-minus-one-shot-50",
+    "metric": "ci95/0",
+    "value": -4.955674276733188,
+    "source": "baseline/results/qwen--planner-seed2-v3/raw/summary.json",
+    "pointer": "/paired/seed1-autoregressive-minus-one-shot-50/ci95/0",
+    "multiplier": 100
+  },
+  {
+    "section": "Section 6 ablations",
+    "arm": "seed1-autoregressive-minus-one-shot-50",
+    "metric": "ci95/1",
+    "value": -2.696542654705432,
+    "source": "baseline/results/qwen--planner-seed2-v3/raw/summary.json",
+    "pointer": "/paired/seed1-autoregressive-minus-one-shot-50/ci95/1",
+    "multiplier": 100
+  },
+  {
+    "section": "Section 6 ablations",
+    "arm": "seed1-autoregressive-minus-one-shot-40",
+    "metric": "relative_ppl_gap",
+    "value": -6.4959129836732075,
+    "source": "baseline/results/qwen--planner-seed2-v3/raw/summary.json",
+    "pointer": "/paired/seed1-autoregressive-minus-one-shot-40/relative_ppl_gap",
+    "multiplier": 100
+  },
+  {
+    "section": "Section 6 ablations",
+    "arm": "seed1-autoregressive-minus-one-shot-40",
+    "metric": "ci95/0",
+    "value": -8.227198458343155,
+    "source": "baseline/results/qwen--planner-seed2-v3/raw/summary.json",
+    "pointer": "/paired/seed1-autoregressive-minus-one-shot-40/ci95/0",
+    "multiplier": 100
+  },
+  {
+    "section": "Section 6 ablations",
+    "arm": "seed1-autoregressive-minus-one-shot-40",
+    "metric": "ci95/1",
+    "value": -4.986972728749847,
+    "source": "baseline/results/qwen--planner-seed2-v3/raw/summary.json",
+    "pointer": "/paired/seed1-autoregressive-minus-one-shot-40/ci95/1",
+    "multiplier": 100
+  },
+  {
+    "section": "Tables 3 and 6",
+    "arm": "hidden only 40",
+    "metric": "routed_kept",
+    "value": 39.97082967030091,
+    "source": "baseline/results/planner--planner-v1/raw/one_shot_hidden/budget-40/evaluation.json",
+    "pointer": "/overall/routed_kept",
+    "multiplier": 100
+  },
+  {
+    "section": "Tables 3 and 6",
+    "arm": "hidden only 40",
+    "metric": "relative_ppl_increase",
+    "value": 113.55417336106956,
+    "source": "baseline/results/planner--planner-v1/raw/one_shot_hidden/budget-40/evaluation.json",
+    "pointer": "/overall/relative_ppl_increase",
+    "multiplier": 100
+  },
+  {
+    "section": "Tables 3 and 6",
+    "arm": "hidden only 50",
+    "metric": "routed_kept",
+    "value": 49.93001220950645,
+    "source": "baseline/results/planner--planner-v1/raw/one_shot_hidden/budget-50/evaluation.json",
+    "pointer": "/overall/routed_kept",
+    "multiplier": 100
+  },
+  {
+    "section": "Tables 3 and 6",
+    "arm": "hidden only 50",
+    "metric": "relative_ppl_increase",
+    "value": 90.4696393637847,
+    "source": "baseline/results/planner--planner-v1/raw/one_shot_hidden/budget-50/evaluation.json",
+    "pointer": "/overall/relative_ppl_increase",
+    "multiplier": 100
+  },
+  {
+    "section": "Section 6 ablations",
+    "arm": "hidden imitation",
+    "metric": "relative_ppl_increase_pct",
+    "value": 18.886973252391776,
+    "source": "baseline/results/qwen--imitation-flex-v1/comparison.json",
+    "pointer": "/results/hidden/conditions/imitation/relative_ppl_increase_pct",
+    "multiplier": 1
+  },
+  {
+    "section": "Section 6 ablations",
+    "arm": "hidden imitation",
+    "metric": "retention",
+    "value": 50.170038532937276,
+    "source": "baseline/results/qwen--imitation-flex-v1/comparison.json",
+    "pointer": "/results/hidden/conditions/imitation/retention",
+    "multiplier": 100
+  },
+  {
+    "section": "Section 6 ablations",
+    "arm": "hidden e2e_2m",
+    "metric": "relative_ppl_increase_pct",
+    "value": 3.9150826291369705,
+    "source": "baseline/results/qwen--imitation-flex-v1/comparison.json",
+    "pointer": "/results/hidden/conditions/e2e_2m/relative_ppl_increase_pct",
+    "multiplier": 1
+  },
+  {
+    "section": "Section 6 ablations",
+    "arm": "hidden e2e_2m",
+    "metric": "retention",
+    "value": 50.18811756863425,
+    "source": "baseline/results/qwen--imitation-flex-v1/comparison.json",
+    "pointer": "/results/hidden/conditions/e2e_2m/retention",
+    "multiplier": 100
+  },
+  {
+    "section": "Section 6 ablations",
+    "arm": "hidden e2e_12m",
+    "metric": "relative_ppl_increase_pct",
+    "value": 2.640604842764795,
+    "source": "baseline/results/qwen--imitation-flex-v1/comparison.json",
+    "pointer": "/results/hidden/conditions/e2e_12m/relative_ppl_increase_pct",
+    "multiplier": 1
+  },
+  {
+    "section": "Section 6 ablations",
+    "arm": "hidden e2e_12m",
+    "metric": "retention",
+    "value": 50.59664818498698,
+    "source": "baseline/results/qwen--imitation-flex-v1/comparison.json",
+    "pointer": "/results/hidden/conditions/e2e_12m/retention",
+    "multiplier": 100
+  },
+  {
+    "section": "Section 6 ablations",
+    "arm": "hidden 12M",
+    "metric": "ratio",
+    "value": 7.152517842319993,
+    "source": "baseline/results/qwen--imitation-flex-v1/comparison.json",
+    "pointer": "/results/hidden/paired/e2e_12m/ratio",
+    "multiplier": 1
+  },
+  {
+    "section": "Section 6 ablations",
+    "arm": "hidden 12M",
+    "metric": "ratio_ci95/0",
+    "value": 5.9456916360709995,
+    "source": "baseline/results/qwen--imitation-flex-v1/comparison.json",
+    "pointer": "/results/hidden/paired/e2e_12m/ratio_ci95/0",
+    "multiplier": 1
+  },
+  {
+    "section": "Section 6 ablations",
+    "arm": "hidden 12M",
+    "metric": "ratio_ci95/1",
+    "value": 8.619739702786573,
+    "source": "baseline/results/qwen--imitation-flex-v1/comparison.json",
+    "pointer": "/results/hidden/paired/e2e_12m/ratio_ci95/1",
+    "multiplier": 1
+  },
+  {
+    "section": "Section 6 ablations",
+    "arm": "binary imitation",
+    "metric": "relative_ppl_increase_pct",
+    "value": 24.494899017985286,
+    "source": "baseline/results/qwen--imitation-flex-v1/comparison.json",
+    "pointer": "/results/binary/conditions/imitation/relative_ppl_increase_pct",
+    "multiplier": 1
+  },
+  {
+    "section": "Section 6 ablations",
+    "arm": "binary imitation",
+    "metric": "retention",
+    "value": 49.67602957653918,
+    "source": "baseline/results/qwen--imitation-flex-v1/comparison.json",
+    "pointer": "/results/binary/conditions/imitation/retention",
+    "multiplier": 100
+  },
+  {
+    "section": "Section 6 ablations",
+    "arm": "binary e2e_2m",
+    "metric": "relative_ppl_increase_pct",
+    "value": 5.353158721245348,
+    "source": "baseline/results/qwen--imitation-flex-v1/comparison.json",
+    "pointer": "/results/binary/conditions/e2e_2m/relative_ppl_increase_pct",
+    "multiplier": 1
+  },
+  {
+    "section": "Section 6 ablations",
+    "arm": "binary e2e_2m",
+    "metric": "retention",
+    "value": 50.445718984327605,
+    "source": "baseline/results/qwen--imitation-flex-v1/comparison.json",
+    "pointer": "/results/binary/conditions/e2e_2m/retention",
+    "multiplier": 100
+  },
+  {
+    "section": "Section 6 ablations",
+    "arm": "binary e2e_12m",
+    "metric": "relative_ppl_increase_pct",
+    "value": 3.8586578346818827,
+    "source": "baseline/results/qwen--imitation-flex-v1/comparison.json",
+    "pointer": "/results/binary/conditions/e2e_12m/relative_ppl_increase_pct",
+    "multiplier": 1
+  },
+  {
+    "section": "Section 6 ablations",
+    "arm": "binary e2e_12m",
+    "metric": "retention",
+    "value": 50.65131020085556,
+    "source": "baseline/results/qwen--imitation-flex-v1/comparison.json",
+    "pointer": "/results/binary/conditions/e2e_12m/retention",
+    "multiplier": 100
+  },
+  {
+    "section": "Section 6 ablations",
+    "arm": "binary 12M",
+    "metric": "ratio",
+    "value": 6.348036044508389,
+    "source": "baseline/results/qwen--imitation-flex-v1/comparison.json",
+    "pointer": "/results/binary/paired/e2e_12m/ratio",
+    "multiplier": 1
+  },
+  {
+    "section": "Section 6 ablations",
+    "arm": "binary 12M",
+    "metric": "ratio_ci95/0",
+    "value": 5.474211533409844,
+    "source": "baseline/results/qwen--imitation-flex-v1/comparison.json",
+    "pointer": "/results/binary/paired/e2e_12m/ratio_ci95/0",
+    "multiplier": 1
+  },
+  {
+    "section": "Section 6 ablations",
+    "arm": "binary 12M",
+    "metric": "ratio_ci95/1",
+    "value": 7.451817931875136,
+    "source": "baseline/results/qwen--imitation-flex-v1/comparison.json",
+    "pointer": "/results/binary/paired/e2e_12m/ratio_ci95/1",
+    "multiplier": 1
+  },
+  {
+    "section": "Section 6 ablations",
+    "arm": "Exact",
+    "metric": "relative_ppl_increase_pct",
+    "value": 15.204136570674004,
+    "source": "baseline/results/qwen--imitation-flex-v1/budget-policy.json",
+    "pointer": "/arms/Exact/relative_ppl_increase_pct",
+    "multiplier": 1
+  },
+  {
+    "section": "Section 6 ablations",
+    "arm": "Exact",
+    "metric": "retention",
+    "value": 49.99999993410999,
+    "source": "baseline/results/qwen--imitation-flex-v1/budget-policy.json",
+    "pointer": "/arms/Exact/retention",
+    "multiplier": 100
+  },
+  {
+    "section": "Section 6 ablations",
+    "arm": "Flexible",
+    "metric": "relative_ppl_increase_pct",
+    "value": 3.9150826291369705,
+    "source": "baseline/results/qwen--imitation-flex-v1/budget-policy.json",
+    "pointer": "/arms/Flexible/relative_ppl_increase_pct",
+    "multiplier": 1
+  },
+  {
+    "section": "Section 6 ablations",
+    "arm": "Flexible",
+    "metric": "retention",
+    "value": 50.18811756863425,
+    "source": "baseline/results/qwen--imitation-flex-v1/budget-policy.json",
+    "pointer": "/arms/Flexible/retention",
+    "multiplier": 100
+  },
+  {
+    "section": "Section 6 ablations",
+    "arm": "Flexible",
+    "metric": "p05",
+    "value": 28.550934195518497,
+    "source": "baseline/results/qwen--imitation-flex-v1/budget-policy.json",
+    "pointer": "/flexible_token_retention/quantiles/p05",
+    "multiplier": 100
+  },
+  {
+    "section": "Section 6 ablations",
+    "arm": "Flexible",
+    "metric": "p95",
+    "value": 77.84355878829953,
+    "source": "baseline/results/qwen--imitation-flex-v1/budget-policy.json",
+    "pointer": "/flexible_token_retention/quantiles/p95",
+    "multiplier": 100
+  },
+  {
+    "section": "Section 6 ablations",
+    "arm": "Nearest centroid",
+    "metric": "dense_perplexity",
+    "value": 5.893385131043404,
+    "source": "baseline/results/neuro--neuro-controls-v1/raw/oracle/evaluation.json",
+    "pointer": "/overall/dense_perplexity",
+    "multiplier": 1
+  },
+  {
+    "section": "Section 6 ablations",
+    "arm": "Nearest centroid",
+    "metric": "student_perplexity",
+    "value": 76.5655729900664,
+    "source": "baseline/results/neuro--neuro-controls-v1/raw/oracle/evaluation.json",
+    "pointer": "/overall/student_perplexity",
+    "multiplier": 1
+  },
+  {
+    "section": "Section 6 ablations",
+    "arm": "Nearest centroid",
+    "metric": "routed_kept",
+    "value": 50.012244723241004,
+    "source": "baseline/results/neuro--neuro-controls-v1/raw/oracle/evaluation.json",
+    "pointer": "/overall/routed_kept",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 2 / Figure 2",
+    "arm": "d00 with history",
+    "metric": "relative_increase",
+    "value": 12.674783370562665,
+    "source": "commit-depth/comparison.json",
+    "pointer": "/arms/0/relative_increase",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 2 / Figure 2",
+    "arm": "d00 with history",
+    "metric": "text_retention",
+    "value": 52.0671281851496,
+    "source": "commit-depth/comparison.json",
+    "pointer": "/arms/0/text_retention",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 2 / Figure 2",
+    "arm": "d00 with history",
+    "metric": "gsm8k_accuracy",
+    "value": 48.9764973464746,
+    "source": "commit-depth/comparison.json",
+    "pointer": "/arms/0/gsm8k_accuracy",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 2 / Figure 2",
+    "arm": "d00 with history",
+    "metric": "gsm8k_retention",
+    "value": 50.80660822455295,
+    "source": "commit-depth/comparison.json",
+    "pointer": "/arms/0/gsm8k_retention",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 2 / Figure 2",
+    "arm": "d00 with history",
+    "metric": "ppl_increase_ci/0",
+    "value": 11.681029171982637,
+    "source": "commit-depth/comparison.json",
+    "pointer": "/arms/0/ppl_increase_ci/0",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 2 / Figure 2",
+    "arm": "d00 with history",
+    "metric": "ppl_increase_ci/1",
+    "value": 13.675552629221599,
+    "source": "commit-depth/comparison.json",
+    "pointer": "/arms/0/ppl_increase_ci/1",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 2 / Figure 2",
+    "arm": "d00 with history",
+    "metric": "perplexity",
+    "value": 6.640358929596106,
+    "source": "commit-depth/comparison.json",
+    "pointer": "/arms/0/perplexity",
+    "multiplier": 1
+  },
+  {
+    "section": "Table 2 / Figure 2",
+    "arm": "d00 with history",
+    "metric": "dense_perplexity",
+    "value": 5.893385131043404,
+    "source": "commit-depth/comparison.json",
+    "pointer": "/arms/0/dense_perplexity",
+    "multiplier": 1
+  },
+  {
+    "section": "Table 2 / Figure 2",
+    "arm": "d00 without history",
+    "metric": "relative_increase",
+    "value": 26.5080345196991,
+    "source": "commit-depth/comparison.json",
+    "pointer": "/arms/1/relative_increase",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 2 / Figure 2",
+    "arm": "d00 without history",
+    "metric": "text_retention",
+    "value": 50.3003840608015,
+    "source": "commit-depth/comparison.json",
+    "pointer": "/arms/1/text_retention",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 2 / Figure 2",
+    "arm": "d00 without history",
+    "metric": "gsm8k_accuracy",
+    "value": 21.75890826383624,
+    "source": "commit-depth/comparison.json",
+    "pointer": "/arms/1/gsm8k_accuracy",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 2 / Figure 2",
+    "arm": "d00 without history",
+    "metric": "gsm8k_retention",
+    "value": 49.831473616104546,
+    "source": "commit-depth/comparison.json",
+    "pointer": "/arms/1/gsm8k_retention",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 2 / Figure 2",
+    "arm": "d00 without history",
+    "metric": "ppl_increase_ci/0",
+    "value": 23.88992323278182,
+    "source": "commit-depth/comparison.json",
+    "pointer": "/arms/1/ppl_increase_ci/0",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 2 / Figure 2",
+    "arm": "d00 without history",
+    "metric": "ppl_increase_ci/1",
+    "value": 29.283519308853993,
+    "source": "commit-depth/comparison.json",
+    "pointer": "/arms/1/ppl_increase_ci/1",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 2 / Figure 2",
+    "arm": "d00 without history",
+    "metric": "perplexity",
+    "value": 7.455605695959203,
+    "source": "commit-depth/comparison.json",
+    "pointer": "/arms/1/perplexity",
+    "multiplier": 1
+  },
+  {
+    "section": "Table 2 / Figure 2",
+    "arm": "d00 without history",
+    "metric": "dense_perplexity",
+    "value": 5.893385131043404,
+    "source": "commit-depth/comparison.json",
+    "pointer": "/arms/1/dense_perplexity",
+    "multiplier": 1
+  },
+  {
+    "section": "Table 2 / Figure 2",
+    "arm": "d02 with history",
+    "metric": "relative_increase",
+    "value": 8.600378625107908,
+    "source": "commit-depth/comparison.json",
+    "pointer": "/arms/2/relative_increase",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 2 / Figure 2",
+    "arm": "d02 with history",
+    "metric": "text_retention",
+    "value": 51.618308378029035,
+    "source": "commit-depth/comparison.json",
+    "pointer": "/arms/2/text_retention",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 2 / Figure 2",
+    "arm": "d02 with history",
+    "metric": "gsm8k_accuracy",
+    "value": 55.193328278999246,
+    "source": "commit-depth/comparison.json",
+    "pointer": "/arms/2/gsm8k_accuracy",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 2 / Figure 2",
+    "arm": "d02 with history",
+    "metric": "gsm8k_retention",
+    "value": 49.434042232270656,
+    "source": "commit-depth/comparison.json",
+    "pointer": "/arms/2/gsm8k_retention",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 2 / Figure 2",
+    "arm": "d02 with history",
+    "metric": "ppl_increase_ci/0",
+    "value": 7.890196276896484,
+    "source": "commit-depth/comparison.json",
+    "pointer": "/arms/2/ppl_increase_ci/0",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 2 / Figure 2",
+    "arm": "d02 with history",
+    "metric": "ppl_increase_ci/1",
+    "value": 9.353217975510772,
+    "source": "commit-depth/comparison.json",
+    "pointer": "/arms/2/ppl_increase_ci/1",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 2 / Figure 2",
+    "arm": "d02 with history",
+    "metric": "perplexity",
+    "value": 6.400238566148949,
+    "source": "commit-depth/comparison.json",
+    "pointer": "/arms/2/perplexity",
+    "multiplier": 1
+  },
+  {
+    "section": "Table 2 / Figure 2",
+    "arm": "d02 with history",
+    "metric": "dense_perplexity",
+    "value": 5.893385131043404,
+    "source": "commit-depth/comparison.json",
+    "pointer": "/arms/2/dense_perplexity",
+    "multiplier": 1
+  },
+  {
+    "section": "Table 2 / Figure 2",
+    "arm": "d02 without history",
+    "metric": "relative_increase",
+    "value": 10.994567783080464,
+    "source": "commit-depth/comparison.json",
+    "pointer": "/arms/3/relative_increase",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 2 / Figure 2",
+    "arm": "d02 without history",
+    "metric": "text_retention",
+    "value": 51.5814677379222,
+    "source": "commit-depth/comparison.json",
+    "pointer": "/arms/3/text_retention",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 2 / Figure 2",
+    "arm": "d02 without history",
+    "metric": "gsm8k_accuracy",
+    "value": 42.91129643669447,
+    "source": "commit-depth/comparison.json",
+    "pointer": "/arms/3/gsm8k_accuracy",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 2 / Figure 2",
+    "arm": "d02 without history",
+    "metric": "gsm8k_retention",
+    "value": 48.84639300209939,
+    "source": "commit-depth/comparison.json",
+    "pointer": "/arms/3/gsm8k_retention",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 2 / Figure 2",
+    "arm": "d02 without history",
+    "metric": "ppl_increase_ci/0",
+    "value": 9.884263606599168,
+    "source": "commit-depth/comparison.json",
+    "pointer": "/arms/3/ppl_increase_ci/0",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 2 / Figure 2",
+    "arm": "d02 without history",
+    "metric": "ppl_increase_ci/1",
+    "value": 12.128062311080038,
+    "source": "commit-depth/comparison.json",
+    "pointer": "/arms/3/ppl_increase_ci/1",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 2 / Figure 2",
+    "arm": "d02 without history",
+    "metric": "perplexity",
+    "value": 6.541337353993957,
+    "source": "commit-depth/comparison.json",
+    "pointer": "/arms/3/perplexity",
+    "multiplier": 1
+  },
+  {
+    "section": "Table 2 / Figure 2",
+    "arm": "d02 without history",
+    "metric": "dense_perplexity",
+    "value": 5.893385131043404,
+    "source": "commit-depth/comparison.json",
+    "pointer": "/arms/3/dense_perplexity",
+    "multiplier": 1
+  },
+  {
+    "section": "Table 2 / Figure 2",
+    "arm": "d04 with history",
+    "metric": "relative_increase",
+    "value": 7.822724754507178,
+    "source": "commit-depth/comparison.json",
+    "pointer": "/arms/4/relative_increase",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 2 / Figure 2",
+    "arm": "d04 with history",
+    "metric": "text_retention",
+    "value": 50.96901201866848,
+    "source": "commit-depth/comparison.json",
+    "pointer": "/arms/4/text_retention",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 2 / Figure 2",
+    "arm": "d04 with history",
+    "metric": "gsm8k_accuracy",
+    "value": 56.55799848369977,
+    "source": "commit-depth/comparison.json",
+    "pointer": "/arms/4/gsm8k_accuracy",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 2 / Figure 2",
+    "arm": "d04 with history",
+    "metric": "gsm8k_retention",
+    "value": 49.642067261991635,
+    "source": "commit-depth/comparison.json",
+    "pointer": "/arms/4/gsm8k_retention",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 2 / Figure 2",
+    "arm": "d04 with history",
+    "metric": "ppl_increase_ci/0",
+    "value": 7.086921572756512,
+    "source": "commit-depth/comparison.json",
+    "pointer": "/arms/4/ppl_increase_ci/0",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 2 / Figure 2",
+    "arm": "d04 with history",
+    "metric": "ppl_increase_ci/1",
+    "value": 8.55498574074009,
+    "source": "commit-depth/comparison.json",
+    "pointer": "/arms/4/ppl_increase_ci/1",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 2 / Figure 2",
+    "arm": "d04 with history",
+    "metric": "perplexity",
+    "value": 6.354408428567982,
+    "source": "commit-depth/comparison.json",
+    "pointer": "/arms/4/perplexity",
+    "multiplier": 1
+  },
+  {
+    "section": "Table 2 / Figure 2",
+    "arm": "d04 with history",
+    "metric": "dense_perplexity",
+    "value": 5.893385131043404,
+    "source": "commit-depth/comparison.json",
+    "pointer": "/arms/4/dense_perplexity",
+    "multiplier": 1
+  },
+  {
+    "section": "Table 2 / Figure 2",
+    "arm": "d04 without history",
+    "metric": "relative_increase",
+    "value": 7.850720739361624,
+    "source": "commit-depth/comparison.json",
+    "pointer": "/arms/5/relative_increase",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 2 / Figure 2",
+    "arm": "d04 without history",
+    "metric": "text_retention",
+    "value": 51.14175995606901,
+    "source": "commit-depth/comparison.json",
+    "pointer": "/arms/5/text_retention",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 2 / Figure 2",
+    "arm": "d04 without history",
+    "metric": "gsm8k_accuracy",
+    "value": 51.78165276724791,
+    "source": "commit-depth/comparison.json",
+    "pointer": "/arms/5/gsm8k_accuracy",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 2 / Figure 2",
+    "arm": "d04 without history",
+    "metric": "gsm8k_retention",
+    "value": 48.48357930223809,
+    "source": "commit-depth/comparison.json",
+    "pointer": "/arms/5/gsm8k_retention",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 2 / Figure 2",
+    "arm": "d04 without history",
+    "metric": "ppl_increase_ci/0",
+    "value": 7.156047215634798,
+    "source": "commit-depth/comparison.json",
+    "pointer": "/arms/5/ppl_increase_ci/0",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 2 / Figure 2",
+    "arm": "d04 without history",
+    "metric": "ppl_increase_ci/1",
+    "value": 8.517315586039782,
+    "source": "commit-depth/comparison.json",
+    "pointer": "/arms/5/ppl_increase_ci/1",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 2 / Figure 2",
+    "arm": "d04 without history",
+    "metric": "perplexity",
+    "value": 6.356058339776683,
+    "source": "commit-depth/comparison.json",
+    "pointer": "/arms/5/perplexity",
+    "multiplier": 1
+  },
+  {
+    "section": "Table 2 / Figure 2",
+    "arm": "d04 without history",
+    "metric": "dense_perplexity",
+    "value": 5.893385131043404,
+    "source": "commit-depth/comparison.json",
+    "pointer": "/arms/5/dense_perplexity",
+    "multiplier": 1
+  },
+  {
+    "section": "Table 2 / Figure 2",
+    "arm": "d08 with history",
+    "metric": "relative_increase",
+    "value": 5.4882571630335875,
+    "source": "commit-depth/comparison.json",
+    "pointer": "/arms/6/relative_increase",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 2 / Figure 2",
+    "arm": "d08 with history",
+    "metric": "text_retention",
+    "value": 50.43936023457958,
+    "source": "commit-depth/comparison.json",
+    "pointer": "/arms/6/text_retention",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 2 / Figure 2",
+    "arm": "d08 with history",
+    "metric": "gsm8k_accuracy",
+    "value": 57.4677786201668,
+    "source": "commit-depth/comparison.json",
+    "pointer": "/arms/6/gsm8k_accuracy",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 2 / Figure 2",
+    "arm": "d08 with history",
+    "metric": "gsm8k_retention",
+    "value": 49.64003387790146,
+    "source": "commit-depth/comparison.json",
+    "pointer": "/arms/6/gsm8k_retention",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 2 / Figure 2",
+    "arm": "d08 with history",
+    "metric": "ppl_increase_ci/0",
+    "value": 4.944912857809908,
+    "source": "commit-depth/comparison.json",
+    "pointer": "/arms/6/ppl_increase_ci/0",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 2 / Figure 2",
+    "arm": "d08 with history",
+    "metric": "ppl_increase_ci/1",
+    "value": 6.042942678475932,
+    "source": "commit-depth/comparison.json",
+    "pointer": "/arms/6/ppl_increase_ci/1",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 2 / Figure 2",
+    "arm": "d08 with history",
+    "metric": "perplexity",
+    "value": 6.21682926264305,
+    "source": "commit-depth/comparison.json",
+    "pointer": "/arms/6/perplexity",
+    "multiplier": 1
+  },
+  {
+    "section": "Table 2 / Figure 2",
+    "arm": "d08 with history",
+    "metric": "dense_perplexity",
+    "value": 5.893385131043404,
+    "source": "commit-depth/comparison.json",
+    "pointer": "/arms/6/dense_perplexity",
+    "multiplier": 1
+  },
+  {
+    "section": "Table 2 / Figure 2",
+    "arm": "d08 without history",
+    "metric": "relative_increase",
+    "value": 5.20764246509968,
+    "source": "commit-depth/comparison.json",
+    "pointer": "/arms/7/relative_increase",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 2 / Figure 2",
+    "arm": "d08 without history",
+    "metric": "text_retention",
+    "value": 50.59141376123828,
+    "source": "commit-depth/comparison.json",
+    "pointer": "/arms/7/text_retention",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 2 / Figure 2",
+    "arm": "d08 without history",
+    "metric": "gsm8k_accuracy",
+    "value": 54.359363153904475,
+    "source": "commit-depth/comparison.json",
+    "pointer": "/arms/7/gsm8k_accuracy",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 2 / Figure 2",
+    "arm": "d08 without history",
+    "metric": "gsm8k_retention",
+    "value": 49.87478945362622,
+    "source": "commit-depth/comparison.json",
+    "pointer": "/arms/7/gsm8k_retention",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 2 / Figure 2",
+    "arm": "d08 without history",
+    "metric": "ppl_increase_ci/0",
+    "value": 4.640260537079322,
+    "source": "commit-depth/comparison.json",
+    "pointer": "/arms/7/ppl_increase_ci/0",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 2 / Figure 2",
+    "arm": "d08 without history",
+    "metric": "ppl_increase_ci/1",
+    "value": 5.792039348163576,
+    "source": "commit-depth/comparison.json",
+    "pointer": "/arms/7/ppl_increase_ci/1",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 2 / Figure 2",
+    "arm": "d08 without history",
+    "metric": "perplexity",
+    "value": 6.200291557759491,
+    "source": "commit-depth/comparison.json",
+    "pointer": "/arms/7/perplexity",
+    "multiplier": 1
+  },
+  {
+    "section": "Table 2 / Figure 2",
+    "arm": "d08 without history",
+    "metric": "dense_perplexity",
+    "value": 5.893385131043404,
+    "source": "commit-depth/comparison.json",
+    "pointer": "/arms/7/dense_perplexity",
+    "multiplier": 1
+  },
+  {
+    "section": "Table 2 / Figure 2",
+    "arm": "d16 with history",
+    "metric": "relative_increase",
+    "value": 1.857551119446399,
+    "source": "commit-depth/comparison.json",
+    "pointer": "/arms/8/relative_increase",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 2 / Figure 2",
+    "arm": "d16 with history",
+    "metric": "text_retention",
+    "value": 50.26338768498045,
+    "source": "commit-depth/comparison.json",
+    "pointer": "/arms/8/text_retention",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 2 / Figure 2",
+    "arm": "d16 with history",
+    "metric": "gsm8k_accuracy",
+    "value": 70.65959059893859,
+    "source": "commit-depth/comparison.json",
+    "pointer": "/arms/8/gsm8k_accuracy",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 2 / Figure 2",
+    "arm": "d16 with history",
+    "metric": "gsm8k_retention",
+    "value": 49.70500184980431,
+    "source": "commit-depth/comparison.json",
+    "pointer": "/arms/8/gsm8k_retention",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 2 / Figure 2",
+    "arm": "d16 with history",
+    "metric": "ppl_increase_ci/0",
+    "value": 1.5936783890015251,
+    "source": "commit-depth/comparison.json",
+    "pointer": "/arms/8/ppl_increase_ci/0",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 2 / Figure 2",
+    "arm": "d16 with history",
+    "metric": "ppl_increase_ci/1",
+    "value": 2.1394818092424126,
+    "source": "commit-depth/comparison.json",
+    "pointer": "/arms/8/ppl_increase_ci/1",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 2 / Figure 2",
+    "arm": "d16 with history",
+    "metric": "perplexity",
+    "value": 6.0028577725183885,
+    "source": "commit-depth/comparison.json",
+    "pointer": "/arms/8/perplexity",
+    "multiplier": 1
+  },
+  {
+    "section": "Table 2 / Figure 2",
+    "arm": "d16 with history",
+    "metric": "dense_perplexity",
+    "value": 5.893385131043404,
+    "source": "commit-depth/comparison.json",
+    "pointer": "/arms/8/dense_perplexity",
+    "multiplier": 1
+  },
+  {
+    "section": "Table 2 / Figure 2",
+    "arm": "d16 without history",
+    "metric": "relative_increase",
+    "value": 1.7425786388767937,
+    "source": "commit-depth/comparison.json",
+    "pointer": "/arms/9/relative_increase",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 2 / Figure 2",
+    "arm": "d16 without history",
+    "metric": "text_retention",
+    "value": 50.070362541080385,
+    "source": "commit-depth/comparison.json",
+    "pointer": "/arms/9/text_retention",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 2 / Figure 2",
+    "arm": "d16 without history",
+    "metric": "gsm8k_accuracy",
+    "value": 70.35633055344958,
+    "source": "commit-depth/comparison.json",
+    "pointer": "/arms/9/gsm8k_accuracy",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 2 / Figure 2",
+    "arm": "d16 without history",
+    "metric": "gsm8k_retention",
+    "value": 50.314561780158215,
+    "source": "commit-depth/comparison.json",
+    "pointer": "/arms/9/gsm8k_retention",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 2 / Figure 2",
+    "arm": "d16 without history",
+    "metric": "ppl_increase_ci/0",
+    "value": 1.4842249918968553,
+    "source": "commit-depth/comparison.json",
+    "pointer": "/arms/9/ppl_increase_ci/0",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 2 / Figure 2",
+    "arm": "d16 without history",
+    "metric": "ppl_increase_ci/1",
+    "value": 2.025975538647352,
+    "source": "commit-depth/comparison.json",
+    "pointer": "/arms/9/ppl_increase_ci/1",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 2 / Figure 2",
+    "arm": "d16 without history",
+    "metric": "perplexity",
+    "value": 5.996082001443708,
+    "source": "commit-depth/comparison.json",
+    "pointer": "/arms/9/perplexity",
+    "multiplier": 1
+  },
+  {
+    "section": "Table 2 / Figure 2",
+    "arm": "d16 without history",
+    "metric": "dense_perplexity",
+    "value": 5.893385131043404,
+    "source": "commit-depth/comparison.json",
+    "pointer": "/arms/9/dense_perplexity",
+    "multiplier": 1
+  },
+  {
+    "section": "Table 2 / Figure 2",
+    "arm": "d28 magnitude",
+    "metric": "relative_increase",
+    "value": 0.9740535323162632,
+    "source": "commit-depth/comparison.json",
+    "pointer": "/arms/10/relative_increase",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 2 / Figure 2",
+    "arm": "d28 magnitude",
+    "metric": "text_retention",
+    "value": 50.20423607615898,
+    "source": "commit-depth/comparison.json",
+    "pointer": "/arms/10/text_retention",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 2 / Figure 2",
+    "arm": "d28 magnitude",
+    "metric": "gsm8k_accuracy",
+    "value": 71.94844579226687,
+    "source": "commit-depth/comparison.json",
+    "pointer": "/arms/10/gsm8k_accuracy",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 2 / Figure 2",
+    "arm": "d28 magnitude",
+    "metric": "gsm8k_retention",
+    "value": 49.142048737063675,
+    "source": "commit-depth/comparison.json",
+    "pointer": "/arms/10/gsm8k_retention",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 2 / Figure 2",
+    "arm": "d28 magnitude",
+    "metric": "ppl_increase_ci/0",
+    "value": 0.7786336819942411,
+    "source": "commit-depth/comparison.json",
+    "pointer": "/arms/10/ppl_increase_ci/0",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 2 / Figure 2",
+    "arm": "d28 magnitude",
+    "metric": "ppl_increase_ci/1",
+    "value": 1.1650937390177065,
+    "source": "commit-depth/comparison.json",
+    "pointer": "/arms/10/ppl_increase_ci/1",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 2 / Figure 2",
+    "arm": "d28 magnitude",
+    "metric": "perplexity",
+    "value": 5.950789857085334,
+    "source": "commit-depth/comparison.json",
+    "pointer": "/arms/10/perplexity",
+    "multiplier": 1
+  },
+  {
+    "section": "Table 2 / Figure 2",
+    "arm": "d28 magnitude",
+    "metric": "dense_perplexity",
+    "value": 5.893385131043404,
+    "source": "commit-depth/comparison.json",
+    "pointer": "/arms/10/dense_perplexity",
+    "multiplier": 1
+  },
+  {
+    "section": "Table 2 / Figure 2",
+    "arm": "d00 paired history contrast",
+    "metric": "gsm8k_with_minus_without",
+    "value": 27.217589082638362,
+    "source": "commit-depth/comparison.json",
+    "pointer": "/paired/0/gsm8k_with_minus_without",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 2 / Figure 2",
+    "arm": "d00 paired history contrast",
+    "metric": "gsm8k_paired_ci95/0",
+    "value": 24.260803639120546,
+    "source": "commit-depth/comparison.json",
+    "pointer": "/paired/0/gsm8k_paired_ci95/0",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 2 / Figure 2",
+    "arm": "d00 paired history contrast",
+    "metric": "gsm8k_paired_ci95/1",
+    "value": 30.09855951478393,
+    "source": "commit-depth/comparison.json",
+    "pointer": "/paired/0/gsm8k_paired_ci95/1",
+    "multiplier": 100
+  },
+  {
+    "section": "Section 4",
+    "arm": "d00 paired history contrast",
+    "metric": "ppl_without_minus_with",
+    "value": 0.8152467663630976,
+    "source": "commit-depth/comparison.json",
+    "pointer": "/paired/0/ppl_without_minus_with",
+    "multiplier": 1
+  },
+  {
+    "section": "Section 4",
+    "arm": "d00 paired history contrast",
+    "metric": "paired_ppl_ci95/0",
+    "value": 0.6805623118478563,
+    "source": "commit-depth/comparison.json",
+    "pointer": "/paired/0/paired_ppl_ci95/0",
+    "multiplier": 1
+  },
+  {
+    "section": "Section 4",
+    "arm": "d00 paired history contrast",
+    "metric": "paired_ppl_ci95/1",
+    "value": 0.9689304444480277,
+    "source": "commit-depth/comparison.json",
+    "pointer": "/paired/0/paired_ppl_ci95/1",
+    "multiplier": 1
+  },
+  {
+    "section": "Table 2 / Figure 2",
+    "arm": "d02 paired history contrast",
+    "metric": "gsm8k_with_minus_without",
+    "value": 12.282031842304777,
+    "source": "commit-depth/comparison.json",
+    "pointer": "/paired/1/gsm8k_with_minus_without",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 2 / Figure 2",
+    "arm": "d02 paired history contrast",
+    "metric": "gsm8k_paired_ci95/0",
+    "value": 9.476876421531463,
+    "source": "commit-depth/comparison.json",
+    "pointer": "/paired/1/gsm8k_paired_ci95/0",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 2 / Figure 2",
+    "arm": "d02 paired history contrast",
+    "metric": "gsm8k_paired_ci95/1",
+    "value": 15.011372251705838,
+    "source": "commit-depth/comparison.json",
+    "pointer": "/paired/1/gsm8k_paired_ci95/1",
+    "multiplier": 100
+  },
+  {
+    "section": "Section 4",
+    "arm": "d02 paired history contrast",
+    "metric": "ppl_without_minus_with",
+    "value": 0.1410987878450083,
+    "source": "commit-depth/comparison.json",
+    "pointer": "/paired/1/ppl_without_minus_with",
+    "multiplier": 1
+  },
+  {
+    "section": "Section 4",
+    "arm": "d02 paired history contrast",
+    "metric": "paired_ppl_ci95/0",
+    "value": 0.08839106042678183,
+    "source": "commit-depth/comparison.json",
+    "pointer": "/paired/1/paired_ppl_ci95/0",
+    "multiplier": 1
+  },
+  {
+    "section": "Section 4",
+    "arm": "d02 paired history contrast",
+    "metric": "paired_ppl_ci95/1",
+    "value": 0.20413273646299274,
+    "source": "commit-depth/comparison.json",
+    "pointer": "/paired/1/paired_ppl_ci95/1",
+    "multiplier": 1
+  },
+  {
+    "section": "Table 2 / Figure 2",
+    "arm": "d04 paired history contrast",
+    "metric": "gsm8k_with_minus_without",
+    "value": 4.776345716451857,
+    "source": "commit-depth/comparison.json",
+    "pointer": "/paired/2/gsm8k_with_minus_without",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 2 / Figure 2",
+    "arm": "d04 paired history contrast",
+    "metric": "gsm8k_paired_ci95/0",
+    "value": 2.1986353297952994,
+    "source": "commit-depth/comparison.json",
+    "pointer": "/paired/2/gsm8k_paired_ci95/0",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 2 / Figure 2",
+    "arm": "d04 paired history contrast",
+    "metric": "gsm8k_paired_ci95/1",
+    "value": 7.355951478392711,
+    "source": "commit-depth/comparison.json",
+    "pointer": "/paired/2/gsm8k_paired_ci95/1",
+    "multiplier": 100
+  },
+  {
+    "section": "Section 4",
+    "arm": "d04 paired history contrast",
+    "metric": "ppl_without_minus_with",
+    "value": 0.0016499112087009493,
+    "source": "commit-depth/comparison.json",
+    "pointer": "/paired/2/ppl_without_minus_with",
+    "multiplier": 1
+  },
+  {
+    "section": "Section 4",
+    "arm": "d04 paired history contrast",
+    "metric": "paired_ppl_ci95/0",
+    "value": -0.02567655463159966,
+    "source": "commit-depth/comparison.json",
+    "pointer": "/paired/2/paired_ppl_ci95/0",
+    "multiplier": 1
+  },
+  {
+    "section": "Section 4",
+    "arm": "d04 paired history contrast",
+    "metric": "paired_ppl_ci95/1",
+    "value": 0.027199696085599676,
+    "source": "commit-depth/comparison.json",
+    "pointer": "/paired/2/paired_ppl_ci95/1",
+    "multiplier": 1
+  },
+  {
+    "section": "Table 2 / Figure 2",
+    "arm": "d08 paired history contrast",
+    "metric": "gsm8k_with_minus_without",
+    "value": 3.10841546626232,
+    "source": "commit-depth/comparison.json",
+    "pointer": "/paired/3/gsm8k_with_minus_without",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 2 / Figure 2",
+    "arm": "d08 paired history contrast",
+    "metric": "gsm8k_paired_ci95/0",
+    "value": 0.6065200909780136,
+    "source": "commit-depth/comparison.json",
+    "pointer": "/paired/3/gsm8k_paired_ci95/0",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 2 / Figure 2",
+    "arm": "d08 paired history contrast",
+    "metric": "gsm8k_paired_ci95/1",
+    "value": 5.610310841546626,
+    "source": "commit-depth/comparison.json",
+    "pointer": "/paired/3/gsm8k_paired_ci95/1",
+    "multiplier": 100
+  },
+  {
+    "section": "Section 4",
+    "arm": "d08 paired history contrast",
+    "metric": "ppl_without_minus_with",
+    "value": -0.0165377048835591,
+    "source": "commit-depth/comparison.json",
+    "pointer": "/paired/3/ppl_without_minus_with",
+    "multiplier": 1
+  },
+  {
+    "section": "Section 4",
+    "arm": "d08 paired history contrast",
+    "metric": "paired_ppl_ci95/0",
+    "value": -0.04461119246859291,
+    "source": "commit-depth/comparison.json",
+    "pointer": "/paired/3/paired_ppl_ci95/0",
+    "multiplier": 1
+  },
+  {
+    "section": "Section 4",
+    "arm": "d08 paired history contrast",
+    "metric": "paired_ppl_ci95/1",
+    "value": 0.008776842536493967,
+    "source": "commit-depth/comparison.json",
+    "pointer": "/paired/3/paired_ppl_ci95/1",
+    "multiplier": 1
+  },
+  {
+    "section": "Table 2 / Figure 2",
+    "arm": "d16 paired history contrast",
+    "metric": "gsm8k_with_minus_without",
+    "value": 0.3032600454890068,
+    "source": "commit-depth/comparison.json",
+    "pointer": "/paired/4/gsm8k_with_minus_without",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 2 / Figure 2",
+    "arm": "d16 paired history contrast",
+    "metric": "gsm8k_paired_ci95/0",
+    "value": -1.6679302501895377,
+    "source": "commit-depth/comparison.json",
+    "pointer": "/paired/4/gsm8k_paired_ci95/0",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 2 / Figure 2",
+    "arm": "d16 paired history contrast",
+    "metric": "gsm8k_paired_ci95/1",
+    "value": 2.2744503411675514,
+    "source": "commit-depth/comparison.json",
+    "pointer": "/paired/4/gsm8k_paired_ci95/1",
+    "multiplier": 100
+  },
+  {
+    "section": "Section 4",
+    "arm": "d16 paired history contrast",
+    "metric": "ppl_without_minus_with",
+    "value": -0.006775771074680748,
+    "source": "commit-depth/comparison.json",
+    "pointer": "/paired/4/ppl_without_minus_with",
+    "multiplier": 1
+  },
+  {
+    "section": "Section 4",
+    "arm": "d16 paired history contrast",
+    "metric": "paired_ppl_ci95/0",
+    "value": -0.016108536367095905,
+    "source": "commit-depth/comparison.json",
+    "pointer": "/paired/4/paired_ppl_ci95/0",
+    "multiplier": 1
+  },
+  {
+    "section": "Section 4",
+    "arm": "d16 paired history contrast",
+    "metric": "paired_ppl_ci95/1",
+    "value": 0.0023591888714054148,
+    "source": "commit-depth/comparison.json",
+    "pointer": "/paired/4/paired_ppl_ci95/1",
+    "multiplier": 1
+  },
+  {
+    "section": "Table 3",
+    "arm": "Qwen fixed mask",
+    "metric": "relative_ppl_increase",
+    "value": 2259.2937160285755,
+    "source": "baseline/results/core--neuron-guessing-v1/raw/evaluation.json",
+    "pointer": "/results/fixed-50/overall/relative_ppl_increase",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 3",
+    "arm": "Qwen fixed mask",
+    "metric": "routed_mlp_retained",
+    "value": 49.999999962510856,
+    "source": "baseline/results/core--neuron-guessing-v1/raw/evaluation.json",
+    "pointer": "/results/fixed-50/overall/routed_mlp_retained",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 3",
+    "arm": "Qwen 512 patterns",
+    "metric": "relative_ppl_increase",
+    "value": 954.7571371695113,
+    "source": "baseline/results/neuro--neuro-quality-v1/raw/evaluation-0.5162.json",
+    "pointer": "/overall/relative_ppl_increase",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 3",
+    "arm": "Qwen 512 patterns",
+    "metric": "routed_kept",
+    "value": 51.64266870639278,
+    "source": "baseline/results/neuro--neuro-quality-v1/raw/evaluation-0.5162.json",
+    "pointer": "/overall/routed_kept",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 9",
+    "arm": "qwen magnitude",
+    "metric": "accuracy",
+    "value": 71.94844579226687,
+    "source": "magnitude/qwen/summary.json",
+    "pointer": "/accuracy",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 9",
+    "arm": "qwen magnitude",
+    "metric": "retention",
+    "value": 49.142048737063675,
+    "source": "magnitude/qwen/summary.json",
+    "pointer": "/retention",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 9",
+    "arm": "qwen magnitude",
+    "metric": "ci95/0",
+    "value": 69.52236542835482,
+    "source": "magnitude/qwen/summary.json",
+    "pointer": "/ci95/0",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 9",
+    "arm": "qwen magnitude",
+    "metric": "ci95/1",
+    "value": 74.37452615617892,
+    "source": "magnitude/qwen/summary.json",
+    "pointer": "/ci95/1",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 9",
+    "arm": "qwen magnitude vs calibrated",
+    "metric": "control_accuracy",
+    "value": 55.193328278999246,
+    "source": "magnitude/qwen/summary.json",
+    "pointer": "/paired/calibrated/control_accuracy",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 9",
+    "arm": "qwen magnitude vs calibrated",
+    "metric": "control_retention",
+    "value": 49.434042232270656,
+    "source": "magnitude/qwen/summary.json",
+    "pointer": "/paired/calibrated/control_retention",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 9",
+    "arm": "qwen magnitude vs calibrated",
+    "metric": "delta",
+    "value": 16.755117513267628,
+    "source": "magnitude/qwen/summary.json",
+    "pointer": "/paired/calibrated/delta",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 9",
+    "arm": "qwen magnitude vs calibrated",
+    "metric": "ci95/0",
+    "value": 14.101592115238818,
+    "source": "magnitude/qwen/summary.json",
+    "pointer": "/paired/calibrated/ci95/0",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 9",
+    "arm": "qwen magnitude vs calibrated",
+    "metric": "ci95/1",
+    "value": 19.332827899924183,
+    "source": "magnitude/qwen/summary.json",
+    "pointer": "/paired/calibrated/ci95/1",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 9",
+    "arm": "qwen magnitude vs dense",
+    "metric": "control_accuracy",
+    "value": 73.69219105382867,
+    "source": "magnitude/qwen/summary.json",
+    "pointer": "/paired/dense/control_accuracy",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 9",
+    "arm": "qwen magnitude vs dense",
+    "metric": "control_retention",
+    "value": 100.0,
+    "source": "magnitude/qwen/summary.json",
+    "pointer": "/paired/dense/control_retention",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 9",
+    "arm": "qwen magnitude vs dense",
+    "metric": "delta",
+    "value": -1.7437452615617892,
+    "source": "magnitude/qwen/summary.json",
+    "pointer": "/paired/dense/delta",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 9",
+    "arm": "qwen magnitude vs dense",
+    "metric": "ci95/0",
+    "value": -3.4874905231235784,
+    "source": "magnitude/qwen/summary.json",
+    "pointer": "/paired/dense/ci95/0",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 9",
+    "arm": "qwen magnitude vs dense",
+    "metric": "ci95/1",
+    "value": -0.0758150113722517,
+    "source": "magnitude/qwen/summary.json",
+    "pointer": "/paired/dense/ci95/1",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 9",
+    "arm": "smollm3 magnitude",
+    "metric": "accuracy",
+    "value": 69.3707354056103,
+    "source": "magnitude/smollm3/summary.json",
+    "pointer": "/accuracy",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 9",
+    "arm": "smollm3 magnitude",
+    "metric": "retention",
+    "value": 47.990487591746934,
+    "source": "magnitude/smollm3/summary.json",
+    "pointer": "/retention",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 9",
+    "arm": "smollm3 magnitude",
+    "metric": "ci95/0",
+    "value": 66.86694465504169,
+    "source": "magnitude/smollm3/summary.json",
+    "pointer": "/ci95/0",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 9",
+    "arm": "smollm3 magnitude",
+    "metric": "ci95/1",
+    "value": 71.87263078089462,
+    "source": "magnitude/smollm3/summary.json",
+    "pointer": "/ci95/1",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 9",
+    "arm": "smollm3 magnitude vs calibrated",
+    "metric": "control_accuracy",
+    "value": 36.23957543593632,
+    "source": "magnitude/smollm3/summary.json",
+    "pointer": "/paired/calibrated/control_accuracy",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 9",
+    "arm": "smollm3 magnitude vs calibrated",
+    "metric": "control_retention",
+    "value": 47.78424372241417,
+    "source": "magnitude/smollm3/summary.json",
+    "pointer": "/paired/calibrated/control_retention",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 9",
+    "arm": "smollm3 magnitude vs calibrated",
+    "metric": "delta",
+    "value": 33.131159969673995,
+    "source": "magnitude/smollm3/summary.json",
+    "pointer": "/paired/calibrated/delta",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 9",
+    "arm": "smollm3 magnitude vs calibrated",
+    "metric": "ci95/0",
+    "value": 30.32600454890068,
+    "source": "magnitude/smollm3/summary.json",
+    "pointer": "/paired/calibrated/ci95/0",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 9",
+    "arm": "smollm3 magnitude vs calibrated",
+    "metric": "ci95/1",
+    "value": 36.08794541319181,
+    "source": "magnitude/smollm3/summary.json",
+    "pointer": "/paired/calibrated/ci95/1",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 9",
+    "arm": "smollm3 magnitude vs dense",
+    "metric": "control_accuracy",
+    "value": 71.03866565579985,
+    "source": "magnitude/smollm3/summary.json",
+    "pointer": "/paired/dense/control_accuracy",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 9",
+    "arm": "smollm3 magnitude vs dense",
+    "metric": "control_retention",
+    "value": 100.0,
+    "source": "magnitude/smollm3/summary.json",
+    "pointer": "/paired/dense/control_retention",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 9",
+    "arm": "smollm3 magnitude vs dense",
+    "metric": "delta",
+    "value": -1.6679302501895377,
+    "source": "magnitude/smollm3/summary.json",
+    "pointer": "/paired/dense/delta",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 9",
+    "arm": "smollm3 magnitude vs dense",
+    "metric": "ci95/0",
+    "value": -3.3358605003790753,
+    "source": "magnitude/smollm3/summary.json",
+    "pointer": "/paired/dense/ci95/0",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 9",
+    "arm": "smollm3 magnitude vs dense",
+    "metric": "ci95/1",
+    "value": 0.0758150113722517,
+    "source": "magnitude/smollm3/summary.json",
+    "pointer": "/paired/dense/ci95/1",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 9",
+    "arm": "mistral magnitude",
+    "metric": "accuracy",
+    "value": 40.25777103866566,
+    "source": "magnitude/mistral/summary.json",
+    "pointer": "/accuracy",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 9",
+    "arm": "mistral magnitude",
+    "metric": "retention",
+    "value": 49.62050880955836,
+    "source": "magnitude/mistral/summary.json",
+    "pointer": "/retention",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 9",
+    "arm": "mistral magnitude",
+    "metric": "ci95/0",
+    "value": 37.75398028809705,
+    "source": "magnitude/mistral/summary.json",
+    "pointer": "/ci95/0",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 9",
+    "arm": "mistral magnitude",
+    "metric": "ci95/1",
+    "value": 43.06292645943897,
+    "source": "magnitude/mistral/summary.json",
+    "pointer": "/ci95/1",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 9",
+    "arm": "mistral magnitude vs calibrated",
+    "metric": "control_accuracy",
+    "value": 35.78468536770281,
+    "source": "magnitude/mistral/summary.json",
+    "pointer": "/paired/calibrated/control_accuracy",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 9",
+    "arm": "mistral magnitude vs calibrated",
+    "metric": "control_retention",
+    "value": 49.88932323593706,
+    "source": "magnitude/mistral/summary.json",
+    "pointer": "/paired/calibrated/control_retention",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 9",
+    "arm": "mistral magnitude vs calibrated",
+    "metric": "delta",
+    "value": 4.473085670962851,
+    "source": "magnitude/mistral/summary.json",
+    "pointer": "/paired/calibrated/delta",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 9",
+    "arm": "mistral magnitude vs calibrated",
+    "metric": "ci95/0",
+    "value": 2.2725549658832453,
+    "source": "magnitude/mistral/summary.json",
+    "pointer": "/paired/calibrated/ci95/0",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 9",
+    "arm": "mistral magnitude vs calibrated",
+    "metric": "ci95/1",
+    "value": 6.899166034874906,
+    "source": "magnitude/mistral/summary.json",
+    "pointer": "/paired/calibrated/ci95/1",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 9",
+    "arm": "mistral magnitude vs dense",
+    "metric": "control_accuracy",
+    "value": 40.10614101592115,
+    "source": "magnitude/mistral/summary.json",
+    "pointer": "/paired/dense/control_accuracy",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 9",
+    "arm": "mistral magnitude vs dense",
+    "metric": "control_retention",
+    "value": 100.0,
+    "source": "magnitude/mistral/summary.json",
+    "pointer": "/paired/dense/control_retention",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 9",
+    "arm": "mistral magnitude vs dense",
+    "metric": "delta",
+    "value": 0.1516300227445034,
+    "source": "magnitude/mistral/summary.json",
+    "pointer": "/paired/dense/delta",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 9",
+    "arm": "mistral magnitude vs dense",
+    "metric": "ci95/0",
+    "value": -1.4404852160727823,
+    "source": "magnitude/mistral/summary.json",
+    "pointer": "/paired/dense/ci95/0",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 9",
+    "arm": "mistral magnitude vs dense",
+    "metric": "ci95/1",
+    "value": 1.8953752843062925,
+    "source": "magnitude/mistral/summary.json",
+    "pointer": "/paired/dense/ci95/1",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 10",
+    "arm": "qwen",
+    "metric": "math_accuracy",
+    "value": 68.15769522365429,
+    "source": "math-adaptation/qwen-comparison.json",
+    "pointer": "/math_accuracy",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 10",
+    "arm": "qwen",
+    "metric": "general_accuracy",
+    "value": 53.525398028809704,
+    "source": "math-adaptation/qwen-comparison.json",
+    "pointer": "/general_accuracy",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 10",
+    "arm": "qwen",
+    "metric": "math_retention",
+    "value": 48.898607304571435,
+    "source": "math-adaptation/qwen-comparison.json",
+    "pointer": "/math_retention",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 10",
+    "arm": "qwen",
+    "metric": "general_retention",
+    "value": 48.21345294525464,
+    "source": "math-adaptation/qwen-comparison.json",
+    "pointer": "/general_retention",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 10",
+    "arm": "qwen",
+    "metric": "paired_math_minus_general_accuracy",
+    "value": 14.632297194844579,
+    "source": "math-adaptation/qwen-comparison.json",
+    "pointer": "/paired_math_minus_general_accuracy",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 10",
+    "arm": "qwen",
+    "metric": "ci95/0",
+    "value": 11.827141774071267,
+    "source": "math-adaptation/qwen-comparison.json",
+    "pointer": "/ci95/0",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 10",
+    "arm": "qwen",
+    "metric": "ci95/1",
+    "value": 17.36163760424564,
+    "source": "math-adaptation/qwen-comparison.json",
+    "pointer": "/ci95/1",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 10",
+    "arm": "qwen",
+    "metric": "relative_ppl_change",
+    "value": 23.74704858927288,
+    "source": "math-adaptation/qwen-comparison.json",
+    "pointer": "/general_text/relative_ppl_change",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 10",
+    "arm": "qwen",
+    "metric": "ci95/0",
+    "value": 20.546831076548496,
+    "source": "math-adaptation/qwen-comparison.json",
+    "pointer": "/general_text/ci95/0",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 10",
+    "arm": "qwen",
+    "metric": "ci95/1",
+    "value": 27.486355092817643,
+    "source": "math-adaptation/qwen-comparison.json",
+    "pointer": "/general_text/ci95/1",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 10",
+    "arm": "qwen math",
+    "metric": "relative_ppl_increase",
+    "value": 33.75431146922849,
+    "source": "math-adaptation/runs/qwen-math/text-evaluation.json",
+    "pointer": "/overall/relative_ppl_increase",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 10",
+    "arm": "qwen math",
+    "metric": "routed_kept",
+    "value": 52.134843609566694,
+    "source": "math-adaptation/runs/qwen-math/text-evaluation.json",
+    "pointer": "/overall/routed_kept",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 10",
+    "arm": "qwen general",
+    "metric": "relative_ppl_increase",
+    "value": 8.086869944810307,
+    "source": "math-adaptation/runs/qwen-general/text-evaluation.json",
+    "pointer": "/overall/relative_ppl_increase",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 10",
+    "arm": "qwen general",
+    "metric": "routed_kept",
+    "value": 51.80431409092265,
+    "source": "math-adaptation/runs/qwen-general/text-evaluation.json",
+    "pointer": "/overall/routed_kept",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 10",
+    "arm": "smollm3",
+    "metric": "math_accuracy",
+    "value": 54.359363153904475,
+    "source": "math-adaptation/smollm3-comparison.json",
+    "pointer": "/math_accuracy",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 10",
+    "arm": "smollm3",
+    "metric": "general_accuracy",
+    "value": 29.492039423805917,
+    "source": "math-adaptation/smollm3-comparison.json",
+    "pointer": "/general_accuracy",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 10",
+    "arm": "smollm3",
+    "metric": "math_retention",
+    "value": 46.332480494664004,
+    "source": "math-adaptation/smollm3-comparison.json",
+    "pointer": "/math_retention",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 10",
+    "arm": "smollm3",
+    "metric": "general_retention",
+    "value": 45.54400755375487,
+    "source": "math-adaptation/smollm3-comparison.json",
+    "pointer": "/general_retention",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 10",
+    "arm": "smollm3",
+    "metric": "paired_math_minus_general_accuracy",
+    "value": 24.86732373009856,
+    "source": "math-adaptation/smollm3-comparison.json",
+    "pointer": "/paired_math_minus_general_accuracy",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 10",
+    "arm": "smollm3",
+    "metric": "ci95/0",
+    "value": 22.1379833206975,
+    "source": "math-adaptation/smollm3-comparison.json",
+    "pointer": "/ci95/0",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 10",
+    "arm": "smollm3",
+    "metric": "ci95/1",
+    "value": 27.674374526156164,
+    "source": "math-adaptation/smollm3-comparison.json",
+    "pointer": "/ci95/1",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 10",
+    "arm": "smollm3",
+    "metric": "relative_ppl_change",
+    "value": 15.28528662247255,
+    "source": "math-adaptation/smollm3-comparison.json",
+    "pointer": "/general_text/relative_ppl_change",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 10",
+    "arm": "smollm3",
+    "metric": "ci95/0",
+    "value": 12.492432432164842,
+    "source": "math-adaptation/smollm3-comparison.json",
+    "pointer": "/general_text/ci95/0",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 10",
+    "arm": "smollm3",
+    "metric": "ci95/1",
+    "value": 18.185885729136903,
+    "source": "math-adaptation/smollm3-comparison.json",
+    "pointer": "/general_text/ci95/1",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 10",
+    "arm": "smollm3 math",
+    "metric": "relative_ppl_increase",
+    "value": 53.01472046065272,
+    "source": "math-adaptation/runs/smollm3-math/text-evaluation.json",
+    "pointer": "/overall/relative_ppl_increase",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 10",
+    "arm": "smollm3 math",
+    "metric": "routed_kept",
+    "value": 52.4727096071196,
+    "source": "math-adaptation/runs/smollm3-math/text-evaluation.json",
+    "pointer": "/overall/routed_kept",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 10",
+    "arm": "smollm3 general",
+    "metric": "relative_ppl_increase",
+    "value": 32.72701568738228,
+    "source": "math-adaptation/runs/smollm3-general/text-evaluation.json",
+    "pointer": "/overall/relative_ppl_increase",
+    "multiplier": 100
+  },
+  {
+    "section": "Table 10",
+    "arm": "smollm3 general",
+    "metric": "routed_kept",
+    "value": 50.574407999291616,
+    "source": "math-adaptation/runs/smollm3-general/text-evaluation.json",
+    "pointer": "/overall/routed_kept",
+    "multiplier": 100
+  }
+]

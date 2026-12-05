@@ -1,0 +1,108 @@
+{
+  "checkpoint_budget": 40,
+  "target": 0.4,
+  "checkpoint": {
+    "artifacts/mistral-phased-v1/budget-40/completion.json": "18749d16d41382267e0b361933ffa8e050d1a198b5ef529087cd6196da9b654f",
+    "artifacts/mistral-phased-v1/budget-40/checkpoint-15000000.json": "d8e8fca589a4f83de6c264b0f899b5472838ce44b214e78cbff984c27d34e6cc",
+    "artifacts/mistral-phased-v1/budget-40/planner-15000000.safetensors": "f3e322bbcbc126b2be0540c93457db0fd794d9942eaa73c7bc448ff229a32265",
+    "artifacts/mistral-phased-v1/budget-40/check-15000000/validation.json": "a7766488988dfa4f743aeb9239b98bc2b89115506226c327d4d2d32f8e0e68cf",
+    "artifacts/mistral-pilot-v1/thresholds.safetensors": "633e1314280a4a7ea08d27d1203c41ff1fd5dedab5461964fb3f49a5389f2b1b",
+    "configs/mistral-planner-phased.json": "671bd2aa3cb635ad7e229c07cb550f53e71adcd8c962d6ced926629dc4d1b294"
+  },
+  "offsets": [
+    -0.09206181764602661,
+    -0.6031011343002319,
+    0.5477794408798218,
+    0.939956545829773,
+    0.9016870856285095,
+    0.8933177590370178,
+    0.9679476618766785,
+    0.8557435274124146,
+    0.8488365411758423,
+    0.9373765587806702,
+    0.9260714054107666,
+    0.8214123249053955,
+    1.0949876308441162,
+    0.9226796627044678,
+    1.1014587879180908,
+    1.1334208250045776,
+    1.2738786935806274,
+    1.165680170059204,
+    0.9848474860191345,
+    0.921929121017456,
+    0.7981311678886414,
+    0.7959780097007751,
+    0.8380962610244751,
+    0.6945559978485107,
+    0.5343614220619202,
+    0.5468482375144958,
+    0.6225051879882812,
+    0.8473474979400635,
+    0.9584887623786926,
+    1.6161096096038818
+  ],
+  "calibration": {
+    "target": 0.4,
+    "shift": 0.1953125,
+    "validation_retention": 0.40088973635784436,
+    "absolute_error": 0.0008897363578443396,
+    "tolerance": 0.001,
+    "trials": [
+      {
+        "shift": 0.0,
+        "retention": 0.4689184384308982
+      },
+      {
+        "shift": 0.0625,
+        "retention": 0.4470668554947111
+      },
+      {
+        "shift": 0.125,
+        "retention": 0.42524253614693447
+      },
+      {
+        "shift": 0.25,
+        "retention": 0.38212683995497787
+      },
+      {
+        "shift": 0.1875,
+        "retention": 0.40361329786664485
+      },
+      {
+        "shift": 0.21875,
+        "retention": 0.39290894101683826
+      },
+      {
+        "shift": 0.203125,
+        "retention": 0.3982260542052211
+      },
+      {
+        "shift": 0.1953125,
+        "retention": 0.40088973635784436
+      }
+    ],
+    "nonmonotonic_pairs": []
+  },
+  "split": "train",
+  "examples": 1024,
+  "labels_used": false,
+  "identity": {
+    "checkpoint": {
+      "artifacts/mistral-phased-v1/budget-40/completion.json": "18749d16d41382267e0b361933ffa8e050d1a198b5ef529087cd6196da9b654f",
+      "artifacts/mistral-phased-v1/budget-40/checkpoint-15000000.json": "d8e8fca589a4f83de6c264b0f899b5472838ce44b214e78cbff984c27d34e6cc",
+      "artifacts/mistral-phased-v1/budget-40/planner-15000000.safetensors": "f3e322bbcbc126b2be0540c93457db0fd794d9942eaa73c7bc448ff229a32265",
+      "artifacts/mistral-phased-v1/budget-40/check-15000000/validation.json": "a7766488988dfa4f743aeb9239b98bc2b89115506226c327d4d2d32f8e0e68cf",
+      "artifacts/mistral-pilot-v1/thresholds.safetensors": "633e1314280a4a7ea08d27d1203c41ff1fd5dedab5461964fb3f49a5389f2b1b",
+      "configs/mistral-planner-phased.json": "671bd2aa3cb635ad7e229c07cb550f53e71adcd8c962d6ced926629dc4d1b294"
+    },
+    "corpus_sha256": "6746b2064cd6d75fee8722f00bf5e32f7ea60099a3ffc868fa5f163eae5bb12f",
+    "code": {
+      "scripts/mistral_hellaswag_matched.py": "d6507f44f3aae0b4687d1d3c8dbe75aa469d12289c02075dc237505fd69587d8",
+      "scripts/mistral_comparison_core.py": "7d6769528be99aa40e7abbc5c40ff0120e97340bed03e1dec3bcd0f114c1249f",
+      "scripts/mistral_comparisons.py": "73d9738c5b7f6d34659c8b4558a8c5921988e6988789a0505b8c2131cda74cca",
+      "pathpred/budget_calibration.py": "03079bb447df457ad1120c05ce344cd531a47ee72b0e6d09a7701f58fac9f38d"
+    },
+    "target": 0.4
+  },
+  "full_validation_match_tolerance": 0.005
+}

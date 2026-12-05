@@ -1,0 +1,117 @@
+{
+  "status": "complete",
+  "results": [
+    {
+      "method": "planner-50",
+      "examples": 10042,
+      "accuracy": 0.5985859390559649,
+      "accuracy_normalized": 0.7948615813582952,
+      "suffix_kept": 0.47645785066272867,
+      "zero_shot": true,
+      "add_bos_token": true,
+      "prompt_fully_dense": true,
+      "dense_prefix": 2,
+      "candidate_histories_independent": true,
+      "normalization": "character count of preprocessed ending",
+      "corpus_sha256": "bf9ccf58be56834f62ecf51509409ca494678e9d348c52b4d3f6af735789079c",
+      "full_validation": true,
+      "protocol": "dense prompt; first answer likelihood from dense prompt logits; subsequent answer likelihoods from sparse decoding",
+      "attention_dense": true,
+      "final_answer_input_not_executed": true,
+      "retention_denominator": "eligible MLP neurons averaged over executed answer inputs, layers 2-31; all four candidates; padding excluded",
+      "calibration_provenance": {
+        "calibration_sha256": "137ffbd0e508de6587832a4bf652482fda2bfaa6198be2aa6640bfc8a348d890",
+        "corpus_sha256": "bf9ccf58be56834f62ecf51509409ca494678e9d348c52b4d3f6af735789079c",
+        "code": {
+          "scripts/mistral_hellaswag.py": "e8deb3af95f61414e7e34c29fcfb11ad62ba3691a4dd35a8a1058e13840bc1d4",
+          "scripts/mistral_comparison_core.py": "7d6769528be99aa40e7abbc5c40ff0120e97340bed03e1dec3bcd0f114c1249f",
+          "scripts/mistral_comparisons.py": "73d9738c5b7f6d34659c8b4558a8c5921988e6988789a0505b8c2131cda74cca"
+        },
+        "limit": 0,
+        "budget": 50
+      },
+      "target_retention": 0.48,
+      "within_match_tolerance": true
+    },
+    {
+      "method": "planner-40",
+      "examples": 10042,
+      "accuracy": 0.5904202350129456,
+      "accuracy_normalized": 0.791077474606652,
+      "suffix_kept": 0.396609746690858,
+      "zero_shot": true,
+      "add_bos_token": true,
+      "prompt_fully_dense": true,
+      "dense_prefix": 2,
+      "candidate_histories_independent": true,
+      "normalization": "character count of preprocessed ending",
+      "corpus_sha256": "bf9ccf58be56834f62ecf51509409ca494678e9d348c52b4d3f6af735789079c",
+      "full_validation": true,
+      "protocol": "dense prompt; first answer likelihood from dense prompt logits; subsequent answer likelihoods from sparse decoding",
+      "attention_dense": true,
+      "final_answer_input_not_executed": true,
+      "retention_denominator": "eligible MLP neurons averaged over executed answer inputs, layers 2-31; all four candidates; padding excluded",
+      "calibration_provenance": {
+        "calibration_sha256": "0fac5290e1da1a29b054b4f7ec4cff52a23596aed55657f493d77d46b6f2d906",
+        "corpus_sha256": "bf9ccf58be56834f62ecf51509409ca494678e9d348c52b4d3f6af735789079c",
+        "code": {
+          "scripts/mistral_hellaswag.py": "e8deb3af95f61414e7e34c29fcfb11ad62ba3691a4dd35a8a1058e13840bc1d4",
+          "scripts/mistral_comparison_core.py": "7d6769528be99aa40e7abbc5c40ff0120e97340bed03e1dec3bcd0f114c1249f",
+          "scripts/mistral_comparisons.py": "73d9738c5b7f6d34659c8b4558a8c5921988e6988789a0505b8c2131cda74cca"
+        },
+        "limit": 0,
+        "budget": 40
+      },
+      "target_retention": 0.4,
+      "within_match_tolerance": true
+    }
+  ],
+  "paired": {
+    "planner-50-vs-dense": {
+      "gap_percentage_points": -1.6928898625771758,
+      "ci95_percentage_points": [
+        -2.101175064728142,
+        -1.2945628360884287
+      ]
+    },
+    "planner-50-vs-griffin-50": {
+      "gap_percentage_points": 5.387373033260307,
+      "ci95_percentage_points": [
+        4.760007966540529,
+        6.024696275642302
+      ]
+    },
+    "planner-50-vs-neuro-50": {
+      "gap_percentage_points": 18.56203943437562,
+      "ci95_percentage_points": [
+        17.695678151762596,
+        19.428400716988648
+      ]
+    },
+    "planner-40-vs-dense": {
+      "gap_percentage_points": -2.0713005377414855,
+      "ci95_percentage_points": [
+        -2.509460266879108,
+        -1.6331408086038637
+      ]
+    },
+    "planner-40-vs-griffin-40": {
+      "gap_percentage_points": 8.175662218681538,
+      "ci95_percentage_points": [
+        7.47858992232623,
+        8.902609042023501
+      ]
+    },
+    "planner-40-vs-neuro-40": {
+      "gap_percentage_points": 26.558454491137223,
+      "ci95_percentage_points": [
+        25.60246962756423,
+        27.544313881696876
+      ]
+    }
+  },
+  "match_tolerance": 0.005,
+  "calibration": "1024 label-free train examples; thresholds frozen before full validation",
+  "protocol": "dense prompts, first answer likelihood dense, subsequent answer likelihoods sparse; attention and first two MLP layers dense",
+  "griffin_comparison": "generation-style adaptation, not reproduction of final-token-only classification mode"
+}

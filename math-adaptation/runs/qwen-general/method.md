@@ -1,0 +1,1 @@
+Original NT-50 plus masked dense distillation at matched prediction positions; see fingerprinted trainer and configuration. Teacher forced perplexity and freely generated GSM8K are distinct. The experiment was prepared, executed and archived with Codex. GSM8K follows Cobbe et al., Training Verifiers to Solve Math Word Problems (2021), https://arxiv.org/abs/2110.14168.

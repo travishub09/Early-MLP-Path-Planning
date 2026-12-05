@@ -1,0 +1,280 @@
+{
+  "Mistral-7B-v0.1": [
+    {
+      "seed": "Original seed",
+      "target": 50,
+      "retention": 0.5135542742389925,
+      "sparsity": 0.48644572576100753,
+      "perplexity": 4.30187184886932,
+      "perplexity_ci95": [
+        3.9300588489832906,
+        4.672636182496256
+      ],
+      "dense_perplexity": 4.099843486468934,
+      "relative_increase": 0.04927709144682205,
+      "tokens": 34000,
+      "documents": 63,
+      "per_document_source": "results/mistral--mistral-phased-v1/raw/budget-50/evaluation-documents.json",
+      "source": "results/mistral--mistral-phased-v1/raw/budget-50/evaluation.json"
+    },
+    {
+      "seed": "Original seed",
+      "target": 40,
+      "retention": 0.4149410101540615,
+      "sparsity": 0.5850589898459385,
+      "perplexity": 4.4196749959071235,
+      "perplexity_ci95": [
+        4.03623628163006,
+        4.805905569718294
+      ],
+      "dense_perplexity": 4.099843486468934,
+      "relative_increase": 0.07801066321037764,
+      "tokens": 34000,
+      "documents": 63,
+      "per_document_source": "results/mistral--mistral-phased-v1/raw/budget-40/evaluation-documents.json",
+      "source": "results/mistral--mistral-phased-v1/raw/budget-40/evaluation.json"
+    },
+    {
+      "seed": "Original seed",
+      "target": 30,
+      "retention": 0.3147671165145745,
+      "sparsity": 0.6852328834854255,
+      "perplexity": 4.612474538924251,
+      "perplexity_ci95": [
+        4.206786938425743,
+        5.0216819088651565
+      ],
+      "dense_perplexity": 4.099843486468934,
+      "relative_increase": 0.12503673716989377,
+      "tokens": 34000,
+      "documents": 63,
+      "per_document_source": "results/mistral--mistral-lower-v1/raw/budget-30/evaluation-documents.json",
+      "source": "results/mistral--mistral-lower-v1/raw/budget-30/evaluation.json"
+    },
+    {
+      "seed": "Original seed",
+      "target": 20,
+      "retention": 0.21455583249901522,
+      "sparsity": 0.7854441675009848,
+      "perplexity": 4.973633673808427,
+      "perplexity_ci95": [
+        4.552442305543208,
+        5.402371588497367
+      ],
+      "dense_perplexity": 4.099843486468934,
+      "relative_increase": 0.21312769383107866,
+      "tokens": 34000,
+      "documents": 63,
+      "per_document_source": "results/mistral--mistral-lower-v1/raw/budget-20/evaluation-documents.json",
+      "source": "results/mistral--mistral-lower-v1/raw/budget-20/evaluation.json"
+    }
+  ],
+  "Qwen3-1.7B-Base": [
+    {
+      "seed": "Original seed",
+      "target": 50,
+      "retention": 0.5161830837802902,
+      "sparsity": 0.4838169162197098,
+      "perplexity": 6.400238566148949,
+      "perplexity_ci95": [
+        5.770556603654387,
+        7.059948862161006
+      ],
+      "dense_perplexity": 5.893385131043404,
+      "relative_increase": 0.08600378625107907,
+      "tokens": 28857,
+      "documents": 63,
+      "per_document_source": "results/planner--planner-v1/raw/autoregressive/budget-50/evaluation-documents.json",
+      "source": "results/planner--planner-v1/raw/autoregressive/budget-50/evaluation.json"
+    },
+    {
+      "seed": "Original seed",
+      "target": 40,
+      "retention": 0.4114275705945675,
+      "sparsity": 0.5885724294054324,
+      "perplexity": 6.818867801787793,
+      "perplexity_ci95": [
+        6.151618348118144,
+        7.530784001482497
+      ],
+      "dense_perplexity": 5.893385131043404,
+      "relative_increase": 0.15703753448411298,
+      "tokens": 28857,
+      "documents": 63,
+      "per_document_source": "results/planner--planner-v1/raw/autoregressive/budget-40/evaluation-documents.json",
+      "source": "results/planner--planner-v1/raw/autoregressive/budget-40/evaluation.json"
+    },
+    {
+      "seed": "Original seed",
+      "target": 30,
+      "retention": 0.3054090047558784,
+      "sparsity": 0.6945909952441216,
+      "perplexity": 7.7395365889978684,
+      "perplexity_ci95": [
+        6.988345893597818,
+        8.551582536062266
+      ],
+      "dense_perplexity": 5.893385131043404,
+      "relative_increase": 0.3132582407061541,
+      "tokens": 28857,
+      "documents": 63,
+      "per_document_source": "results/planner--low-retention-checkpoints-v1/runs/qwen-20261113-nt30/raw/autoregressive/budget-30/evaluation-documents.json",
+      "source": "results/planner--low-retention-checkpoints-v1/runs/qwen-20261113-nt30/raw/autoregressive/budget-30/evaluation.json"
+    },
+    {
+      "seed": "Original seed",
+      "target": 20,
+      "retention": 0.20376582740826946,
+      "sparsity": 0.7962341725917306,
+      "perplexity": 9.765426563876115,
+      "perplexity_ci95": [
+        8.808225638863902,
+        10.785421614011492
+      ],
+      "dense_perplexity": 5.893385131043404,
+      "relative_increase": 0.657014830481166,
+      "tokens": 28857,
+      "documents": 63,
+      "per_document_source": "results/planner--low-retention-checkpoints-v1/runs/qwen-20261113-nt20/raw/autoregressive/budget-20/evaluation-documents.json",
+      "source": "results/planner--low-retention-checkpoints-v1/runs/qwen-20261113-nt20/raw/autoregressive/budget-20/evaluation.json"
+    },
+    {
+      "seed": "Second seed",
+      "target": 50,
+      "retention": 0.5136850801043253,
+      "sparsity": 0.48631491989567466,
+      "perplexity": 6.404353727085209,
+      "perplexity_ci95": [
+        5.77099535072246,
+        7.0728555158624955
+      ],
+      "dense_perplexity": 5.893385131043404,
+      "relative_increase": 0.0867020540283849,
+      "tokens": 28857,
+      "documents": 63,
+      "per_document_source": "results/qwen--planner-seed2-v3/raw/autoregressive/budget-50/evaluation-documents.json",
+      "source": "results/qwen--planner-seed2-v3/raw/autoregressive/budget-50/evaluation.json"
+    },
+    {
+      "seed": "Second seed",
+      "target": 40,
+      "retention": 0.4107657217934668,
+      "sparsity": 0.5892342782065332,
+      "perplexity": 6.8007754178231705,
+      "perplexity_ci95": [
+        6.134188228145958,
+        7.508383490275206
+      ],
+      "dense_perplexity": 5.893385131043404,
+      "relative_increase": 0.15396758681187975,
+      "tokens": 28857,
+      "documents": 63,
+      "per_document_source": "results/qwen--planner-seed2-v3/raw/autoregressive/budget-40/evaluation-documents.json",
+      "source": "results/qwen--planner-seed2-v3/raw/autoregressive/budget-40/evaluation.json"
+    },
+    {
+      "seed": "Second seed",
+      "target": 30,
+      "retention": 0.30548124842559193,
+      "sparsity": 0.694518751574408,
+      "perplexity": 7.698478130003769,
+      "perplexity_ci95": [
+        6.954477896851477,
+        8.49703776673814
+      ],
+      "dense_perplexity": 5.893385131043404,
+      "relative_increase": 0.3062913688521794,
+      "tokens": 28857,
+      "documents": 63,
+      "per_document_source": "results/planner--low-retention-checkpoints-v1/runs/qwen-20261123-nt30/raw/autoregressive/budget-30/evaluation-documents.json",
+      "source": "results/planner--low-retention-checkpoints-v1/runs/qwen-20261123-nt30/raw/autoregressive/budget-30/evaluation.json"
+    },
+    {
+      "seed": "Second seed",
+      "target": 20,
+      "retention": 0.20200923962138853,
+      "sparsity": 0.7979907603786115,
+      "perplexity": 9.975209361213592,
+      "perplexity_ci95": [
+        9.000842993538502,
+        11.016192264051565
+      ],
+      "dense_perplexity": 5.893385131043404,
+      "relative_increase": 0.6926111461253701,
+      "tokens": 28857,
+      "documents": 63,
+      "per_document_source": "results/planner--low-retention-checkpoints-v1/runs/qwen-20261123-nt20/raw/autoregressive/budget-20/evaluation-documents.json",
+      "source": "results/planner--low-retention-checkpoints-v1/runs/qwen-20261123-nt20/raw/autoregressive/budget-20/evaluation.json"
+    }
+  ],
+  "SmolLM3-3B-Base": [
+    {
+      "seed": "Original seed",
+      "target": 50,
+      "retention": 0.5035492718876808,
+      "sparsity": 0.49645072811231916,
+      "perplexity": 7.553962253480901,
+      "perplexity_ci95": [
+        6.821531066726869,
+        8.33998656908538
+      ],
+      "dense_perplexity": 5.64208310390747,
+      "relative_increase": 0.33886050849717975,
+      "tokens": 28472,
+      "documents": 63,
+      "per_document_source": "results/smollm3--planner-v1/raw/autoregressive/budget-50/evaluation-documents.json",
+      "source": "results/smollm3--planner-v1/raw/autoregressive/budget-50/evaluation.json"
+    },
+    {
+      "seed": "Original seed",
+      "target": 40,
+      "retention": 0.3977130112930867,
+      "sparsity": 0.6022869887069133,
+      "perplexity": 8.869929319070877,
+      "perplexity_ci95": [
+        8.001718913336944,
+        9.82218451654954
+      ],
+      "dense_perplexity": 5.64208310390747,
+      "relative_increase": 0.5721018559489031,
+      "tokens": 28472,
+      "documents": 63,
+      "per_document_source": "results/smollm3--planner-v1/raw/autoregressive/budget-40/evaluation-documents.json",
+      "source": "results/smollm3--planner-v1/raw/autoregressive/budget-40/evaluation.json"
+    },
+    {
+      "seed": "Original seed",
+      "target": 30,
+      "retention": 0.2989001010130336,
+      "sparsity": 0.7010998989869663,
+      "perplexity": 11.1145779074815,
+      "perplexity_ci95": [
+        10.13169026318446,
+        12.216732923142278
+      ],
+      "dense_perplexity": 5.64208310390747,
+      "relative_increase": 0.9699422540912259,
+      "tokens": 28472,
+      "documents": 63,
+      "per_document_source": "results/planner--low-retention-checkpoints-v1/runs/smollm3-20261113-nt30/raw/autoregressive/budget-30/evaluation-documents.json",
+      "source": "results/planner--low-retention-checkpoints-v1/runs/smollm3-20261113-nt30/raw/autoregressive/budget-30/evaluation.json"
+    },
+    {
+      "seed": "Original seed",
+      "target": 20,
+      "retention": 0.20341410419037576,
+      "sparsity": 0.7965858958096242,
+      "perplexity": 16.11168215816675,
+      "perplexity_ci95": [
+        14.734732037464806,
+        17.56784845074148
+      ],
+      "dense_perplexity": 5.64208310390747,
+      "relative_increase": 1.8556265232974816,
+      "tokens": 28472,
+      "documents": 63,
+      "per_document_source": "results/planner--low-retention-checkpoints-v1/runs/smollm3-20261113-nt20/raw/autoregressive/budget-20/evaluation-documents.json",
+      "source": "results/planner--low-retention-checkpoints-v1/runs/smollm3-20261113-nt20/raw/autoregressive/budget-20/evaluation.json"
+    }
+  ]
+}

@@ -1,0 +1,1131 @@
+{
+  "conditions": {
+    "autoregressive-imitation-50": {
+      "tokens": 28857.0,
+      "windows": 63,
+      "dense_nll": 1.7738305577069604,
+      "student_nll": 2.3433637623543926,
+      "dense_perplexity": 5.893385131043404,
+      "student_perplexity": 10.416215372693886,
+      "relative_ppl_increase": 0.7674418252128941,
+      "teacher_kl_nats": 0.5853926779797619,
+      "top1_agreement": 0.7105035173441453,
+      "relative_ppl_increase_ci95": [
+        0.6690013108015952,
+        0.8784132595924322
+      ],
+      "teacher_kl_nats_ci95": [
+        0.5296527295924321,
+        0.6451893541871754
+      ],
+      "method": "paired document bootstrap within domains; random-mask seeds averaged first",
+      "routed_kept": 0.47522956910736286,
+      "dense_perplexity_ci95": [
+        4.913912829260953,
+        6.996894863071288
+      ],
+      "student_perplexity_ci95": [
+        8.677054531085252,
+        12.395125460518173
+      ],
+      "top1_agreement_ci95": [
+        0.69352450414549,
+        0.7278287066922108
+      ],
+      "routed_kept_ci95": [
+        0.4647043607365675,
+        0.48723505075046336
+      ],
+      "training_seed": 20261123,
+      "data_order_seed": 20261113,
+      "single_seed": true,
+      "domains": {
+        "web": {
+          "tokens": 9578.0,
+          "windows": 24,
+          "dense_nll": 2.6228023976702186,
+          "student_nll": 3.1703664823705293,
+          "dense_perplexity": 13.774270531560871,
+          "student_perplexity": 23.81621097871089,
+          "relative_ppl_increase": 0.7290360984373732,
+          "teacher_kl_nats": 0.5719184896367895,
+          "top1_agreement": 0.6657966172478597,
+          "routed_kept": 0.46291885389456716
+        },
+        "code": {
+          "tokens": 7515.0,
+          "windows": 15,
+          "dense_nll": 1.0438476198469662,
+          "student_nll": 1.7012564766279448,
+          "dense_perplexity": 2.8401237348891395,
+          "student_perplexity": 5.480829601449906,
+          "relative_ppl_increase": 0.9297854998785265,
+          "teacher_kl_nats": 0.6541036898762909,
+          "top1_agreement": 0.770059880239521,
+          "routed_kept": 0.5108610669952829
+        },
+        "conversation": {
+          "tokens": 11764.0,
+          "windows": 24,
+          "dense_nll": 1.5489384712440029,
+          "student_nll": 2.0802223308616776,
+          "dense_perplexity": 4.706471475114159,
+          "student_perplexity": 8.006248752616502,
+          "relative_ppl_increase": 0.7011148999734038,
+          "teacher_kl_nats": 0.5524695669245576,
+          "top1_agreement": 0.7088575314518871,
+          "routed_kept": 0.4624908172950914
+        }
+      },
+      "bootstrap": "paired document percentile bootstrap; evaluation noise, not seed variation",
+      "validation_retention": 0.5014266846779538,
+      "calibration_tolerance": 0.0025,
+      "validation_retention_matched": true
+    },
+    "autoregressive-e2e-50": {
+      "tokens": 28857.0,
+      "windows": 63,
+      "dense_nll": 1.7738305577069604,
+      "student_nll": 1.856978028944033,
+      "dense_perplexity": 5.893385131043404,
+      "student_perplexity": 6.404353727085209,
+      "relative_ppl_increase": 0.0867020540283849,
+      "teacher_kl_nats": 0.09532751593337051,
+      "top1_agreement": 0.8641923969920643,
+      "relative_ppl_increase_ci95": [
+        0.07917052331371736,
+        0.09436583388183027
+      ],
+      "teacher_kl_nats_ci95": [
+        0.08872574364328628,
+        0.10148640298851622
+      ],
+      "method": "paired document bootstrap within domains; random-mask seeds averaged first",
+      "routed_kept": 0.5136850801043253,
+      "dense_perplexity_ci95": [
+        4.913912829260953,
+        6.996894863071288
+      ],
+      "student_perplexity_ci95": [
+        5.316745262950757,
+        7.6235382243893515
+      ],
+      "top1_agreement_ci95": [
+        0.8532467625602637,
+        0.8755954110635868
+      ],
+      "routed_kept_ci95": [
+        0.4951119895172633,
+        0.5341846957508494
+      ],
+      "training_seed": 20261123,
+      "data_order_seed": 20261113,
+      "single_seed": true,
+      "domains": {
+        "web": {
+          "tokens": 9578.0,
+          "windows": 24,
+          "dense_nll": 2.6228023976702186,
+          "student_nll": 2.7052701953868064,
+          "dense_perplexity": 13.774270531560871,
+          "student_perplexity": 14.958357823831875,
+          "relative_ppl_increase": 0.08596370236506637,
+          "teacher_kl_nats": 0.0961015906261885,
+          "top1_agreement": 0.8356650657757361,
+          "routed_kept": 0.4874592650600535
+        },
+        "code": {
+          "tokens": 7515.0,
+          "windows": 15,
+          "dense_nll": 1.0438476198469662,
+          "student_nll": 1.1124656949043292,
+          "dense_perplexity": 2.8401237348891395,
+          "student_perplexity": 3.041849427973116,
+          "relative_ppl_increase": 0.07102707906909231,
+          "teacher_kl_nats": 0.0726141023898161,
+          "top1_agreement": 0.9193612774451098,
+          "routed_kept": 0.5938823266594484
+        },
+        "conversation": {
+          "tokens": 11764.0,
+          "windows": 24,
+          "dense_nll": 1.5489384712440029,
+          "student_nll": 1.641920890225866,
+          "dense_perplexity": 4.706471475114159,
+          "student_perplexity": 5.165081543877966,
+          "relative_ppl_increase": 0.09744244094301713,
+          "teacher_kl_nats": 0.10920691200375478,
+          "top1_agreement": 0.852176130567834,
+          "routed_kept": 0.48380651402410474
+        }
+      },
+      "bootstrap": "paired document percentile bootstrap; evaluation noise, not seed variation",
+      "validation_retention": 0.4998862981704618,
+      "calibration_tolerance": 0.0005,
+      "validation_retention_matched": true
+    },
+    "autoregressive-imitation-40": {
+      "tokens": 28857.0,
+      "windows": 63,
+      "dense_nll": 1.7738305577069604,
+      "student_nll": 2.5277954697257834,
+      "dense_perplexity": 5.893385131043404,
+      "student_perplexity": 12.525862034668018,
+      "relative_ppl_increase": 1.125410397614784,
+      "teacher_kl_nats": 0.7673471275910373,
+      "top1_agreement": 0.654676508299546,
+      "relative_ppl_increase_ci95": [
+        0.9751152865116148,
+        1.2927142129068117
+      ],
+      "teacher_kl_nats_ci95": [
+        0.6986165733524655,
+        0.8385527263711002
+      ],
+      "method": "paired document bootstrap within domains; random-mask seeds averaged first",
+      "routed_kept": 0.4004077433464878,
+      "dense_perplexity_ci95": [
+        4.913912829260953,
+        6.996894863071288
+      ],
+      "student_perplexity_ci95": [
+        10.60207690106341,
+        14.764770687005402
+      ],
+      "top1_agreement_ci95": [
+        0.6391438405859406,
+        0.6708595890393139
+      ],
+      "routed_kept_ci95": [
+        0.39341578109834674,
+        0.40733582789718115
+      ],
+      "training_seed": 20261123,
+      "data_order_seed": 20261113,
+      "single_seed": true,
+      "domains": {
+        "web": {
+          "tokens": 9578.0,
+          "windows": 24,
+          "dense_nll": 2.6228023976702186,
+          "student_nll": 3.2813445402859758,
+          "dense_perplexity": 13.774270531560871,
+          "student_perplexity": 26.61152892935874,
+          "relative_ppl_increase": 0.9319737381652238,
+          "teacher_kl_nats": 0.6849797019043714,
+          "top1_agreement": 0.6260179578200041,
+          "routed_kept": 0.4096349013819898
+        },
+        "code": {
+          "tokens": 7515.0,
+          "windows": 15,
+          "dense_nll": 1.0438476198469662,
+          "student_nll": 2.069901063804362,
+          "dense_perplexity": 2.8401237348891395,
+          "student_perplexity": 7.924039104783378,
+          "relative_ppl_increase": 1.7900330564621274,
+          "teacher_kl_nats": 1.0108780758574143,
+          "top1_agreement": 0.6783765801729874,
+          "routed_kept": 0.3718835840938316
+        },
+        "conversation": {
+          "tokens": 11764.0,
+          "windows": 24,
+          "dense_nll": 1.5489384712440029,
+          "student_nll": 2.2067808031730776,
+          "dense_perplexity": 4.706471475114159,
+          "student_perplexity": 9.086418291232798,
+          "relative_ppl_increase": 0.9306221952641069,
+          "teacher_kl_nats": 0.6788381278464831,
+          "top1_agreement": 0.6628697721863311,
+          "routed_kept": 0.41111679954503194
+        }
+      },
+      "bootstrap": "paired document percentile bootstrap; evaluation noise, not seed variation",
+      "validation_retention": 0.40089664424412735,
+      "calibration_tolerance": 0.0025,
+      "validation_retention_matched": true
+    },
+    "autoregressive-e2e-40": {
+      "tokens": 28857.0,
+      "windows": 63,
+      "dense_nll": 1.7738305577069604,
+      "student_nll": 1.9170366377137222,
+      "dense_perplexity": 5.893385131043404,
+      "student_perplexity": 6.8007754178231705,
+      "relative_ppl_increase": 0.15396758681187975,
+      "teacher_kl_nats": 0.1603871227907085,
+      "top1_agreement": 0.8253803236649686,
+      "relative_ppl_increase_ci95": [
+        0.14274362183465117,
+        0.16602123239449965
+      ],
+      "teacher_kl_nats_ci95": [
+        0.15121190273742796,
+        0.16928063739987298
+      ],
+      "method": "paired document bootstrap within domains; random-mask seeds averaged first",
+      "routed_kept": 0.41076572179346676,
+      "dense_perplexity_ci95": [
+        4.913912829260953,
+        6.996894863071288
+      ],
+      "student_perplexity_ci95": [
+        5.667209210215946,
+        8.079890862245671
+      ],
+      "top1_agreement_ci95": [
+        0.812975267786436,
+        0.8378466729381255
+      ],
+      "routed_kept_ci95": [
+        0.39431965789870366,
+        0.42973744835378086
+      ],
+      "training_seed": 20261123,
+      "data_order_seed": 20261113,
+      "single_seed": true,
+      "domains": {
+        "web": {
+          "tokens": 9578.0,
+          "windows": 24,
+          "dense_nll": 2.6228023976702186,
+          "student_nll": 2.7584580164800285,
+          "dense_perplexity": 13.774270531560871,
+          "student_perplexity": 15.775498624912398,
+          "relative_ppl_increase": 0.14528741023099032,
+          "teacher_kl_nats": 0.15217669622933158,
+          "top1_agreement": 0.7937982877427437,
+          "routed_kept": 0.39076914441787164
+        },
+        "code": {
+          "tokens": 7515.0,
+          "windows": 15,
+          "dense_nll": 1.0438476198469662,
+          "student_nll": 1.1765052512953462,
+          "dense_perplexity": 2.8401237348891395,
+          "student_perplexity": 3.2430208330021615,
+          "relative_ppl_increase": 0.14185899479085498,
+          "teacher_kl_nats": 0.14028549052628755,
+          "top1_agreement": 0.8847638057218895,
+          "routed_kept": 0.47998308854379923
+        },
+        "conversation": {
+          "tokens": 11764.0,
+          "windows": 24,
+          "dense_nll": 1.5489384712440029,
+          "student_nll": 1.7050304666078413,
+          "dense_perplexity": 4.706471475114159,
+          "student_perplexity": 5.501553278324461,
+          "relative_ppl_increase": 0.1689337346278119,
+          "teacher_kl_nats": 0.17991306907360477,
+          "top1_agreement": 0.8131587895273716,
+          "routed_kept": 0.3828295357151517
+        }
+      },
+      "bootstrap": "paired document percentile bootstrap; evaluation noise, not seed variation",
+      "validation_retention": 0.4002571944020074,
+      "calibration_tolerance": 0.0005,
+      "validation_retention_matched": true
+    },
+    "one_shot_history-imitation-50": {
+      "tokens": 28857.0,
+      "windows": 63,
+      "dense_nll": 1.7738305577069604,
+      "student_nll": 1.9553446985660436,
+      "dense_perplexity": 5.893385131043404,
+      "student_perplexity": 7.0663543661647426,
+      "relative_ppl_increase": 0.1990314919251965,
+      "teacher_kl_nats": 0.19138363372236933,
+      "top1_agreement": 0.8209100045049728,
+      "relative_ppl_increase_ci95": [
+        0.17312335532581533,
+        0.22858685419837835
+      ],
+      "teacher_kl_nats_ci95": [
+        0.17120086474290566,
+        0.21434845325662438
+      ],
+      "method": "paired document bootstrap within domains; random-mask seeds averaged first",
+      "routed_kept": 0.5035323168141557,
+      "dense_perplexity_ci95": [
+        4.913912829260953,
+        6.996894863071288
+      ],
+      "student_perplexity_ci95": [
+        5.947191813166841,
+        8.329743164671306
+      ],
+      "top1_agreement_ci95": [
+        0.8107172785686512,
+        0.8305862438363757
+      ],
+      "routed_kept_ci95": [
+        0.4990577289060141,
+        0.5076010828720455
+      ],
+      "training_seed": 20261123,
+      "data_order_seed": 20261113,
+      "single_seed": true,
+      "domains": {
+        "web": {
+          "tokens": 9578.0,
+          "windows": 24,
+          "dense_nll": 2.6228023976702186,
+          "student_nll": 2.7672560205803074,
+          "dense_perplexity": 13.774270531560871,
+          "student_perplexity": 15.914903871243405,
+          "relative_ppl_increase": 0.15540810925542067,
+          "teacher_kl_nats": 0.16454481122675005,
+          "top1_agreement": 0.791083733556066,
+          "routed_kept": 0.5162156695701637
+        },
+        "code": {
+          "tokens": 7515.0,
+          "windows": 15,
+          "dense_nll": 1.0438476198469662,
+          "student_nll": 1.3034225190349846,
+          "dense_perplexity": 2.8401237348891395,
+          "student_perplexity": 3.6818764202510437,
+          "relative_ppl_increase": 0.29637887780081573,
+          "teacher_kl_nats": 0.2632690335695303,
+          "top1_agreement": 0.856420492348636,
+          "routed_kept": 0.4788228714179548
+        },
+        "conversation": {
+          "tokens": 11764.0,
+          "windows": 24,
+          "dense_nll": 1.5489384712440029,
+          "student_nll": 1.7107602491375573,
+          "dense_perplexity": 4.706471475114159,
+          "student_perplexity": 5.533166464035069,
+          "relative_ppl_increase": 0.17565069570529102,
+          "teacher_kl_nats": 0.1673138838083628,
+          "top1_agreement": 0.8225093505610337,
+          "routed_kept": 0.5089905223101948
+        }
+      },
+      "bootstrap": "paired document percentile bootstrap; evaluation noise, not seed variation",
+      "validation_retention": 0.49977294659823057,
+      "calibration_tolerance": 0.0025,
+      "validation_retention_matched": true
+    },
+    "one_shot_history-e2e-50": {
+      "tokens": 28857.0,
+      "windows": 63,
+      "dense_nll": 1.7738305577069604,
+      "student_nll": 1.887814202648701,
+      "dense_perplexity": 5.893385131043404,
+      "student_perplexity": 6.604915883710119,
+      "relative_ppl_increase": 0.12073379506774926,
+      "teacher_kl_nats": 0.12722867873048743,
+      "top1_agreement": 0.8445784385071213,
+      "relative_ppl_increase_ci95": [
+        0.10732106046195651,
+        0.13456269828950201
+      ],
+      "teacher_kl_nats_ci95": [
+        0.11601140498609692,
+        0.13891561276523454
+      ],
+      "method": "paired document bootstrap within domains; random-mask seeds averaged first",
+      "routed_kept": 0.511233341801677,
+      "dense_perplexity_ci95": [
+        4.913912829260953,
+        6.996894863071288
+      ],
+      "student_perplexity_ci95": [
+        5.47594220327379,
+        7.874605230330994
+      ],
+      "top1_agreement_ci95": [
+        0.8312793306565052,
+        0.8590165634284804
+      ],
+      "routed_kept_ci95": [
+        0.4907869765052506,
+        0.533736141689413
+      ],
+      "training_seed": 20261123,
+      "data_order_seed": 20261113,
+      "single_seed": true,
+      "domains": {
+        "web": {
+          "tokens": 9578.0,
+          "windows": 24,
+          "dense_nll": 2.6228023976702186,
+          "student_nll": 2.7387584826786093,
+          "dense_perplexity": 13.774270531560871,
+          "student_perplexity": 15.467769666699244,
+          "relative_ppl_increase": 0.12294655686180055,
+          "teacher_kl_nats": 0.12627493792743869,
+          "top1_agreement": 0.812382543328461,
+          "routed_kept": 0.4903649196670405
+        },
+        "code": {
+          "tokens": 7515.0,
+          "windows": 15,
+          "dense_nll": 1.0438476198469662,
+          "student_nll": 1.117306071539621,
+          "dense_perplexity": 2.8401237348891395,
+          "student_perplexity": 3.0566088165554075,
+          "relative_ppl_increase": 0.07622382046489204,
+          "teacher_kl_nats": 0.07588888206887767,
+          "top1_agreement": 0.9188290086493679,
+          "routed_kept": 0.6239855916838865
+        },
+        "conversation": {
+          "tokens": 11764.0,
+          "windows": 24,
+          "dense_nll": 1.5489384712440029,
+          "student_nll": 1.6872042307988435,
+          "dense_perplexity": 4.706471475114159,
+          "student_perplexity": 5.404350248377415,
+          "relative_ppl_increase": 0.1482806762886685,
+          "teacher_kl_nats": 0.16080174072671302,
+          "top1_agreement": 0.8233594015640938,
+          "routed_kept": 0.45619632967491275
+        }
+      },
+      "bootstrap": "paired document percentile bootstrap; evaluation noise, not seed variation",
+      "validation_retention": 0.49783126983266623,
+      "calibration_tolerance": 0.0025,
+      "validation_retention_matched": true
+    },
+    "one_shot_history-imitation-40": {
+      "tokens": 28857.0,
+      "windows": 63,
+      "dense_nll": 1.7738305577069604,
+      "student_nll": 2.101731569426981,
+      "dense_perplexity": 5.893385131043404,
+      "student_perplexity": 8.180322452240123,
+      "relative_ppl_increase": 0.38805156465174434,
+      "teacher_kl_nats": 0.3365677107752429,
+      "top1_agreement": 0.7617215926811519,
+      "relative_ppl_increase_ci95": [
+        0.34112279253312144,
+        0.44136294306882556
+      ],
+      "teacher_kl_nats_ci95": [
+        0.30442821960090416,
+        0.37342747549882505
+      ],
+      "method": "paired document bootstrap within domains; random-mask seeds averaged first",
+      "routed_kept": 0.4033129587112052,
+      "dense_perplexity_ci95": [
+        4.913912829260953,
+        6.996894863071288
+      ],
+      "student_perplexity_ci95": [
+        6.886970338256876,
+        9.607191915645544
+      ],
+      "top1_agreement_ci95": [
+        0.7500533173120694,
+        0.7736207826313672
+      ],
+      "routed_kept_ci95": [
+        0.3967880837984161,
+        0.4093733402428823
+      ],
+      "training_seed": 20261123,
+      "data_order_seed": 20261113,
+      "single_seed": true,
+      "domains": {
+        "web": {
+          "tokens": 9578.0,
+          "windows": 24,
+          "dense_nll": 2.6228023976702186,
+          "student_nll": 2.9034364946873787,
+          "dense_perplexity": 13.774270531560871,
+          "student_perplexity": 18.236708160232315,
+          "relative_ppl_increase": 0.3239690710623621,
+          "teacher_kl_nats": 0.2971275815081618,
+          "top1_agreement": 0.7285445813322197,
+          "routed_kept": 0.41879053951869033
+        },
+        "code": {
+          "tokens": 7515.0,
+          "windows": 15,
+          "dense_nll": 1.0438476198469662,
+          "student_nll": 1.5086745807758908,
+          "dense_perplexity": 2.8401237348891395,
+          "student_perplexity": 4.5207349526767455,
+          "relative_ppl_increase": 0.591738732063801,
+          "teacher_kl_nats": 0.46093101281590326,
+          "top1_agreement": 0.7957418496340652,
+          "routed_kept": 0.36509765924881005
+        },
+        "conversation": {
+          "tokens": 11764.0,
+          "windows": 24,
+          "dense_nll": 1.5489384712440029,
+          "student_nll": 1.8278530838411988,
+          "dense_perplexity": 4.706471475114159,
+          "student_perplexity": 6.220517383017397,
+          "relative_ppl_increase": 0.321694482991956,
+          "teacher_kl_nats": 0.28923409493747854,
+          "top1_agreement": 0.7670010200612036,
+          "routed_kept": 0.41512388241792103
+        }
+      },
+      "bootstrap": "paired document percentile bootstrap; evaluation noise, not seed variation",
+      "validation_retention": 0.4001423874414349,
+      "calibration_tolerance": 0.0025,
+      "validation_retention_matched": true
+    },
+    "one_shot_history-e2e-40": {
+      "tokens": 28857.0,
+      "windows": 63,
+      "dense_nll": 1.7738305577069604,
+      "student_nll": 1.9680164201332553,
+      "dense_perplexity": 5.893385131043404,
+      "student_perplexity": 7.156466976343401,
+      "relative_ppl_increase": 0.21432195880882002,
+      "teacher_kl_nats": 0.21099360922286467,
+      "top1_agreement": 0.8024742696746023,
+      "relative_ppl_increase_ci95": [
+        0.1942896823959787,
+        0.2356221164115752
+      ],
+      "teacher_kl_nats_ci95": [
+        0.19639761668759398,
+        0.2261656515530329
+      ],
+      "method": "paired document bootstrap within domains; random-mask seeds averaged first",
+      "routed_kept": 0.4137608733942426,
+      "dense_perplexity_ci95": [
+        4.913912829260953,
+        6.996894863071288
+      ],
+      "student_perplexity_ci95": [
+        5.959248655227883,
+        8.499642365423345
+      ],
+      "top1_agreement_ci95": [
+        0.7884039970722119,
+        0.8168143603083955
+      ],
+      "routed_kept_ci95": [
+        0.3993741690092609,
+        0.4296355062042573
+      ],
+      "training_seed": 20261123,
+      "data_order_seed": 20261113,
+      "single_seed": true,
+      "domains": {
+        "web": {
+          "tokens": 9578.0,
+          "windows": 24,
+          "dense_nll": 2.6228023976702186,
+          "student_nll": 2.796863077189309,
+          "dense_perplexity": 13.774270531560871,
+          "student_perplexity": 16.393142008993706,
+          "relative_ppl_increase": 0.19012778001072628,
+          "teacher_kl_nats": 0.1941351133065611,
+          "top1_agreement": 0.7717686364585509,
+          "routed_kept": 0.4026437915615914
+        },
+        "code": {
+          "tokens": 7515.0,
+          "windows": 15,
+          "dense_nll": 1.0438476198469662,
+          "student_nll": 1.219391787266607,
+          "dense_perplexity": 2.8401237348891395,
+          "student_perplexity": 3.385128229283223,
+          "relative_ppl_increase": 0.19189463039903684,
+          "teacher_kl_nats": 0.18046207885332538,
+          "top1_agreement": 0.8762475049900199,
+          "routed_kept": 0.4897225480929166
+        },
+        "conversation": {
+          "tokens": 11764.0,
+          "windows": 24,
+          "dense_nll": 1.5489384712440029,
+          "student_nll": 1.7714183952021083,
+          "dense_perplexity": 4.706471475114159,
+          "student_perplexity": 5.879186460039169,
+          "relative_ppl_increase": 0.2491707409947841,
+          "teacher_kl_nats": 0.2442233886017701,
+          "top1_agreement": 0.7803468208092486,
+          "routed_kept": 0.3742868360287714
+        }
+      },
+      "bootstrap": "paired document percentile bootstrap; evaluation noise, not seed variation",
+      "validation_retention": 0.4017813229191611,
+      "calibration_tolerance": 0.0025,
+      "validation_retention_matched": true
+    },
+    "seed1-autoregressive-imitation-50": {
+      "tokens": 28857.0,
+      "windows": 63,
+      "dense_nll": 1.7738305577069604,
+      "student_nll": 2.367159044109478,
+      "dense_perplexity": 5.893385131043404,
+      "student_perplexity": 10.667044593125441,
+      "relative_ppl_increase": 0.8100029704382947,
+      "teacher_kl_nats": 0.612592260937169,
+      "top1_agreement": 0.6970579062272586,
+      "relative_ppl_increase_ci95": [
+        0.7179724412938396,
+        0.9151304964100825
+      ],
+      "teacher_kl_nats_ci95": [
+        0.5587453030939097,
+        0.667933573930828
+      ],
+      "method": "paired document bootstrap within domains; random-mask seeds averaged first",
+      "routed_kept": 0.4780609897362619,
+      "training_seed": 20261113,
+      "source": "new evaluation of archived first-seed imitation checkpoint",
+      "validation_retention_matched": true,
+      "validation_retention": 0.4978462673069571,
+      "calibration_tolerance": 0.0025,
+      "dense_perplexity_ci95": [
+        4.913912829260953,
+        6.996894863071288
+      ],
+      "student_perplexity_ci95": [
+        8.724866808968601,
+        12.937943567265298
+      ],
+      "top1_agreement_ci95": [
+        0.674805785569098,
+        0.7207864758845093
+      ],
+      "routed_kept_ci95": [
+        0.4485981659732366,
+        0.5103874126031367
+      ],
+      "single_seed": true,
+      "bootstrap": "paired document percentile bootstrap; evaluation noise, not seed variation"
+    },
+    "seed1-autoregressive-e2e-50": {
+      "tokens": 28857.0,
+      "windows": 63,
+      "dense_nll": 1.7738305577069604,
+      "student_nll": 1.856335265631668,
+      "dense_perplexity": 5.893385131043404,
+      "student_perplexity": 6.400238566148949,
+      "relative_ppl_increase": 0.08600378625107907,
+      "teacher_kl_nats": 0.09400340871680023,
+      "top1_agreement": 0.865578542468032,
+      "relative_ppl_increase_ci95": [
+        0.07800239519207444,
+        0.09441055203699253
+      ],
+      "teacher_kl_nats_ci95": [
+        0.087135587344886,
+        0.10061400167706688
+      ],
+      "method": "paired document bootstrap within domains; random-mask seeds averaged first",
+      "routed_kept": 0.5161830837802903,
+      "training_seed": 20261113,
+      "source": "historical first-seed end-to-end evaluation, same declared protocol",
+      "dense_perplexity_ci95": [
+        4.913912829260953,
+        6.996894863071288
+      ],
+      "student_perplexity_ci95": [
+        5.3254739413671,
+        7.6109522520715105
+      ],
+      "top1_agreement_ci95": [
+        0.8551522736226074,
+        0.8763923521418204
+      ],
+      "routed_kept_ci95": [
+        0.49830985369100894,
+        0.5359343257726841
+      ],
+      "single_seed": true,
+      "bootstrap": "paired document percentile bootstrap; evaluation noise, not seed variation"
+    },
+    "seed1-autoregressive-imitation-40": {
+      "tokens": 28857.0,
+      "windows": 63,
+      "dense_nll": 1.7738305577069604,
+      "student_nll": 2.619951761327531,
+      "dense_perplexity": 5.893385131043404,
+      "student_perplexity": 13.735061007987829,
+      "relative_ppl_increase": 1.3305894155191726,
+      "teacher_kl_nats": 0.8637413260340049,
+      "top1_agreement": 0.6304536161070105,
+      "relative_ppl_increase_ci95": [
+        1.1704006533987246,
+        1.5131978029214534
+      ],
+      "teacher_kl_nats_ci95": [
+        0.7961964706890912,
+        0.9365021532800502
+      ],
+      "method": "paired document bootstrap within domains; random-mask seeds averaged first",
+      "routed_kept": 0.3883923097606272,
+      "training_seed": 20261113,
+      "source": "new evaluation of archived first-seed imitation checkpoint",
+      "validation_retention_matched": true,
+      "validation_retention": 0.3979139868649346,
+      "calibration_tolerance": 0.0025,
+      "dense_perplexity_ci95": [
+        4.913912829260953,
+        6.996894863071288
+      ],
+      "student_perplexity_ci95": [
+        11.621129580383162,
+        16.18070682355773
+      ],
+      "top1_agreement_ci95": [
+        0.6144666029590088,
+        0.6470000429915064
+      ],
+      "routed_kept_ci95": [
+        0.3784538830840646,
+        0.3999206413165373
+      ],
+      "single_seed": true,
+      "bootstrap": "paired document percentile bootstrap; evaluation noise, not seed variation"
+    },
+    "seed1-autoregressive-e2e-40": {
+      "tokens": 28857.0,
+      "windows": 63,
+      "dense_nll": 1.7738305577069604,
+      "student_nll": 1.919693446605876,
+      "dense_perplexity": 5.893385131043404,
+      "student_perplexity": 6.818867801787792,
+      "relative_ppl_increase": 0.15703753448411298,
+      "teacher_kl_nats": 0.1612362310493203,
+      "top1_agreement": 0.8236129881831098,
+      "relative_ppl_increase_ci95": [
+        0.14620040159338793,
+        0.16849501115653415
+      ],
+      "teacher_kl_nats_ci95": [
+        0.1516223049972418,
+        0.170000119316421
+      ],
+      "method": "paired document bootstrap within domains; random-mask seeds averaged first",
+      "routed_kept": 0.41142757059456747,
+      "training_seed": 20261113,
+      "source": "historical first-seed end-to-end evaluation, same declared protocol",
+      "dense_perplexity_ci95": [
+        4.913912829260953,
+        6.996894863071288
+      ],
+      "student_perplexity_ci95": [
+        5.673739476822803,
+        8.117437030635351
+      ],
+      "top1_agreement_ci95": [
+        0.8112507246450438,
+        0.8366440915361627
+      ],
+      "routed_kept_ci95": [
+        0.3938326205419206,
+        0.4314573041660368
+      ],
+      "single_seed": true,
+      "bootstrap": "paired document percentile bootstrap; evaluation noise, not seed variation"
+    },
+    "seed1-one_shot_history-imitation-50": {
+      "tokens": 28857.0,
+      "windows": 63,
+      "dense_nll": 1.7738305577069604,
+      "student_nll": 1.958955097455374,
+      "dense_perplexity": 5.893385131043404,
+      "student_perplexity": 7.091912834489948,
+      "relative_ppl_increase": 0.20336829798095143,
+      "teacher_kl_nats": 0.19411261875698144,
+      "top1_agreement": 0.8222961499809405,
+      "relative_ppl_increase_ci95": [
+        0.17375243193099843,
+        0.2380583570714802
+      ],
+      "teacher_kl_nats_ci95": [
+        0.16927415087866668,
+        0.22202774972762834
+      ],
+      "method": "paired document bootstrap within domains; random-mask seeds averaged first",
+      "routed_kept": 0.5052375495615732,
+      "training_seed": 20261113,
+      "source": "new evaluation of archived first-seed imitation checkpoint",
+      "validation_retention_matched": true,
+      "validation_retention": 0.5001963302461951,
+      "calibration_tolerance": 0.0025,
+      "dense_perplexity_ci95": [
+        4.913912829260953,
+        6.996894863071288
+      ],
+      "student_perplexity_ci95": [
+        5.965861918479801,
+        8.353106499144388
+      ],
+      "top1_agreement_ci95": [
+        0.8130261658391085,
+        0.831408326023309
+      ],
+      "routed_kept_ci95": [
+        0.49793462506710257,
+        0.5116971895314358
+      ],
+      "single_seed": true,
+      "bootstrap": "paired document percentile bootstrap; evaluation noise, not seed variation"
+    },
+    "seed1-one_shot_history-e2e-50": {
+      "tokens": 28857.0,
+      "windows": 63,
+      "dense_nll": 1.7738305577069604,
+      "student_nll": 1.8904405592755584,
+      "dense_perplexity": 5.893385131043404,
+      "student_perplexity": 6.622285547793025,
+      "relative_ppl_increase": 0.1236811103537316,
+      "teacher_kl_nats": 0.1313685268675081,
+      "top1_agreement": 0.842533873930069,
+      "relative_ppl_increase_ci95": [
+        0.10987318762462532,
+        0.13840044385648706
+      ],
+      "teacher_kl_nats_ci95": [
+        0.11935628785602016,
+        0.14322563632612517
+      ],
+      "method": "paired document bootstrap within domains; random-mask seeds averaged first",
+      "routed_kept": 0.5109511252154606,
+      "training_seed": 20261113,
+      "source": "historical first-seed end-to-end evaluation, same declared protocol",
+      "dense_perplexity_ci95": [
+        4.913912829260953,
+        6.996894863071288
+      ],
+      "student_perplexity_ci95": [
+        5.488725695934341,
+        7.906635923925625
+      ],
+      "top1_agreement_ci95": [
+        0.828804010645986,
+        0.8567870152382827
+      ],
+      "routed_kept_ci95": [
+        0.49010227788313343,
+        0.5339133257844916
+      ],
+      "single_seed": true,
+      "bootstrap": "paired document percentile bootstrap; evaluation noise, not seed variation"
+    },
+    "seed1-one_shot_history-imitation-40": {
+      "tokens": 28857.0,
+      "windows": 63,
+      "dense_nll": 1.7738305577069604,
+      "student_nll": 2.096799461164417,
+      "dense_perplexity": 5.893385131043404,
+      "student_perplexity": 8.140075548911332,
+      "relative_ppl_increase": 0.38122239899671345,
+      "teacher_kl_nats": 0.33278352413919465,
+      "top1_agreement": 0.7632810063416156,
+      "relative_ppl_increase_ci95": [
+        0.3318767987007348,
+        0.43893200558828377
+      ],
+      "teacher_kl_nats_ci95": [
+        0.2980534416509102,
+        0.37131629581389636
+      ],
+      "method": "paired document bootstrap within domains; random-mask seeds averaged first",
+      "routed_kept": 0.40510909087419245,
+      "training_seed": 20261113,
+      "source": "new evaluation of archived first-seed imitation checkpoint",
+      "validation_retention_matched": true,
+      "validation_retention": 0.40138495318650574,
+      "calibration_tolerance": 0.0025,
+      "dense_perplexity_ci95": [
+        4.913912829260953,
+        6.996894863071288
+      ],
+      "student_perplexity_ci95": [
+        6.868090308599088,
+        9.551993351518513
+      ],
+      "top1_agreement_ci95": [
+        0.7522131332450561,
+        0.7745126181068896
+      ],
+      "routed_kept_ci95": [
+        0.3966351897640121,
+        0.4130027800433683
+      ],
+      "single_seed": true,
+      "bootstrap": "paired document percentile bootstrap; evaluation noise, not seed variation"
+    },
+    "seed1-one_shot_history-e2e-40": {
+      "tokens": 28857.0,
+      "windows": 63,
+      "dense_nll": 1.7738305577069604,
+      "student_nll": 1.9743166887642956,
+      "dense_perplexity": 5.893385131043404,
+      "student_perplexity": 7.2016969716931065,
+      "relative_ppl_increase": 0.22199666432084506,
+      "teacher_kl_nats": 0.21830616690578855,
+      "top1_agreement": 0.8004643587344492,
+      "relative_ppl_increase_ci95": [
+        0.20155734093921454,
+        0.24408953953557785
+      ],
+      "teacher_kl_nats_ci95": [
+        0.2032307579414039,
+        0.23428287413162524
+      ],
+      "method": "paired document bootstrap within domains; random-mask seeds averaged first",
+      "routed_kept": 0.4090463502650087,
+      "training_seed": 20261113,
+      "source": "historical first-seed end-to-end evaluation, same declared protocol",
+      "dense_perplexity_ci95": [
+        4.913912829260953,
+        6.996894863071288
+      ],
+      "student_perplexity_ci95": [
+        6.005295723059149,
+        8.554668873717311
+      ],
+      "top1_agreement_ci95": [
+        0.7863827987261726,
+        0.8150945735545098
+      ],
+      "routed_kept_ci95": [
+        0.39396379048264,
+        0.4257992348350612
+      ],
+      "single_seed": true,
+      "bootstrap": "paired document percentile bootstrap; evaluation noise, not seed variation"
+    }
+  },
+  "paired": {
+    "autoregressive-e2e-50-minus-one_shot_history-e2e-50": {
+      "relative_ppl_gap": -0.03403174103936435,
+      "ci95": [
+        -0.04441063322682192,
+        -0.02389203672400084
+      ],
+      "interpretation": "Negative favors the first arm; each seed remains separately labeled."
+    },
+    "autoregressive-e2e-50-minus-autoregressive-imitation-50": {
+      "relative_ppl_gap": -0.6807397711845091,
+      "ci95": [
+        -0.793352322726454,
+        -0.5885058263534209
+      ],
+      "interpretation": "Negative favors the first arm; each seed remains separately labeled."
+    },
+    "one_shot_history-e2e-50-minus-one_shot_history-imitation-50": {
+      "relative_ppl_gap": -0.07829769685744725,
+      "ci95": [
+        -0.11069750079629491,
+        -0.0519444971203066
+      ],
+      "interpretation": "Negative favors the first arm; each seed remains separately labeled."
+    },
+    "autoregressive-e2e-40-minus-one_shot_history-e2e-40": {
+      "relative_ppl_gap": -0.06035437199694027,
+      "ci95": [
+        -0.07612951811654584,
+        -0.04582909647974659
+      ],
+      "interpretation": "Negative favors the first arm; each seed remains separately labeled."
+    },
+    "autoregressive-e2e-40-minus-autoregressive-imitation-40": {
+      "relative_ppl_gap": -0.9714428108029043,
+      "ci95": [
+        -1.1426012645133623,
+        -0.8321414590145548
+      ],
+      "interpretation": "Negative favors the first arm; each seed remains separately labeled."
+    },
+    "one_shot_history-e2e-40-minus-one_shot_history-imitation-40": {
+      "relative_ppl_gap": -0.17372960584292432,
+      "ci95": [
+        -0.2240642753804191,
+        -0.13287886913800206
+      ],
+      "interpretation": "Negative favors the first arm; each seed remains separately labeled."
+    },
+    "seed1-autoregressive-e2e-minus-imitation-50": {
+      "relative_ppl_gap": -0.7239991841872156,
+      "ci95": [
+        -0.8240030144442951,
+        -0.6332305686958217
+      ]
+    },
+    "seed1-autoregressive-e2e-minus-imitation-40": {
+      "relative_ppl_gap": -1.1735518810350596,
+      "ci95": [
+        -1.3587640191059336,
+        -1.0210231971518635
+      ]
+    },
+    "seed1-one_shot_history-e2e-minus-imitation-50": {
+      "relative_ppl_gap": -0.07968718762721984,
+      "ci95": [
+        -0.11682873156278557,
+        -0.04824054586446979
+      ]
+    },
+    "seed1-one_shot_history-e2e-minus-imitation-40": {
+      "relative_ppl_gap": -0.1592257346758684,
+      "ci95": [
+        -0.21085662815734138,
+        -0.11657247262343902
+      ]
+    },
+    "seed1-autoregressive-minus-one-shot-50": {
+      "relative_ppl_gap": -0.037677324102652524,
+      "ci95": [
+        -0.04955674276733188,
+        -0.026965426547054323
+      ]
+    },
+    "seed1-autoregressive-minus-one-shot-40": {
+      "relative_ppl_gap": -0.06495912983673208,
+      "ci95": [
+        -0.08227198458343155,
+        -0.049869727287498465
+      ]
+    }
+  },
+  "replication": {
+    "planner-vs-one-shot-50": {
+      "first_seed_gap": -0.037677324102652524,
+      "second_seed_gap": -0.03403174103936435,
+      "favors_first_arm_in_both_seeds": true,
+      "interpretation": "Descriptive two-seed direction check; no population-level seed uncertainty claim."
+    },
+    "autoregressive-e2e-vs-imitation-50": {
+      "first_seed_gap": -0.7239991841872156,
+      "second_seed_gap": -0.6807397711845091,
+      "favors_first_arm_in_both_seeds": true,
+      "interpretation": "Descriptive two-seed direction check; no population-level seed uncertainty claim."
+    },
+    "one_shot_history-e2e-vs-imitation-50": {
+      "first_seed_gap": -0.07968718762721984,
+      "second_seed_gap": -0.07829769685744725,
+      "favors_first_arm_in_both_seeds": true,
+      "interpretation": "Descriptive two-seed direction check; no population-level seed uncertainty claim."
+    },
+    "planner-vs-one-shot-40": {
+      "first_seed_gap": -0.06495912983673208,
+      "second_seed_gap": -0.06035437199694027,
+      "favors_first_arm_in_both_seeds": true,
+      "interpretation": "Descriptive two-seed direction check; no population-level seed uncertainty claim."
+    },
+    "autoregressive-e2e-vs-imitation-40": {
+      "first_seed_gap": -1.1735518810350596,
+      "second_seed_gap": -0.9714428108029043,
+      "favors_first_arm_in_both_seeds": true,
+      "interpretation": "Descriptive two-seed direction check; no population-level seed uncertainty claim."
+    },
+    "one_shot_history-e2e-vs-imitation-40": {
+      "first_seed_gap": -0.1592257346758684,
+      "second_seed_gap": -0.17372960584292432,
+      "favors_first_arm_in_both_seeds": true,
+      "interpretation": "Descriptive two-seed direction check; no population-level seed uncertainty claim."
+    }
+  },
+  "calibration_matching_complete": true
+}

@@ -1,0 +1,11 @@
+{
+  "tokens": 972468,
+  "supervised_positions": 606472,
+  "updates": 1929,
+  "examples": 6000,
+  "checkpoint": "/tmp/nt-math-weights/smollm3-general/planner.safetensors",
+  "sha256": "86b492245d3ca62a25ca8712b3c0d4ea07256159a581bcf952b83ff2868961d9",
+  "seconds_in_final_session": 3345.440118471859,
+  "backbone_frozen": true,
+  "peak_allocated_bytes": 22513353728
+}

@@ -1,0 +1,25 @@
+{
+  "model": "qwen",
+  "math_accuracy": 0.6815769522365428,
+  "general_accuracy": 0.535253980288097,
+  "math_retention": 0.48898607304571434,
+  "general_retention": 0.48213452945254637,
+  "within_one_point": true,
+  "paired_math_minus_general_accuracy": 0.1463229719484458,
+  "ci95": [
+    0.11827141774071266,
+    0.17361637604245642
+  ],
+  "math_only": 274,
+  "general_only": 81,
+  "seed": 20261203,
+  "bootstrap_seed": 20261202,
+  "general_text": {
+    "relative_ppl_change": 0.2374704858927288,
+    "ci95": [
+      0.20546831076548497,
+      0.27486355092817644
+    ],
+    "protocol": "Token-weighted perplexity ratio minus one on 63 identical documents, domain-stratified paired percentile bootstrap."
+  }
+}

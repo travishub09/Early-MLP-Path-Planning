@@ -1,0 +1,46 @@
+{
+  "questions": 1319,
+  "executions": 178722,
+  "kept_sum": 86168.047372818,
+  "retention": 0.48213452945254637,
+  "accuracy": 0.535253980288097,
+  "ci95": [
+    0.5079605761940864,
+    0.5617892342683851
+  ],
+  "correct": 706,
+  "length_stops": 24,
+  "paired": {
+    "dense": {
+      "delta": -0.20166793025018953,
+      "ci95": [
+        -0.22896133434420016,
+        -0.17437452615617893
+      ],
+      "adapted_only": 60,
+      "comparator_only": 326,
+      "reference_retention": 1.0
+    },
+    "calibrated": {
+      "delta": -0.016679302501895376,
+      "ci95": [
+        -0.04245640636846096,
+        0.006842304776345613
+      ],
+      "adapted_only": 124,
+      "comparator_only": 146,
+      "reference_retention": 0.49434042232270653
+    },
+    "teal": {
+      "delta": -0.18423047763457165,
+      "ci95": [
+        -0.21078468536770278,
+        -0.15769522365428354
+      ],
+      "adapted_only": 66,
+      "comparator_only": 309,
+      "reference_retention": 0.49142048737063676
+    }
+  },
+  "frozen_sha256": "05eb25374aef0364aa9491f0c8e8eb4e7f390ef4d7ca7a12c5ee3709b3603308"
+}

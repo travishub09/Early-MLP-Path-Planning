@@ -1,0 +1,8 @@
+{
+  "relative_ppl_change": 0.23161920025115895,
+  "ci95": [
+    0.20127010855016414,
+    0.26711198170320805
+  ],
+  "protocol": "Token-weighted perplexity ratio minus one on 63 identical documents, domain-stratified paired percentile bootstrap."
+}

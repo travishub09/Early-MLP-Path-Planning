@@ -1,0 +1,18 @@
+{
+  "questions": 64,
+  "executions": 8784,
+  "kept_sum": 4403.954515457153,
+  "retention": 0.501360942105778,
+  "ci95": [
+    0.48477330221842985,
+    0.5183624651849867
+  ],
+  "interval_method": "Question-bootstrap percentile interval for the ratio of totals, 2000 draws.",
+  "frozen_sha256": "74ad195a9929ee06ee5ccdb06fe729469e72ce476b9228c1303f2a42a8ed8bf3",
+  "allowed_retention": [
+    0.495,
+    0.505
+  ],
+  "decision": "proceed",
+  "decision_utc": "2026-12-02T03:52:18.460338+00:00"
+}

@@ -1,0 +1,185 @@
+{
+  "model": "qwen",
+  "revision": "46fccb793b28874b256f1451d8bd63e3fceaee2a",
+  "fingerprints": {
+    "artifacts/neuron-guessing-v1/calibration.safetensors": "bbe3302b8dfaae8fcdaf919d605c81798383898e4c5cba432574cce130ab0b08",
+    "configs/planner-pilot.json": "d39cba264021080a614bdf86912cf9c69e60fdeb68c691afe69a5b649d4cc4a2",
+    "data/combined-corpus-v1/manifest.json": "d710644f2abca67c46a6df94e45c5cd0e851361a6a5df9c4c6658d22c85f1e32",
+    "data/neuron-training-corpus-v1/manifest.json": "b5ed41e6954c486c55bc1b253ee35ba28aa1b68fefa3454797c376f6b03c9816",
+    "data/stage3-corpus-v1/manifest.json": "3c9dcf7ab27c65b1c604899e4febf1e74fa66a1bfff72ee8abbda098c709e9da",
+    "pathpred/__init__.py": "5bc5c846be997001b140fbb134a65ef2dada207b5e491e707e220acddd774b72",
+    "pathpred/budget_calibration.py": "03079bb447df457ad1120c05ce344cd531a47ee72b0e6d09a7701f58fac9f38d",
+    "pathpred/clustering.py": "2a3fb8264f52986e339bfcecb51276312d94ea4831e747b0a5d5d89158c77950",
+    "pathpred/collection.py": "7f6236d2eb5256da1496b5ebe4e783bc792c1da55a24033f9450eef780bb9b8c",
+    "pathpred/combined_prediction.py": "57bde704864a1a5154461ae60ae960920f4f8f066bbdf93dc892823906f9f546",
+    "pathpred/end_to_end.py": "a13a52447a238b2e70673ac9a2dbd2005ef6ade6e218fc41b6a1d04d309f1dd5",
+    "pathpred/fresh_groups.py": "01ccb56c3c1b64df2bcf2d11d7533520b7619bb8e76af7ea6268eea2e15063f2",
+    "pathpred/gated_qwen.py": "0bd4ac3e6d018478aad93abeab90ed44820b2add44ad20a6e85e885356c157a8",
+    "pathpred/neuron_prediction.py": "46b0b92777214406b09447a46a3d039e46dc544e6afe5b1ae5457cf342db896e",
+    "pathpred/open_loop.py": "a5e4f3f18cb35cbab96d411f091cc97e9fdb3843d725020787191ee42532e331",
+    "pathpred/oracle_checks.py": "9d481975e52146959809986b7a25b2eeffbdda80948dc0c2cd16ead7820e6b8d",
+    "pathpred/path_inputs.py": "a28b25a7f8144ddc2b75322188fde28ab717b0fdf9ca1b01c338b81564e067e7",
+    "pathpred/path_model.py": "3e4c5bdcfa1e7f479262512445b4393fdc325afaba29c14a721a7e7b78730834",
+    "pathpred/path_signals.py": "ec31d0920537b9c2628bb8fa9add678640dfbabb83c6e3d564f895f1826ce591",
+    "pathpred/phase0.py": "a84cde5a1a4a73fcfc582d9b7825ad974a440ca459d9bfb4fb789708aa5e7302",
+    "pathpred/phase0_training.py": "5539b318a20734b79180047c64cd19d52eb274e36849ae7eb1b5e62cad5af081",
+    "pathpred/planner_decode.py": "887765cf553095a9d0f0dff586e14f0e6773dee93de434e44a92f7fd6b7131cd",
+    "pathpred/planner_route.py": "dd5c1a9a9e81efcd13d3fcc8c98be21ecd7e72c504d71aa0236a41e1906ad42e",
+    "pathpred/planner_training.py": "0430b7f25db462ad937e0fdd9c498cb99fa2d126bd7ad2657e285865718b4894",
+    "pathpred/reordering.py": "9f4ae301daeabf039877caf272fff49f0ff1d3ca18c16d8da6721f7d42a5b1a2",
+    "pathpred/sparsity_diagnostics.py": "457f8f80bc3fde8582ec1362846f20fa68b8d66a8362b442f8a3b8c6bc67a19b",
+    "scripts/calibrate_native.py": "a5ee52d2b487149f4ba90c5262851788c35ef828694c18d1600f5494c2acabff",
+    "scripts/neuron_guessing.py": "cb801fd2d23f63286ea0d742999329334be6dc1a7b8e3691f376bec377e90145",
+    "scripts/oracle_quality.py": "c844479966c914ee8adac95ec341f52c53b1cb16ea9c54c680aa133691e6acef",
+    "scripts/planner_experiment.py": "ec46ea684af2251709bdbe8ed5d60b9128cb73b8a5303e74ea2474863c2b9481"
+  },
+  "source_config": {
+    "seed": 20261113,
+    "variants": [
+      "autoregressive",
+      "one_shot_history",
+      "one_shot_hidden"
+    ],
+    "copy_tokens": 10000000,
+    "scheduled_tokens": 1000000,
+    "e2e_tokens_per_budget": 2000000,
+    "budgets": [
+      50,
+      40
+    ],
+    "sequence_length": 512,
+    "width": 256,
+    "depth": 2,
+    "heads": 4,
+    "copy_learning_rate": 0.0003,
+    "quality_learning_rate": 3e-05,
+    "weight_decay": 0.01,
+    "warmup_tokens": 20000,
+    "positive_weight": 2.0,
+    "beta": 1.0,
+    "epsilon": 0.01,
+    "alpha_initial": 0.1,
+    "dual_learning_rate": 0.05,
+    "maximum_alpha": 100.0,
+    "hard_fraction": 0.2,
+    "temperatures": [
+      1.0,
+      0.1
+    ],
+    "checkpoint_every_tokens": 250000,
+    "quality_checkpoint_tokens": [
+      1000000,
+      2000000
+    ],
+    "teacher_head_chunk_size": 32,
+    "copy_corpus": "data/neuron-training-corpus-v1",
+    "quality_corpus": "data/combined-corpus-v1",
+    "eval_batch_size": 16,
+    "validation_documents_per_domain": 8,
+    "calibration_tolerance": 0.0005,
+    "calibration_max_evaluations": 20,
+    "maximum_stage_hours": 8,
+    "maximum_pipeline_hours": 40,
+    "history_training": "Two-pass approximation: no-history current-policy recording pass, then shifted actual recorded observations. Exact sequential history at evaluation.",
+    "compute_scope": "Routed MLP neuron retention; attention and first two layers remain dense. Predictor overhead reported separately; no measured sparse speedup claimed."
+  },
+  "budgets": {
+    "50": {
+      "path": "artifacts/planner-v1/autoregressive/budget-50/planner-02000000.safetensors",
+      "sha256": "6590378db6fe93e08a93fa27145fed3b1f80cb5f6cc023a7a044ad89ddf369e0",
+      "offsets": [
+        0.5201292037963867,
+        0.7606542110443115,
+        0.7786210775375366,
+        0.684433102607727,
+        0.7026020884513855,
+        0.7065311074256897,
+        0.6909154653549194,
+        0.6297594904899597,
+        0.5608339905738831,
+        0.6061916351318359,
+        0.5886477828025818,
+        0.5785040259361267,
+        0.5705069303512573,
+        0.5335479974746704,
+        0.4773268401622772,
+        0.537399172782898,
+        0.590542197227478,
+        0.6384164094924927,
+        0.7481194138526917,
+        0.7932320833206177,
+        0.7504864931106567,
+        0.706191897392273,
+        0.7000627517700195,
+        0.709924042224884,
+        0.686560332775116,
+        0.6709667444229126
+      ]
+    }
+  },
+  "inputs": {
+    "gsm8k": {
+      "raw_sha256": "6996147acff8f1f73d6d84f4f2e46a6c419367796fb610dddeacdb8101930dbb",
+      "tokenized_sha256": "05de5337235d614f870806f62bbaf32213cfccd3558616e109b3c873c522c6e3",
+      "examples": 1319,
+      "model": "Qwen/Qwen3-1.7B-Base",
+      "revision": "ea980cb0a6c2ae4b936e82123acc929f1cec04c1"
+    },
+    "mmlu": {
+      "raw_sha256": "d6ecb674ced82a01dbc23df1d0c794bf2871ea5b4c003593050136f2b824b1f5",
+      "tokenized_sha256": "ddff744ce0aa351381a45d007de63af8d4b4ccbc62e7dfd1ec130cc989566078",
+      "examples": 14042,
+      "model": "Qwen/Qwen3-1.7B-Base",
+      "revision": "ea980cb0a6c2ae4b936e82123acc929f1cec04c1"
+    }
+  },
+  "tasks": [
+    "gsm8k"
+  ],
+  "batch": {
+    "gsm8k": 4,
+    "mmlu": 4
+  },
+  "bootstrap_seed": 20261130,
+  "bootstrap_draws": 2000,
+  "offset_source": "results/planner--planner-v1/raw/autoregressive/budget-50/threshold.json",
+  "offset_source_sha256": "79ad5e07d926e50a99ee6e052653c1f6ff4f4f168c1845c34bc40fa3bde299c5",
+  "historical_task": {
+    "choice_sha256": "05e08794dbd183d645f4634b5b1023ff8d3460a254e39bbdc6d0d421720e0275",
+    "choice_git": "4247873",
+    "reasoning_git": "02d8b79",
+    "reasoning_full_source_sha256": "f1eab98a5cd9c5dc35f115827ee3ac93d15140bebd46fb604ebcd3941f24229f",
+    "extracted_definitions": [
+      "number",
+      "first_prediction",
+      "generate"
+    ],
+    "extracted_module_sha256": "fc4bd75d83c1f94b4160055fff6d718c0023217a36b3fe402a00bae359a465f3"
+  },
+  "input_collection": "results/qwen--original-downstream-v1",
+  "dense_score_sha256": {
+    "gsm8k": "4ec82e3f389c16f0948a20da1881224971d1cfe083111a15344af1cefecd23ba",
+    "mmlu": "8a649651be00ee95e9ee31dd08d72e43448052c5e632f456074a71f541c25441"
+  },
+  "fit_sha256": "de23b7db516ab49769a0bc022d1d004b0db3632ac316e383170199082604d5a3",
+  "confirm_sha256": "c535e3fce1dfcc02c9bc57f264e48e7ca5fff97539feff4a1a30ab65a59ed3fc",
+  "controls": {
+    "dense": "4ec82e3f389c16f0948a20da1881224971d1cfe083111a15344af1cefecd23ba",
+    "nt50": "fef362aa061d34a00de23c5307f26f53d6595abe328fa74484432b4e7689c5e3"
+  },
+  "math_protocol": {
+    "dataset": "openai/gsm8k",
+    "config": "main",
+    "revision": "740312add88f781978c0658806c59bc2815b9866",
+    "source_split": "train",
+    "fit": 64,
+    "confirmation": 64,
+    "test": 1319,
+    "fit_tolerance": 0.005,
+    "max_trials": 16,
+    "bootstrap_draws": 2000,
+    "bootstrap_seed": 20261202,
+    "max_new_tokens": 512,
+    "training_tokens": 0
+  }
+}

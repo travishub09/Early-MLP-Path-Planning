@@ -1,0 +1,1085 @@
+{
+  "target": 0.5,
+  "shift": -0.0185546875,
+  "validation_retention": 0.5001261540293747,
+  "absolute_error": 0.0001261540293746588,
+  "tolerance": 0.0005,
+  "trials": [
+    {
+      "shift": 0.0,
+      "retention": 0.4788900765056481
+    },
+    {
+      "shift": -0.0625,
+      "retention": 0.5416095629222543
+    },
+    {
+      "shift": -0.03125,
+      "retention": 0.5131880043383604
+    },
+    {
+      "shift": -0.015625,
+      "retention": 0.4968376848241609
+    },
+    {
+      "shift": -0.0234375,
+      "retention": 0.5051983650189544
+    },
+    {
+      "shift": -0.01953125,
+      "retention": 0.5010869624082478
+    },
+    {
+      "shift": -0.017578125,
+      "retention": 0.49902072617765764
+    },
+    {
+      "shift": -0.0185546875,
+      "retention": 0.5001261540293747
+    }
+  ],
+  "nonmonotonic_pairs": [],
+  "validation_documents": [
+    {
+      "sequence_id": 7797,
+      "document_sha256": "c44ca89881c15fdbaf73a5561053ca7278fc534628cbf8101c38ac342a9e7fb8",
+      "split": "validation",
+      "domain": "web",
+      "source_index": 0,
+      "document_token_offset": 0,
+      "length": 512,
+      "provenance": {
+        "id": "<urn:uuid:b61141a1-83d2-4ed0-91ab-fe29249336ed>",
+        "url": "http://www.intelihealth.com/IH/ihtIH/WSIHW000/9273/35323/1462316.html?d=dmtHMSContent"
+      },
+      "sample_pair_start": 108
+    },
+    {
+      "sequence_id": 11073,
+      "document_sha256": "0ad5448bac3c2b8dd9f6073fbcef671cd68614023c4f8e499ee559104a25df3c",
+      "split": "validation",
+      "domain": "web",
+      "source_index": 0,
+      "document_token_offset": 0,
+      "length": 509,
+      "provenance": {
+        "id": "<urn:uuid:e1b8261e-09d0-437a-bc11-cd6572bbf83b>",
+        "url": "http://www.deltacountyindependent.com/index.php/delta-area-2/3878-colorado-is-experiencing-significant-flu-activity?reset-settings"
+      },
+      "sample_pair_start": 311
+    },
+    {
+      "sequence_id": 9244,
+      "document_sha256": "66d6438a889ee8b31542ddd059b89c2dd0b749573db9596ca1e9a854edf09af2",
+      "split": "validation",
+      "domain": "web",
+      "source_index": 0,
+      "document_token_offset": 0,
+      "length": 512,
+      "provenance": {
+        "id": "<urn:uuid:7b194def-a735-46d6-8310-bd6761d97ac9>",
+        "url": "http://freemedprograms.com/free_medication_blog/tag/add-symptoms/"
+      },
+      "sample_pair_start": 20
+    },
+    {
+      "sequence_id": 7254,
+      "document_sha256": "67dce4672bc2763d195b06d30907adbd24dd7d4b8074f25d38ab95c706463be6",
+      "split": "validation",
+      "domain": "web",
+      "source_index": 0,
+      "document_token_offset": 0,
+      "length": 512,
+      "provenance": {
+        "id": "<urn:uuid:65f4ee5f-797b-46c0-a696-b4b488991750>",
+        "url": "http://www.scienceblog.com/community/older/2001/B/200111767.html"
+      },
+      "sample_pair_start": 441
+    },
+    {
+      "sequence_id": 1461,
+      "document_sha256": "0a796bd45688a5e4e58c295de438d634cb12a9718866847718240956da5c55b7",
+      "split": "validation",
+      "domain": "web",
+      "source_index": 0,
+      "document_token_offset": 0,
+      "length": 512,
+      "provenance": {
+        "id": "<urn:uuid:8690d840-c12f-4bf0-8124-0798628a837b>",
+        "url": "http://www.massgrown.org/high_protein_vegetables.html"
+      },
+      "sample_pair_start": 149
+    },
+    {
+      "sequence_id": 5513,
+      "document_sha256": "f76fe7fdd2d43597e1a6c95ace08e305f694510de222a85b0a16cb6423ba2649",
+      "split": "validation",
+      "domain": "web",
+      "source_index": 0,
+      "document_token_offset": 0,
+      "length": 512,
+      "provenance": {
+        "id": "<urn:uuid:1b1ebe26-94c4-4b92-bb8f-ba22fa0f2460>",
+        "url": "http://www.oldandsold.com/articles31n/herbals-14.shtml"
+      },
+      "sample_pair_start": 127
+    },
+    {
+      "sequence_id": 3423,
+      "document_sha256": "e478eac93e754b91696a4ac39306d3c1f4c22860a4931872a01df7d6d881b034",
+      "split": "validation",
+      "domain": "web",
+      "source_index": 0,
+      "document_token_offset": 0,
+      "length": 512,
+      "provenance": {
+        "id": "<urn:uuid:c5142607-ed8f-49d6-9f50-40c37dc76cf3>",
+        "url": "http://www.travelgrove.com/travel-guides/Czech-Republic/Prague-History-c434386.html"
+      },
+      "sample_pair_start": 361
+    },
+    {
+      "sequence_id": 870,
+      "document_sha256": "86b353a285b9e76340f35726befc8379f9c553484ad456e5cc5edbf108940faa",
+      "split": "validation",
+      "domain": "web",
+      "source_index": 0,
+      "document_token_offset": 0,
+      "length": 512,
+      "provenance": {
+        "id": "<urn:uuid:85f1268b-cf2c-46f4-9511-ba49f5ad2fa5>",
+        "url": "http://www.southeasternentallergy.com/ent-parathyroid.htm"
+      },
+      "sample_pair_start": 313
+    },
+    {
+      "sequence_id": 4004,
+      "document_sha256": "bf8b82ee07cbb13897a670c55314a256e258f05918e0106c5448b408364e2980",
+      "split": "validation",
+      "domain": "web",
+      "source_index": 0,
+      "document_token_offset": 0,
+      "length": 258,
+      "provenance": {
+        "id": "<urn:uuid:9bb51eb4-4dc7-45cd-9558-f689805d5eb4>",
+        "url": "http://asia.library.cornell.edu/ac/SouthAsia/Collection-History"
+      },
+      "sample_pair_start": 185
+    },
+    {
+      "sequence_id": 10348,
+      "document_sha256": "01be055f0016eb294743103aa10e08f61da406b21f5fd846c24cc4346cf1f758",
+      "split": "validation",
+      "domain": "web",
+      "source_index": 0,
+      "document_token_offset": 0,
+      "length": 291,
+      "provenance": {
+        "id": "<urn:uuid:9b601788-3e91-4110-99f4-5ea8013f2919>",
+        "url": "http://www.post-gazette.com/stories/opinion/editorials/martian-paydirt-barely-a-month-along-curiosity-has-a-major-find-655603/"
+      },
+      "sample_pair_start": 59
+    },
+    {
+      "sequence_id": 10930,
+      "document_sha256": "0204902ef8f2e5dea05246f1f113ce054c47a6eb33f3b7e88afe9d7146022756",
+      "split": "validation",
+      "domain": "web",
+      "source_index": 0,
+      "document_token_offset": 0,
+      "length": 512,
+      "provenance": {
+        "id": "<urn:uuid:5a50ebd5-be14-4b75-bd5c-801d1f348ac0>",
+        "url": "http://www.greatnortherncatskills.com/arts-culture/rip-van-winkle"
+      },
+      "sample_pair_start": 459
+    },
+    {
+      "sequence_id": 1452,
+      "document_sha256": "573faa2a4cd1b261d1979cf48332f5d3cdc60e839b8c2464cbf31afd10d15271",
+      "split": "validation",
+      "domain": "web",
+      "source_index": 0,
+      "document_token_offset": 0,
+      "length": 198,
+      "provenance": {
+        "id": "<urn:uuid:5d62c583-9e93-4909-ab3d-b04e84ed203f>",
+        "url": "http://www.bookrags.com/lessonplan/the-glory-field/characters.html"
+      },
+      "sample_pair_start": 191
+    },
+    {
+      "sequence_id": 1465,
+      "document_sha256": "cbb60d9726992142cdcdcbdadeb0296d77d6ef36a5caab38949cb7607d8b3331",
+      "split": "validation",
+      "domain": "web",
+      "source_index": 0,
+      "document_token_offset": 0,
+      "length": 512,
+      "provenance": {
+        "id": "<urn:uuid:a9a8cdf5-ec0d-4a29-9793-af0701a63e8d>",
+        "url": "http://starwars.wikia.com/wiki/Tandun_III"
+      },
+      "sample_pair_start": 343
+    },
+    {
+      "sequence_id": 5226,
+      "document_sha256": "6c64724035ce3aa7dce97420d541f57b0bf6c3d944cd31f49635e31cc1e30e70",
+      "split": "validation",
+      "domain": "web",
+      "source_index": 0,
+      "document_token_offset": 0,
+      "length": 273,
+      "provenance": {
+        "id": "<urn:uuid:bccf267e-50a1-45bf-9e3d-fc7a441c01b8>",
+        "url": "http://www.oxfordscholarship.com/view/10.1093/acprof:oso/9780198268208.001.0001/acprof-9780198268208-chapter-19"
+      },
+      "sample_pair_start": 127
+    },
+    {
+      "sequence_id": 7084,
+      "document_sha256": "de9142ad6d4c709a6645ef58588bc5b23fd55439d48bd64dbaf281be96f7e9e2",
+      "split": "validation",
+      "domain": "web",
+      "source_index": 0,
+      "document_token_offset": 0,
+      "length": 512,
+      "provenance": {
+        "id": "<urn:uuid:3cb8e045-a17e-419e-80b5-8113b2033da4>",
+        "url": "http://www.homelanddefensecorp.com/facts.php"
+      },
+      "sample_pair_start": 225
+    },
+    {
+      "sequence_id": 2164,
+      "document_sha256": "772f578b5b725ed9f8c9a6299072a2a573be80d3ded777892b023e986b8a852a",
+      "split": "validation",
+      "domain": "web",
+      "source_index": 0,
+      "document_token_offset": 0,
+      "length": 512,
+      "provenance": {
+        "id": "<urn:uuid:29292e74-9a7e-4d27-866c-1c20640f16dc>",
+        "url": "http://news.minnesota.publicradio.org/features/200202/19_druleyl_dome-m/"
+      },
+      "sample_pair_start": 328
+    },
+    {
+      "sequence_id": 5835,
+      "document_sha256": "afb857a9e2fe941c2bb62be05a47625a380bdc4d16f56f2ea1a238f81e694a7b",
+      "split": "validation",
+      "domain": "web",
+      "source_index": 0,
+      "document_token_offset": 0,
+      "length": 364,
+      "provenance": {
+        "id": "<urn:uuid:2eb594fe-cf60-48af-aa7f-914a3c671734>",
+        "url": "http://en.wikipedia.org/wiki/Noryl"
+      },
+      "sample_pair_start": null
+    },
+    {
+      "sequence_id": 3604,
+      "document_sha256": "318c5a0ceab0f6ea4f238e366119d7919a15f0700165881795d623a2f8b9317d",
+      "split": "validation",
+      "domain": "web",
+      "source_index": 0,
+      "document_token_offset": 0,
+      "length": 444,
+      "provenance": {
+        "id": "<urn:uuid:384b441c-ff17-4d16-aa87-ce9f9af303f2>",
+        "url": "http://vkreynin.wordpress.com/2008/07/05/explaining-gethashcode-method/"
+      },
+      "sample_pair_start": 94
+    },
+    {
+      "sequence_id": 4436,
+      "document_sha256": "45080c7249e20c7c7e0b7117d022dca80c7a66cbe5de7f72e3738629502e1490",
+      "split": "validation",
+      "domain": "web",
+      "source_index": 0,
+      "document_token_offset": 0,
+      "length": 512,
+      "provenance": {
+        "id": "<urn:uuid:22ca4db9-ae92-4b90-905a-0b43af5201dc>",
+        "url": "http://www-secure.amnesty.org/en/region/finland/report-2008"
+      },
+      "sample_pair_start": 469
+    },
+    {
+      "sequence_id": 6717,
+      "document_sha256": "9af508fa767ac955846d7ad1185c18f978acd7a2eed167eb23453836e20453ae",
+      "split": "validation",
+      "domain": "web",
+      "source_index": 0,
+      "document_token_offset": 0,
+      "length": 512,
+      "provenance": {
+        "id": "<urn:uuid:14d42736-746f-4a0d-bfd1-6a25aef25567>",
+        "url": "http://coris.noaa.gov/metadata/records/faq/stc_habitat_metadata_1210.html"
+      },
+      "sample_pair_start": 98
+    },
+    {
+      "sequence_id": 9687,
+      "document_sha256": "6aaecd00f0ec3fc2e8fbafe00671099f801b901f1effd164ababc107433b0be6",
+      "split": "validation",
+      "domain": "web",
+      "source_index": 0,
+      "document_token_offset": 0,
+      "length": 512,
+      "provenance": {
+        "id": "<urn:uuid:d080e8f3-8b72-4c9d-94d9-2cc0681fa23f>",
+        "url": "http://www.huffingtonpost.com/tim-westergren/unlock-the-potential-of-i_b_1720504.html"
+      },
+      "sample_pair_start": null
+    },
+    {
+      "sequence_id": 9166,
+      "document_sha256": "bc752cc772df1273dfaee161a2f2106f1c5e078e24fd6331cb1dcd36c5a10df3",
+      "split": "validation",
+      "domain": "web",
+      "source_index": 0,
+      "document_token_offset": 0,
+      "length": 298,
+      "provenance": {
+        "id": "<urn:uuid:40e72e53-af46-473a-bd16-b7f2ebe534c3>",
+        "url": "http://omniglot.com/writing/moon.htm"
+      },
+      "sample_pair_start": null
+    },
+    {
+      "sequence_id": 513,
+      "document_sha256": "8187aa843806715f9a3db8e38b3b6daa138453ba5db96c7b10146b8b2ba34600",
+      "split": "validation",
+      "domain": "web",
+      "source_index": 0,
+      "document_token_offset": 0,
+      "length": 512,
+      "provenance": {
+        "id": "<urn:uuid:3ef38eb5-89b8-4e9f-926a-67df0d87ab70>",
+        "url": "http://educationnext.org/expert-measures/"
+      },
+      "sample_pair_start": null
+    },
+    {
+      "sequence_id": 10098,
+      "document_sha256": "2f179694dcf2a5e6486f75dd36f074c86be1cfe65621371ff7b11ae435c3fb5c",
+      "split": "validation",
+      "domain": "web",
+      "source_index": 0,
+      "document_token_offset": 0,
+      "length": 512,
+      "provenance": {
+        "id": "<urn:uuid:5d7b645c-fad0-4447-a63e-1aa2688614c7>",
+        "url": "http://unfccc.int/press/news_room/newsletter/in_focus/items/5718.php"
+      },
+      "sample_pair_start": 364
+    },
+    {
+      "sequence_id": 7517,
+      "document_sha256": "ce1cfdf010b21d8f336a6b7ae8a283c0785d56309dfd5f9c2849de22332d76ec",
+      "split": "validation",
+      "domain": "code",
+      "source_index": 1,
+      "document_token_offset": 0,
+      "length": 512,
+      "provenance": {
+        "repo_name": "xyzz/vcmi-build",
+        "path": "project/jni/python/src/Lib/idlelib/run.py",
+        "license": "lgpl-2.1"
+      },
+      "sample_pair_start": 157
+    },
+    {
+      "sequence_id": 3732,
+      "document_sha256": "fc00eeb99e8bda1da3d84cfcdc89ff2ea9d5014a29ce2cebe7c383781fedb520",
+      "split": "validation",
+      "domain": "code",
+      "source_index": 1,
+      "document_token_offset": 0,
+      "length": 512,
+      "provenance": {
+        "repo_name": "fyookball/electrum",
+        "path": "gui/qt/external_plugins_window.py",
+        "license": "mit"
+      },
+      "sample_pair_start": 72
+    },
+    {
+      "sequence_id": 9243,
+      "document_sha256": "4d3d99c4336d1c435c58c8d770bc5d748c171bc1f7e4348d1e51549a25ae1a74",
+      "split": "validation",
+      "domain": "code",
+      "source_index": 1,
+      "document_token_offset": 0,
+      "length": 512,
+      "provenance": {
+        "repo_name": "leongold/lago",
+        "path": "lago/dirlock.py",
+        "license": "gpl-2.0"
+      },
+      "sample_pair_start": 379
+    },
+    {
+      "sequence_id": 1735,
+      "document_sha256": "1a28256fed779d0276cf39232185f5288e2f3ee8b28eb2b4d8aa53f1cd3f96b9",
+      "split": "validation",
+      "domain": "code",
+      "source_index": 1,
+      "document_token_offset": 0,
+      "length": 512,
+      "provenance": {
+        "repo_name": "sharad1126/owtf",
+        "path": "framework/db/resource_manager.py",
+        "license": "bsd-3-clause"
+      },
+      "sample_pair_start": 12
+    },
+    {
+      "sequence_id": 8406,
+      "document_sha256": "452aa8f90a876eb9441e86f587cfdaf9511ec2feaa9ca41bd478003dfc6d5a95",
+      "split": "validation",
+      "domain": "code",
+      "source_index": 1,
+      "document_token_offset": 0,
+      "length": 512,
+      "provenance": {
+        "repo_name": "tchernomax/ansible",
+        "path": "lib/ansible/modules/cloud/azure/azure_rm_managed_disk_facts.py",
+        "license": "gpl-3.0"
+      },
+      "sample_pair_start": null
+    },
+    {
+      "sequence_id": 6108,
+      "document_sha256": "8bd2f02383602aefe59815c497321b26a20d31fa3e088fbc885858f7926e4137",
+      "split": "validation",
+      "domain": "code",
+      "source_index": 1,
+      "document_token_offset": 0,
+      "length": 512,
+      "provenance": {
+        "repo_name": "aaltay/beam",
+        "path": "sdks/python/apache_beam/examples/streaming_wordcount.py",
+        "license": "apache-2.0"
+      },
+      "sample_pair_start": null
+    },
+    {
+      "sequence_id": 8550,
+      "document_sha256": "84fd82b7a015529ae64436d715995bc2d9a3676307998139e54f53f052b86bb0",
+      "split": "validation",
+      "domain": "code",
+      "source_index": 1,
+      "document_token_offset": 0,
+      "length": 512,
+      "provenance": {
+        "repo_name": "ant9000/yowsup",
+        "path": "yowsup/layers/protocol_receipts/protocolentities/receipt_incoming.py",
+        "license": "gpl-3.0"
+      },
+      "sample_pair_start": 349
+    },
+    {
+      "sequence_id": 4049,
+      "document_sha256": "0c3b262eb2dfee9a064b9013df25f33b6efed51d395599186d93b8ddda004444",
+      "split": "validation",
+      "domain": "code",
+      "source_index": 1,
+      "document_token_offset": 0,
+      "length": 458,
+      "provenance": {
+        "repo_name": "awslabs/aws-big-data-blog",
+        "path": "aws-blog-firehose-lambda-elasticsearch-near-real-time-discovery-platform/lambda-s3-twitter-to-es-python/twitter_to_es.py",
+        "license": "apache-2.0"
+      },
+      "sample_pair_start": 104
+    },
+    {
+      "sequence_id": 5427,
+      "document_sha256": "b487aba7260d01257c3b2d6bbd1140dc8b7d5f59616d67079ffbcf451d2ead02",
+      "split": "validation",
+      "domain": "code",
+      "source_index": 1,
+      "document_token_offset": 0,
+      "length": 512,
+      "provenance": {
+        "repo_name": "brion/lilypond",
+        "path": "python/rational.py",
+        "license": "gpl-3.0"
+      },
+      "sample_pair_start": 423
+    },
+    {
+      "sequence_id": 4058,
+      "document_sha256": "14f16561474a3b9085e2887d6e81c7ebb8d341904289963100fd279be635561b",
+      "split": "validation",
+      "domain": "code",
+      "source_index": 1,
+      "document_token_offset": 0,
+      "length": 512,
+      "provenance": {
+        "repo_name": "cmunk/protwis",
+        "path": "tools/management/commands/upload_excel_bias_pathways.py",
+        "license": "apache-2.0"
+      },
+      "sample_pair_start": 339
+    },
+    {
+      "sequence_id": 7498,
+      "document_sha256": "0c681151fb01f141cd27a8b39b11b603acbece60965907823aac7bb0b487748b",
+      "split": "validation",
+      "domain": "code",
+      "source_index": 1,
+      "document_token_offset": 0,
+      "length": 512,
+      "provenance": {
+        "repo_name": "Trinitaria/namebench",
+        "path": "libnamebench/providers.py",
+        "license": "apache-2.0"
+      },
+      "sample_pair_start": 75
+    },
+    {
+      "sequence_id": 1766,
+      "document_sha256": "0c2dec005929fa049d932238e0776c93d33fee7260c57205ef9002e9e6173551",
+      "split": "validation",
+      "domain": "code",
+      "source_index": 1,
+      "document_token_offset": 0,
+      "length": 512,
+      "provenance": {
+        "repo_name": "Miroff/mapcss-parser",
+        "path": "mapcss_parser/lex.py",
+        "license": "bsd-2-clause"
+      },
+      "sample_pair_start": 165
+    },
+    {
+      "sequence_id": 11809,
+      "document_sha256": "819db3a9dc573ad494559d9045460327d71cec8e86f1a9e0377468aa7a06c294",
+      "split": "validation",
+      "domain": "code",
+      "source_index": 1,
+      "document_token_offset": 0,
+      "length": 512,
+      "provenance": {
+        "repo_name": "Bobobol/nemubot-1",
+        "path": "server/__init__.py",
+        "license": "agpl-3.0"
+      },
+      "sample_pair_start": 314
+    },
+    {
+      "sequence_id": 5323,
+      "document_sha256": "180fa7fd1de70b7b7481bec843487a0b645039a5e1b389fa40e3f8b9b37f1055",
+      "split": "validation",
+      "domain": "code",
+      "source_index": 1,
+      "document_token_offset": 0,
+      "length": 512,
+      "provenance": {
+        "repo_name": "dataxu/ansible",
+        "path": "lib/ansible/modules/storage/netapp/sf_volume_manager.py",
+        "license": "gpl-3.0"
+      },
+      "sample_pair_start": 267
+    },
+    {
+      "sequence_id": 1883,
+      "document_sha256": "3b774b6cec1c96c339438acc03d013f434646a221f5ba9a4c0a05caca824c0a3",
+      "split": "validation",
+      "domain": "code",
+      "source_index": 1,
+      "document_token_offset": 0,
+      "length": 512,
+      "provenance": {
+        "repo_name": "muccg/StarCluster-NeCTAR",
+        "path": "starcluster/commands/start.py",
+        "license": "gpl-3.0"
+      },
+      "sample_pair_start": 4
+    },
+    {
+      "sequence_id": 10958,
+      "document_sha256": "b5caea4c264a66dee619f8bd0d17110c8a058621ff729b5ba32eeb4232e15232",
+      "split": "validation",
+      "domain": "code",
+      "source_index": 1,
+      "document_token_offset": 0,
+      "length": 512,
+      "provenance": {
+        "repo_name": "dbbhattacharya/kitsune",
+        "path": "vendor/packages/sqlalchemy/test/orm/inheritance/test_abc_inheritance.py",
+        "license": "bsd-3-clause"
+      },
+      "sample_pair_start": 109
+    },
+    {
+      "sequence_id": 4798,
+      "document_sha256": "82f53781bbe8e6ec67d79877b8ece2053954d5152d4e763fc117da59228a36f0",
+      "split": "validation",
+      "domain": "code",
+      "source_index": 1,
+      "document_token_offset": 0,
+      "length": 512,
+      "provenance": {
+        "repo_name": "benthomasson/behave",
+        "path": "behave/reporter/junit.py",
+        "license": "bsd-2-clause"
+      },
+      "sample_pair_start": 165
+    },
+    {
+      "sequence_id": 2338,
+      "document_sha256": "4dd16185349fb7a53623fd101145010bed6f97384310df3d42420f385f6a03e8",
+      "split": "validation",
+      "domain": "code",
+      "source_index": 1,
+      "document_token_offset": 0,
+      "length": 512,
+      "provenance": {
+        "repo_name": "PacificBiosciences/rDnaTools",
+        "path": "src/pbrdna/fasta/PositionMasker.py",
+        "license": "bsd-3-clause"
+      },
+      "sample_pair_start": 448
+    },
+    {
+      "sequence_id": 2529,
+      "document_sha256": "e054bf5aff0d5d65dd67753dc5ba9f5d9e89faee922f0ff750b131baaeaeefc6",
+      "split": "validation",
+      "domain": "code",
+      "source_index": 1,
+      "document_token_offset": 0,
+      "length": 512,
+      "provenance": {
+        "repo_name": "hirokiky/oauthlib",
+        "path": "tests/oauth2/rfc6749/clients/test_base.py",
+        "license": "bsd-3-clause"
+      },
+      "sample_pair_start": 377
+    },
+    {
+      "sequence_id": 5378,
+      "document_sha256": "344b78cd4f30cd1e79a2efeea0e5f40e686cdfb6f26ae0234b6353cb68e613c8",
+      "split": "validation",
+      "domain": "code",
+      "source_index": 1,
+      "document_token_offset": 0,
+      "length": 512,
+      "provenance": {
+        "repo_name": "c24b/reporting",
+        "path": "connect.py",
+        "license": "gpl-2.0"
+      },
+      "sample_pair_start": 73
+    },
+    {
+      "sequence_id": 6060,
+      "document_sha256": "d509068130caf0c05ddaf4e49d5b3521d605d20fc38f1012a2c4b9946549889a",
+      "split": "validation",
+      "domain": "code",
+      "source_index": 1,
+      "document_token_offset": 0,
+      "length": 512,
+      "provenance": {
+        "repo_name": "joopert/home-assistant",
+        "path": "homeassistant/components/twitter/notify.py",
+        "license": "apache-2.0"
+      },
+      "sample_pair_start": 207
+    },
+    {
+      "sequence_id": 7577,
+      "document_sha256": "af7a8204f0573d4f48cc03532b5a9b565eceab091da1da26fd72dc5dd6635e61",
+      "split": "validation",
+      "domain": "code",
+      "source_index": 1,
+      "document_token_offset": 0,
+      "length": 512,
+      "provenance": {
+        "repo_name": "carthach/essentia",
+        "path": "test/src/unittests/highlevel/test_sbic.py",
+        "license": "agpl-3.0"
+      },
+      "sample_pair_start": 233
+    },
+    {
+      "sequence_id": 889,
+      "document_sha256": "6cee52f411886d6c39b9238861b02f656e68800c8b51973341b7fbd621c62492",
+      "split": "validation",
+      "domain": "conversation",
+      "source_index": 2,
+      "document_token_offset": 0,
+      "length": 512,
+      "provenance": {
+        "prompt_id": "691ff403df78367764fc6790418c9c0b88d970cba330fc31a5231ab8bd136907"
+      },
+      "sample_pair_start": null
+    },
+    {
+      "sequence_id": 9359,
+      "document_sha256": "a36e5c8c6617ba5af2d9276d6d624a59d0ca807395ed7a220a47998e6dc6e455",
+      "split": "validation",
+      "domain": "conversation",
+      "source_index": 2,
+      "document_token_offset": 0,
+      "length": 512,
+      "provenance": {
+        "prompt_id": "0f3188a00d2678f51e579eab16d9e8c8514ffc337fff30020f94144d01f3a36b"
+      },
+      "sample_pair_start": 9
+    },
+    {
+      "sequence_id": 6740,
+      "document_sha256": "9e401140e737c180664a341cf12c9828faccc3c721a61ba1f74048352db939e2",
+      "split": "validation",
+      "domain": "conversation",
+      "source_index": 2,
+      "document_token_offset": 0,
+      "length": 512,
+      "provenance": {
+        "prompt_id": "da6915752064369023430824a5be221c784c364dd4b6e3b6f415f5e9e8922c32"
+      },
+      "sample_pair_start": 286
+    },
+    {
+      "sequence_id": 5781,
+      "document_sha256": "28153f2c0acc4acac980a1d088bea0f9c15df09345b738be858a61e11f52d72a",
+      "split": "validation",
+      "domain": "conversation",
+      "source_index": 2,
+      "document_token_offset": 0,
+      "length": 512,
+      "provenance": {
+        "prompt_id": "a2e5944cb8a319c1b0a33aefeea213302068247584958cf1ac1c95da48de49aa"
+      },
+      "sample_pair_start": 202
+    },
+    {
+      "sequence_id": 5350,
+      "document_sha256": "dccaf064b829fe4385bb4e571e11e87ab538cd2f2b13364b74437e45e03eaaf0",
+      "split": "validation",
+      "domain": "conversation",
+      "source_index": 2,
+      "document_token_offset": 0,
+      "length": 512,
+      "provenance": {
+        "prompt_id": "dd1d8696312f20a1e3ae5b5f14dbc147e7c82815463c4692f75cbb2753bda276"
+      },
+      "sample_pair_start": 367
+    },
+    {
+      "sequence_id": 6187,
+      "document_sha256": "2327939a9645644ca60c8cc432e5d486094d064d5fe7e05031947edddcb9800c",
+      "split": "validation",
+      "domain": "conversation",
+      "source_index": 2,
+      "document_token_offset": 0,
+      "length": 512,
+      "provenance": {
+        "prompt_id": "bec51a453f3fee05fada80c861cbb5a8aaa81f90c4ccabffc59d7188f2f18b0a"
+      },
+      "sample_pair_start": 123
+    },
+    {
+      "sequence_id": 229,
+      "document_sha256": "1a1b4694b08bde4783e68952252f09bd77fdd866fccf357b788dba689216e21d",
+      "split": "validation",
+      "domain": "conversation",
+      "source_index": 2,
+      "document_token_offset": 0,
+      "length": 512,
+      "provenance": {
+        "prompt_id": "337ff84729e935fd4d5bee8de1e925d75be9ca5024dd6e75b214f3e2cc4a36f1"
+      },
+      "sample_pair_start": 324
+    },
+    {
+      "sequence_id": 8374,
+      "document_sha256": "6710f62657be21608701e971a1a443ef1eeedc35bfe382145e011facc7cd4592",
+      "split": "validation",
+      "domain": "conversation",
+      "source_index": 2,
+      "document_token_offset": 0,
+      "length": 512,
+      "provenance": {
+        "prompt_id": "03fd9e39d186507c0af048d809d004275f0fe3208204aa2f294e9fa373b91dc1"
+      },
+      "sample_pair_start": 292
+    },
+    {
+      "sequence_id": 11796,
+      "document_sha256": "97320e495fb64b79ce55e70789022a49ee1be64d9dda3f6eb1168e791edc2039",
+      "split": "validation",
+      "domain": "conversation",
+      "source_index": 2,
+      "document_token_offset": 0,
+      "length": 512,
+      "provenance": {
+        "prompt_id": "71f7b976cd66ece1ab2710326a5b7dc6d1df656e5975ea09e6c33b1193f80525"
+      },
+      "sample_pair_start": null
+    },
+    {
+      "sequence_id": 105,
+      "document_sha256": "9326d1d7ed56df5e53ba666fb07a3499a8558419cf78ae63ef78e46d9dd3d4ba",
+      "split": "validation",
+      "domain": "conversation",
+      "source_index": 2,
+      "document_token_offset": 0,
+      "length": 512,
+      "provenance": {
+        "prompt_id": "55562e666465495a373e3a041eb08afa47f1a6c70b20cb3d506eddfe69d9601e"
+      },
+      "sample_pair_start": 194
+    },
+    {
+      "sequence_id": 5890,
+      "document_sha256": "3df14f364225244f9625e2c5fde2a21e56d2bff2b8cc80e9d5ce64b6f8b6adaa",
+      "split": "validation",
+      "domain": "conversation",
+      "source_index": 2,
+      "document_token_offset": 0,
+      "length": 512,
+      "provenance": {
+        "prompt_id": "a2b70af087583e709b241e605c7816753d32b93016b7881cf58285b38245c41e"
+      },
+      "sample_pair_start": 433
+    },
+    {
+      "sequence_id": 3653,
+      "document_sha256": "fc9c6f23a401011a15e6b703583a34236ae7910453147b2b13d7e1380b448677",
+      "split": "validation",
+      "domain": "conversation",
+      "source_index": 2,
+      "document_token_offset": 0,
+      "length": 512,
+      "provenance": {
+        "prompt_id": "695ae824c95c99b6f0ccbf3179ccdcf74018406fad47a428c5ad2dcad03f6a50"
+      },
+      "sample_pair_start": 6
+    },
+    {
+      "sequence_id": 11156,
+      "document_sha256": "28799e9d48a002dd45aa7ccecee11337e680e7a4db5cd4069f9c325eb4826df2",
+      "split": "validation",
+      "domain": "conversation",
+      "source_index": 2,
+      "document_token_offset": 0,
+      "length": 512,
+      "provenance": {
+        "prompt_id": "e93e06d380281413296fa35a9f16ba9d66ef6844dbbfc3bc660431daa51b3681"
+      },
+      "sample_pair_start": null
+    },
+    {
+      "sequence_id": 10403,
+      "document_sha256": "47cdec4cdd62cac38f6d0fd491dd8ad0bb405d6218fcd39a609db6a668316dd1",
+      "split": "validation",
+      "domain": "conversation",
+      "source_index": 2,
+      "document_token_offset": 0,
+      "length": 512,
+      "provenance": {
+        "prompt_id": "41230172609cef3162d591fbb8e26ba7a825d589e773968daeac02de89fbac57"
+      },
+      "sample_pair_start": null
+    },
+    {
+      "sequence_id": 812,
+      "document_sha256": "cb3098ecd1232b1bba69c1063df31a004f65b796bf6e06d8773b9154e3f50cbb",
+      "split": "validation",
+      "domain": "conversation",
+      "source_index": 2,
+      "document_token_offset": 0,
+      "length": 512,
+      "provenance": {
+        "prompt_id": "dbd58454ab7136368f5f448cb029c5a5e4c6713e81dcb613936df17d66609621"
+      },
+      "sample_pair_start": 242
+    },
+    {
+      "sequence_id": 9556,
+      "document_sha256": "ff84eb9724005cb9a1fef09f6cd6e7d37c9fa7af618235f65b9f21e123248beb",
+      "split": "validation",
+      "domain": "conversation",
+      "source_index": 2,
+      "document_token_offset": 0,
+      "length": 512,
+      "provenance": {
+        "prompt_id": "aa7a25b84f29eb58b2fe5534c2e52b679510b807f9f78c01d0ef16d993e607d2"
+      },
+      "sample_pair_start": 358
+    },
+    {
+      "sequence_id": 5053,
+      "document_sha256": "b681e15a0953766325f9127a40bd4b4d05434e14d85c34767d607471e8ee5b20",
+      "split": "validation",
+      "domain": "conversation",
+      "source_index": 2,
+      "document_token_offset": 0,
+      "length": 512,
+      "provenance": {
+        "prompt_id": "cf5a79d0b2fa1806deb08c142c94a9e14fb2f47c21ef3b6d2bf67b64d1fbf8f2"
+      },
+      "sample_pair_start": 180
+    },
+    {
+      "sequence_id": 10798,
+      "document_sha256": "c1435c8fe98e31dc24b8fa43a100a9a9e169de9fed22f0ca7aadc15999d718de",
+      "split": "validation",
+      "domain": "conversation",
+      "source_index": 2,
+      "document_token_offset": 0,
+      "length": 239,
+      "provenance": {
+        "prompt_id": "afd651b2c27f96e49b0769a3565817290e43b842dc9195444297b13ce52c4ca1"
+      },
+      "sample_pair_start": 25
+    },
+    {
+      "sequence_id": 10198,
+      "document_sha256": "a540a8f2422d860fcd5996b04ce9f4b7dda81a588e1097b9b8f9b9c3972fab9b",
+      "split": "validation",
+      "domain": "conversation",
+      "source_index": 2,
+      "document_token_offset": 0,
+      "length": 512,
+      "provenance": {
+        "prompt_id": "adf2d0c6df270f1f680a8b1465bafb626efb2dbc805649932a6af567b42ecd4b"
+      },
+      "sample_pair_start": 264
+    },
+    {
+      "sequence_id": 1679,
+      "document_sha256": "2ee5172994bf891e04ce79e50d560f69ab7847d7767fedf1251d6a3d3a6ca628",
+      "split": "validation",
+      "domain": "conversation",
+      "source_index": 2,
+      "document_token_offset": 0,
+      "length": 512,
+      "provenance": {
+        "prompt_id": "8b82f20775d03bcec25c0fa971435bbbe30a4c7936ad713da89895c2b951eb1c"
+      },
+      "sample_pair_start": 381
+    },
+    {
+      "sequence_id": 2896,
+      "document_sha256": "24c302331eeb5ddd12d2ed710d4485888b976fa530aa86e2d11ab7b30c2afc46",
+      "split": "validation",
+      "domain": "conversation",
+      "source_index": 2,
+      "document_token_offset": 0,
+      "length": 512,
+      "provenance": {
+        "prompt_id": "8ca05e60c0c401cf1166cb6258214f027e108ee3aeed4107d02122cd8e1f5fe3"
+      },
+      "sample_pair_start": 100
+    },
+    {
+      "sequence_id": 11767,
+      "document_sha256": "3d9e68cea4a7c7b48c65609d411c41d6f9f858d5a91f738f392f4e4899e0b3b7",
+      "split": "validation",
+      "domain": "conversation",
+      "source_index": 2,
+      "document_token_offset": 0,
+      "length": 512,
+      "provenance": {
+        "prompt_id": "4d324af2eb60db7b2516e32161ef43da06e7bbbd7aa64770ed6171fb3ffdfdac"
+      },
+      "sample_pair_start": null
+    },
+    {
+      "sequence_id": 6888,
+      "document_sha256": "ec25a8f9115702c2b08cd97d057b5584e9f7a7c7d317826fea695687306a3afc",
+      "split": "validation",
+      "domain": "conversation",
+      "source_index": 2,
+      "document_token_offset": 0,
+      "length": 485,
+      "provenance": {
+        "prompt_id": "b4dd3c996434bc990e04622e5a4687097cdd9ffc8e3cdb17cfecbe6f07ddbbe0"
+      },
+      "sample_pair_start": 374
+    },
+    {
+      "sequence_id": 11457,
+      "document_sha256": "6f6d4f007bf179864cab9e33bc539806e648f36b101d6a9cf043791b9b5c5ef7",
+      "split": "validation",
+      "domain": "conversation",
+      "source_index": 2,
+      "document_token_offset": 0,
+      "length": 512,
+      "provenance": {
+        "prompt_id": "bd2bee5d01deea04dfbc76cc350545a293f1c0a97178bbe8c10b15c0c4ee0408"
+      },
+      "sample_pair_start": 389
+    }
+  ],
+  "base_offsets": [
+    0.0,
+    0.0,
+    0.5108672380447388,
+    0.4950513243675232,
+    0.5317385196685791,
+    0.47550153732299805,
+    0.5231789350509644,
+    0.5356077551841736,
+    0.5453104376792908,
+    0.4939418137073517,
+    0.43745750188827515,
+    0.5024986267089844,
+    0.4902462065219879,
+    0.5041753053665161,
+    0.4997120499610901,
+    0.4686349928379059,
+    0.4144091308116913,
+    0.4794115424156189,
+    0.5338901281356812,
+    0.5912034511566162,
+    0.7094708681106567,
+    0.7615708112716675,
+    0.7514145970344543,
+    0.7050912380218506,
+    0.6875571608543396,
+    0.6874901056289673,
+    0.6572016477584839,
+    0.6586377024650574
+  ],
+  "policy": "one global score shift; hard gates; closed-loop recomputation; token-weighted mean",
+  "selection_seed": 20261111,
+  "maximum_evaluations": 16,
+  "offsets": [
+    -0.0185546875,
+    -0.0185546875,
+    0.49231255054473877,
+    0.4764966368675232,
+    0.5131838321685791,
+    0.45694684982299805,
+    0.5046242475509644,
+    0.5170530676841736,
+    0.5267557501792908,
+    0.4753871262073517,
+    0.41890281438827515,
+    0.4839439392089844,
+    0.4716915190219879,
+    0.4856206178665161,
+    0.4811573624610901,
+    0.4500803053379059,
+    0.3958544433116913,
+    0.4608568549156189,
+    0.5153354406356812,
+    0.5726487636566162,
+    0.6909161806106567,
+    0.7430161237716675,
+    0.7328599095344543,
+    0.6865365505218506,
+    0.6690024733543396,
+    0.6689354181289673,
+    0.6386469602584839,
+    0.6400830149650574
+  ]
+}

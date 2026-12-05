@@ -1,0 +1,106 @@
+{
+  "artifacts/mistral-comparisons-v1/prefix-2-prompt-64/budget-40/documents/neuro": {
+    "order": "planner minus baseline; negative favors planner",
+    "ppl_percentage_point_gap": -587.2987327794543,
+    "ppl_percentage_point_gap_ci95": [
+      -678.2067553305445,
+      -512.7807368876054
+    ],
+    "kl_gap_ci95": [
+      -1.9876730243336453,
+      -1.7535469181645282
+    ],
+    "documents": 63
+  },
+  "artifacts/mistral-comparisons-v1/prefix-2-prompt-64/budget-40/documents/griffin": {
+    "order": "planner minus baseline; negative favors planner",
+    "ppl_percentage_point_gap": -109.80706863864754,
+    "ppl_percentage_point_gap_ci95": [
+      -125.35288807489474,
+      -96.38813893370316
+    ],
+    "kl_gap_ci95": [
+      -0.7724689477321134,
+      -0.6409351834546406
+    ],
+    "documents": 63
+  },
+  "artifacts/mistral-comparisons-v1/prefix-2-prompt-64/budget-50/documents/neuro": {
+    "order": "planner minus baseline; negative favors planner",
+    "ppl_percentage_point_gap": -222.75377565441084,
+    "ppl_percentage_point_gap_ci95": [
+      -257.41593601355726,
+      -193.59229947575375
+    ],
+    "kl_gap_ci95": [
+      -1.2364591677440702,
+      -1.0419388672281693
+    ],
+    "documents": 63
+  },
+  "artifacts/mistral-comparisons-v1/prefix-2-prompt-64/budget-50/documents/griffin": {
+    "order": "planner minus baseline; negative favors planner",
+    "ppl_percentage_point_gap": -67.26255216838767,
+    "ppl_percentage_point_gap_ci95": [
+      -76.71247466604399,
+      -58.78707043255378
+    ],
+    "kl_gap_ci95": [
+      -0.5478693495133593,
+      -0.4456473865118768
+    ],
+    "documents": 63
+  },
+  "artifacts/mistral-comparisons-v1/prefix-20-prompt-0/budget-40/documents/neuro": {
+    "order": "planner minus baseline; negative favors planner",
+    "ppl_percentage_point_gap": -68.1417421705086,
+    "ppl_percentage_point_gap_ci95": [
+      -75.47572505725876,
+      -61.57093066045022
+    ],
+    "kl_gap_ci95": [
+      -0.5247704553625469,
+      -0.4499420195321679
+    ],
+    "documents": 63
+  },
+  "artifacts/mistral-comparisons-v1/prefix-20-prompt-0/budget-50/documents/neuro": {
+    "order": "planner minus baseline; negative favors planner",
+    "ppl_percentage_point_gap": -32.86019402812613,
+    "ppl_percentage_point_gap_ci95": [
+      -37.39703298998198,
+      -29.022128607445737
+    ],
+    "kl_gap_ci95": [
+      -0.2925978761729628,
+      -0.23503881754032868
+    ],
+    "documents": 63
+  },
+  "artifacts/mistral-comparisons-v1/prefix-2-prompt-0/budget-40/documents/neuro": {
+    "order": "planner minus baseline; negative favors planner",
+    "ppl_percentage_point_gap": -791.9502678466446,
+    "ppl_percentage_point_gap_ci95": [
+      -992.6574456416297,
+      -649.2982953043618
+    ],
+    "kl_gap_ci95": [
+      -2.326265539486763,
+      -1.955203040795935
+    ],
+    "documents": 63
+  },
+  "artifacts/mistral-comparisons-v1/prefix-2-prompt-0/budget-50/documents/neuro": {
+    "order": "planner minus baseline; negative favors planner",
+    "ppl_percentage_point_gap": -272.2061858309428,
+    "ppl_percentage_point_gap_ci95": [
+      -314.2964550711407,
+      -236.78646308936194
+    ],
+    "kl_gap_ci95": [
+      -1.3831059583315886,
+      -1.1803642648109507
+    ],
+    "documents": 63
+  }
+}

@@ -1,0 +1,632 @@
+[
+  {
+    "teacher_nll": 1252.073175271391,
+    "student_nll": 1319.1032754084808,
+    "kl": 55.04562317917589,
+    "top1_agreement": 417.0,
+    "tokens": 511,
+    "document": "337fc53b991eff295d632163de7a5c2a72c5dbee80078b6b2775b37e3b34eacf",
+    "domain": "web",
+    "routed_kept": 0.5270082969254943
+  },
+  {
+    "teacher_nll": 404.6213962152251,
+    "student_nll": 428.25704228441464,
+    "kl": 26.686683926192927,
+    "top1_agreement": 147.0,
+    "tokens": 180,
+    "document": "31182df6efb4021a9a3b061b796361947143207674b9ae10ea8c5d63b3286106",
+    "domain": "web",
+    "routed_kept": 0.5152467689580388
+  },
+  {
+    "teacher_nll": 522.4018067342695,
+    "student_nll": 569.3760271659121,
+    "kl": 26.35723223356763,
+    "top1_agreement": 124.0,
+    "tokens": 164,
+    "document": "25e667f980fa1d02f744b90f64a4574c106d9ac7e9d38ea2272532cc8a1d8cbb",
+    "domain": "web",
+    "routed_kept": 0.5234216298998856
+  },
+  {
+    "teacher_nll": 1528.1516576443391,
+    "student_nll": 1589.7005962342373,
+    "kl": 75.30959182645893,
+    "top1_agreement": 421.0,
+    "tokens": 511,
+    "document": "1248d84a1f984adc632c0bad042421c705e7dce3e823cc95e1fa134f3ecf88ba",
+    "domain": "web",
+    "routed_kept": 0.5293137952539552
+  },
+  {
+    "teacher_nll": 1443.9120184147032,
+    "student_nll": 1546.5326251067745,
+    "kl": 118.83368470366986,
+    "top1_agreement": 395.0,
+    "tokens": 511,
+    "document": "5c9907acb856747b64f981f11e76de196cf5eecc7fe668163918577e627b0349",
+    "domain": "web",
+    "routed_kept": 0.46501338248616797
+  },
+  {
+    "teacher_nll": 638.9842074133048,
+    "student_nll": 677.9910428688017,
+    "kl": 45.80797335907846,
+    "top1_agreement": 234.0,
+    "tokens": 288,
+    "document": "0c3d3077b202c35d0518dc5ad0d29039a5bc9b3f5113b693e189844afc7f59ed",
+    "domain": "web",
+    "routed_kept": 0.5287206983193755
+  },
+  {
+    "teacher_nll": 580.6204384187004,
+    "student_nll": 652.7089412657369,
+    "kl": 73.75401307483844,
+    "top1_agreement": 133.0,
+    "tokens": 199,
+    "document": "cc02a9350cd68e0489df56bd4b1b3f7187112b8350da808607b340c959fb94e0",
+    "domain": "web",
+    "routed_kept": 0.46902239697063386
+  },
+  {
+    "teacher_nll": 1227.1211648162373,
+    "student_nll": 1276.5451509573868,
+    "kl": 68.04502213340311,
+    "top1_agreement": 415.0,
+    "tokens": 511,
+    "document": "cd31f0257d8eb9787cec9b975281ba479cef096bb7cc131ae7c61618c06cbad8",
+    "domain": "web",
+    "routed_kept": 0.5145196353619346
+  },
+  {
+    "teacher_nll": 1179.1302663938513,
+    "student_nll": 1268.1635424751148,
+    "kl": 67.74680754220753,
+    "top1_agreement": 399.0,
+    "tokens": 481,
+    "document": "a61531f0a82960fabdf3b725d6e57d0bbdcb7cd50e9392bf4f1a96223d32e83d",
+    "domain": "web",
+    "routed_kept": 0.5219261799309705
+  },
+  {
+    "teacher_nll": 406.12878344452474,
+    "student_nll": 411.52007791929645,
+    "kl": 18.13569882903539,
+    "top1_agreement": 121.0,
+    "tokens": 147,
+    "document": "d89df744fb5dda127d4eb52ded3b39b8d7c3c8a243c0a0a20007d76299af1108",
+    "domain": "web",
+    "routed_kept": 0.5212754570707983
+  },
+  {
+    "teacher_nll": 1365.7149878562923,
+    "student_nll": 1393.216740167445,
+    "kl": 51.400941794797745,
+    "top1_agreement": 427.0,
+    "tokens": 511,
+    "document": "077d36d998c302c2fe042ef1f7e7686a4a07c28adc21c819cab673900f3b40f0",
+    "domain": "web",
+    "routed_kept": 0.5161174966164531
+  },
+  {
+    "teacher_nll": 794.73832369718,
+    "student_nll": 843.6022998119734,
+    "kl": 55.038410496572396,
+    "top1_agreement": 254.0,
+    "tokens": 325,
+    "document": "d5fc9d172c40011107ca39e337b3a4c7b59d72894ab025e6bd7f31a612051ae1",
+    "domain": "web",
+    "routed_kept": 0.5115547668933869
+  },
+  {
+    "teacher_nll": 1467.18946191523,
+    "student_nll": 1571.0123983740923,
+    "kl": 90.76941289723618,
+    "top1_agreement": 406.0,
+    "tokens": 511,
+    "document": "b92517998c32a0ac91dc53fc4435168172c81eb4a08bfb387536991e6292ebc2",
+    "domain": "web",
+    "routed_kept": 0.5207963523449497
+  },
+  {
+    "teacher_nll": 1102.9411332471536,
+    "student_nll": 1166.6756809953058,
+    "kl": 70.33293065943417,
+    "top1_agreement": 426.0,
+    "tokens": 511,
+    "document": "f5d19de42e83c57ba87d85644d40da87ce43dcea33dc732a1953a43a9b8b309e",
+    "domain": "web",
+    "routed_kept": 0.5104206102934835
+  },
+  {
+    "teacher_nll": 1358.1247022464959,
+    "student_nll": 1405.7138058524288,
+    "kl": 51.06986848067754,
+    "top1_agreement": 392.0,
+    "tokens": 474,
+    "document": "e18bb83b6cb9a384763f3911d05a4436accff8abfbb2541a575003998caa510c",
+    "domain": "web",
+    "routed_kept": 0.5230463794766599
+  },
+  {
+    "teacher_nll": 1245.5580800944008,
+    "student_nll": 1273.259600299265,
+    "kl": 49.30770623328067,
+    "top1_agreement": 424.0,
+    "tokens": 511,
+    "document": "36d082c56657458125c1ac0252c0dbffb9230dc9d80e8f1a9b54a6bd6fd27541",
+    "domain": "web",
+    "routed_kept": 0.5279602356502922
+  },
+  {
+    "teacher_nll": 1292.8879939983453,
+    "student_nll": 1383.5114037919998,
+    "kl": 108.61014444793,
+    "top1_agreement": 335.0,
+    "tokens": 451,
+    "document": "4a61f0e221d54e1d608582361ae999eff4f0640d98d0b182d56ccbd7c3459dc2",
+    "domain": "web",
+    "routed_kept": 0.494761758196909
+  },
+  {
+    "teacher_nll": 1200.9619577052435,
+    "student_nll": 1274.6910837103314,
+    "kl": 76.85888551949392,
+    "top1_agreement": 409.0,
+    "tokens": 511,
+    "document": "9a6c54071033272e11fbc1f7f0a6329e293e5b52594c827341cbfa4b5b66d25e",
+    "domain": "web",
+    "routed_kept": 0.49403165190420506
+  },
+  {
+    "teacher_nll": 1121.1957297053887,
+    "student_nll": 1146.478952590318,
+    "kl": 63.35883759164426,
+    "top1_agreement": 299.0,
+    "tokens": 389,
+    "document": "6866cc17634ad479c321d916b98aadabde93a15c06e9d6a4e0801b59ac5d0aed",
+    "domain": "web",
+    "routed_kept": 0.5205380869095614
+  },
+  {
+    "teacher_nll": 1360.1849601638678,
+    "student_nll": 1423.3421223421465,
+    "kl": 60.611450885859085,
+    "top1_agreement": 416.0,
+    "tokens": 511,
+    "document": "6284f4e77a6e0b48891db8ff56709f84c2ab4a223f8f3cfc7a520a2b78c7afd2",
+    "domain": "web",
+    "routed_kept": 0.5129120113681673
+  },
+  {
+    "teacher_nll": 859.2201414505034,
+    "student_nll": 939.5473760824898,
+    "kl": 76.2952911024804,
+    "top1_agreement": 238.0,
+    "tokens": 338,
+    "document": "efe0e88a867a011be99161e766b90b8f08a0fa496955ea97ea1a8ebb58ca4861",
+    "domain": "web",
+    "routed_kept": 0.5289624803341352
+  },
+  {
+    "teacher_nll": 646.2477676094823,
+    "student_nll": 662.3290892091243,
+    "kl": 21.498373229100253,
+    "top1_agreement": 194.0,
+    "tokens": 225,
+    "document": "7700a6e10e2a6eebd4d4672abf4b67c31d60285e34018606aa4f28cc62e1562d",
+    "domain": "web",
+    "routed_kept": 0.513813425037596
+  },
+  {
+    "teacher_nll": 1137.3799679702788,
+    "student_nll": 1177.4234630727806,
+    "kl": 36.81546676041762,
+    "top1_agreement": 375.0,
+    "tokens": 443,
+    "document": "b076c8994b35d2da7b355d20aab3ad5e27f17511b619f8faa47a2111e7bdd3f8",
+    "domain": "web",
+    "routed_kept": 0.5226294859133779
+  },
+  {
+    "teacher_nll": 984.5981397320284,
+    "student_nll": 1017.6349302574235,
+    "kl": 40.7307433396345,
+    "top1_agreement": 302.0,
+    "tokens": 364,
+    "document": "adf317d3f9b140a43942215d940645e57e6146149812fad1f898398d34440890",
+    "domain": "web",
+    "routed_kept": 0.5189342439010903
+  },
+  {
+    "teacher_nll": 682.9203882669487,
+    "student_nll": 794.6363631112563,
+    "kl": 110.40216625970174,
+    "top1_agreement": 431.0,
+    "tokens": 511,
+    "document": "f9390950d82e3e97b1571e58adf554736cd907ddd4427ad87f679c12e956ca2e",
+    "domain": "code",
+    "routed_kept": 0.46765899168301933
+  },
+  {
+    "teacher_nll": 524.4466775454521,
+    "student_nll": 803.6466356894734,
+    "kl": 293.42298566460966,
+    "top1_agreement": 404.0,
+    "tokens": 511,
+    "document": "91c1f2a35cc101ec8e5343bef27499f09653676d06f8f7324e912e13885dad96",
+    "domain": "code",
+    "routed_kept": 0.4560375354178031
+  },
+  {
+    "teacher_nll": 432.56654354483635,
+    "student_nll": 474.57460565841893,
+    "kl": 58.61884582575158,
+    "top1_agreement": 468.0,
+    "tokens": 511,
+    "document": "46eef551e86fce6a36d2810aec34bb30cb1e58349d276a09a0eb5d8290ce74b3",
+    "domain": "code",
+    "routed_kept": 0.47101002424197186
+  },
+  {
+    "teacher_nll": 626.2869756955929,
+    "student_nll": 713.2406091446928,
+    "kl": 82.96629655567403,
+    "top1_agreement": 437.0,
+    "tokens": 511,
+    "document": "acd96701a039dbc13651d6e4546e02b7e96824e9824c4ab89580d5d1165895ba",
+    "domain": "code",
+    "routed_kept": 0.46791016367316945
+  },
+  {
+    "teacher_nll": 489.6204065973876,
+    "student_nll": 595.371584964649,
+    "kl": 104.21963024966522,
+    "top1_agreement": 449.0,
+    "tokens": 511,
+    "document": "ceffe549cabb30fccd7724266664ad191eeadc0fd0a4db316daa8a7be57d9b5c",
+    "domain": "code",
+    "routed_kept": 0.47034708989343066
+  },
+  {
+    "teacher_nll": 484.7177474325501,
+    "student_nll": 669.7547523731857,
+    "kl": 173.8161547260318,
+    "top1_agreement": 414.0,
+    "tokens": 511,
+    "document": "411c1f894b4eadfbd42bb73b121dfeb52a42491800ca3d8e31d8a32172751b27",
+    "domain": "code",
+    "routed_kept": 0.4444594442144532
+  },
+  {
+    "teacher_nll": 594.2567248031274,
+    "student_nll": 704.1035939462222,
+    "kl": 93.88226912085383,
+    "top1_agreement": 446.0,
+    "tokens": 511,
+    "document": "98c4243935500331c788dc46061ffd4246c246a7ff86d57a7f6a6a1e1568a663",
+    "domain": "code",
+    "routed_kept": 0.4668792951596926
+  },
+  {
+    "teacher_nll": 776.80316973351,
+    "student_nll": 845.7220592727517,
+    "kl": 86.47437489183176,
+    "top1_agreement": 447.0,
+    "tokens": 511,
+    "document": "892931445d260fd95e62842c8e76096372a8fb3bded1093a0b3730518c2711fb",
+    "domain": "code",
+    "routed_kept": 0.4831140045433828
+  },
+  {
+    "teacher_nll": 508.41649777935345,
+    "student_nll": 568.5590353667112,
+    "kl": 62.07115776482328,
+    "top1_agreement": 460.0,
+    "tokens": 511,
+    "document": "a478d77b8be0c3c472f339db90631320c0863e57179c6b39bde0d9a6047eb60a",
+    "domain": "code",
+    "routed_kept": 0.4717290438201329
+  },
+  {
+    "teacher_nll": 111.50719416287774,
+    "student_nll": 386.8109701324221,
+    "kl": 283.74235916568955,
+    "top1_agreement": 432.0,
+    "tokens": 511,
+    "document": "da96e9b0729eba1b52a03ff08885d1f67ddcfe23fc4b539ac9f74ce86d184640",
+    "domain": "code",
+    "routed_kept": 0.42204450534514487
+  },
+  {
+    "teacher_nll": 788.3334112683862,
+    "student_nll": 929.4559346092394,
+    "kl": 140.77633828057827,
+    "top1_agreement": 412.0,
+    "tokens": 511,
+    "document": "4b0a0cfa492b043ca7b66d60888f5ea94937988ec467da33be11a27273ea6503",
+    "domain": "code",
+    "routed_kept": 0.4567527087467291
+  },
+  {
+    "teacher_nll": 507.15413036479526,
+    "student_nll": 643.3533362657147,
+    "kl": 125.87408322842703,
+    "top1_agreement": 434.0,
+    "tokens": 511,
+    "document": "f301bca179ed85d92a71e28cde26b15e5deeb3c5a2c74ea3b5a6ce42712e337f",
+    "domain": "code",
+    "routed_kept": 0.4763826363940528
+  },
+  {
+    "teacher_nll": 646.392925389505,
+    "student_nll": 769.7029913934391,
+    "kl": 104.94878228031985,
+    "top1_agreement": 450.0,
+    "tokens": 511,
+    "document": "9d90f8ac9f1de5a2f83bd1283987ef3ec7f5cea3db4917b09e56b599a6466c10",
+    "domain": "code",
+    "routed_kept": 0.46570088001379994
+  },
+  {
+    "teacher_nll": 378.3016896684111,
+    "student_nll": 539.2966256575287,
+    "kl": 152.89445606595152,
+    "top1_agreement": 442.0,
+    "tokens": 511,
+    "document": "422fc30bde9d3674e8468e111cc3c680eb0ad645d940a860ae038d59f6f52080",
+    "domain": "code",
+    "routed_kept": 0.45497236460622276
+  },
+  {
+    "teacher_nll": 291.80681106522957,
+    "student_nll": 442.21181430561927,
+    "kl": 158.70594124761385,
+    "top1_agreement": 302.0,
+    "tokens": 361,
+    "document": "7b8622fec411d823f89c738b46f11b95777ab3468149699f948d9884530c1cc2",
+    "domain": "code",
+    "routed_kept": 0.4756828907289003
+  },
+  {
+    "teacher_nll": 577.6247935285987,
+    "student_nll": 651.6773297930686,
+    "kl": 55.55316934734128,
+    "top1_agreement": 360.0,
+    "tokens": 419,
+    "document": "dbf3723f3da2d614c4a93429f1de8fce0c77d78baf74456b0851d02976e42ab4",
+    "domain": "conversation",
+    "routed_kept": 0.5216665009752378
+  },
+  {
+    "teacher_nll": 1128.2263095572557,
+    "student_nll": 1213.30247313394,
+    "kl": 78.86962218888516,
+    "top1_agreement": 400.0,
+    "tokens": 511,
+    "document": "b2de2f2b05b1987f3334aa7d3c0b59e3bb6dff737171eb3151ff7092bf55f2d0",
+    "domain": "conversation",
+    "routed_kept": 0.5255446166324989
+  },
+  {
+    "teacher_nll": 786.787326937585,
+    "student_nll": 875.8960207778237,
+    "kl": 85.81155021105474,
+    "top1_agreement": 386.0,
+    "tokens": 480,
+    "document": "6483fbbfaaa7a89b984e3e52b4711c331a0d786e9c223d5e447bca94cbe85a90",
+    "domain": "conversation",
+    "routed_kept": 0.5076619827498993
+  },
+  {
+    "teacher_nll": 845.300087378484,
+    "student_nll": 938.0976316298547,
+    "kl": 69.85581839300676,
+    "top1_agreement": 422.0,
+    "tokens": 511,
+    "document": "5f5056fe7ded7989f90ee68da5b916e0370974563b609d43a5e76d95263b8271",
+    "domain": "conversation",
+    "routed_kept": 0.533823555171373
+  },
+  {
+    "teacher_nll": 1168.5207557107078,
+    "student_nll": 1266.5453944031392,
+    "kl": 103.55316755803233,
+    "top1_agreement": 403.0,
+    "tokens": 511,
+    "document": "ab7f36fb4b445d7d122e2fb9292e3f3029025ed25dd793f484cbfd36455ee994",
+    "domain": "conversation",
+    "routed_kept": 0.5114408474262446
+  },
+  {
+    "teacher_nll": 831.4212746215144,
+    "student_nll": 946.0053014302584,
+    "kl": 118.45594205319316,
+    "top1_agreement": 433.0,
+    "tokens": 511,
+    "document": "cb68e999fc9547b012a9f9af640984726a7d9abedc3425cc642e85d534e43193",
+    "domain": "conversation",
+    "routed_kept": 0.5241663954029344
+  },
+  {
+    "teacher_nll": 560.252814125231,
+    "student_nll": 618.969834147341,
+    "kl": 53.90101819366953,
+    "top1_agreement": 436.0,
+    "tokens": 511,
+    "document": "ccdcbcf54b6da32d7cd8fc805c121a4be8d312db47d3e4975899d960c1a9ab01",
+    "domain": "conversation",
+    "routed_kept": 0.5274268586458292
+  },
+  {
+    "teacher_nll": 476.5368484624271,
+    "student_nll": 527.6449965135471,
+    "kl": 59.31227783019631,
+    "top1_agreement": 434.0,
+    "tokens": 511,
+    "document": "709f90cf2141388318f784b07b1a4ace6fd87e2597b8b9f4cd93d24350c6826d",
+    "domain": "conversation",
+    "routed_kept": 0.5072233697906166
+  },
+  {
+    "teacher_nll": 1257.100442712428,
+    "student_nll": 1344.5268075120985,
+    "kl": 107.49289580999539,
+    "top1_agreement": 394.0,
+    "tokens": 511,
+    "document": "7bbbf26144b0bfd8bacb6cc05b66a993ad95cee3a54bf6701c213a7fbbb8f8cb",
+    "domain": "conversation",
+    "routed_kept": 0.5256220881486359
+  },
+  {
+    "teacher_nll": 711.4168357678843,
+    "student_nll": 770.4361181690269,
+    "kl": 48.909314269382776,
+    "top1_agreement": 363.0,
+    "tokens": 429,
+    "document": "096b18d39e676186d2c4a8264c2d01b15e96bf95240ad7bb5aa76682f61e7098",
+    "domain": "conversation",
+    "routed_kept": 0.5136365219429656
+  },
+  {
+    "teacher_nll": 777.7322600755988,
+    "student_nll": 919.7763304199689,
+    "kl": 127.12330823481375,
+    "top1_agreement": 420.0,
+    "tokens": 511,
+    "document": "379991d513a9a7a3acab5332e970738e0423c5516c667e08eba93abf4734fa4d",
+    "domain": "conversation",
+    "routed_kept": 0.519120060709358
+  },
+  {
+    "teacher_nll": 488.95174523048075,
+    "student_nll": 547.6274423250379,
+    "kl": 57.92335989373011,
+    "top1_agreement": 443.0,
+    "tokens": 511,
+    "document": "b4e2279cf472a212a6509f6458a0fd4e1c2574b19778158eded6f31389c1b07d",
+    "domain": "conversation",
+    "routed_kept": 0.501310580455627
+  },
+  {
+    "teacher_nll": 494.1154511946643,
+    "student_nll": 544.1965129215077,
+    "kl": 54.12140807601213,
+    "top1_agreement": 445.0,
+    "tokens": 511,
+    "document": "fa83a11fb059bc96268943e2f2443c095499646590464578ce5705a0c188ba6e",
+    "domain": "conversation",
+    "routed_kept": 0.5009219839498255
+  },
+  {
+    "teacher_nll": 701.76012730412,
+    "student_nll": 786.7590162131764,
+    "kl": 75.04416217866265,
+    "top1_agreement": 424.0,
+    "tokens": 511,
+    "document": "3710f8cbddf8e872abb4180652710d4b6b704266a9f2db00124f7228f178ad4b",
+    "domain": "conversation",
+    "routed_kept": 0.5094519607474892
+  },
+  {
+    "teacher_nll": 904.7682995769865,
+    "student_nll": 942.2410214053343,
+    "kl": 53.94810200281063,
+    "top1_agreement": 433.0,
+    "tokens": 511,
+    "document": "2a11a7620f6b10478629f288700d787e229c5582d165e4cdb0b9a2002ff19a75",
+    "domain": "conversation",
+    "routed_kept": 0.5288656108999905
+  },
+  {
+    "teacher_nll": 550.5906638039776,
+    "student_nll": 630.6692227701421,
+    "kl": 82.77597351846445,
+    "top1_agreement": 361.0,
+    "tokens": 421,
+    "document": "5765ea110a2de3ad1a33fbbaa2da3b639f63c62e5e1f0d0a1f74930aeb9cd4d5",
+    "domain": "conversation",
+    "routed_kept": 0.5101904588045814
+  },
+  {
+    "teacher_nll": 672.2329759422521,
+    "student_nll": 731.6403809138992,
+    "kl": 75.46873870776813,
+    "top1_agreement": 422.0,
+    "tokens": 511,
+    "document": "32645228f6cdeea16db58cdbd56ccbbacf251d7ba922daf19ee7a4a77f6260ce",
+    "domain": "conversation",
+    "routed_kept": 0.5030469326357085
+  },
+  {
+    "teacher_nll": 689.6734422904956,
+    "student_nll": 728.123019210092,
+    "kl": 63.066961201596314,
+    "top1_agreement": 439.0,
+    "tokens": 511,
+    "document": "4c1bf2f66c3eefeb3aef4eacb041cef8caba0c5a6e9755263224265a3105615e",
+    "domain": "conversation",
+    "routed_kept": 0.5284612200381471
+  },
+  {
+    "teacher_nll": 845.4622956121241,
+    "student_nll": 895.8616115981686,
+    "kl": 59.61470746184068,
+    "top1_agreement": 421.0,
+    "tokens": 511,
+    "document": "2457a2b459954cecc6897d153951d7690e1ba2830ba0772a4176054b7b43a1bb",
+    "domain": "conversation",
+    "routed_kept": 0.5273271180295664
+  },
+  {
+    "teacher_nll": 305.7129628729956,
+    "student_nll": 330.23245315192344,
+    "kl": 31.17200292392522,
+    "top1_agreement": 279.0,
+    "tokens": 306,
+    "document": "211c447e2b6ad7e483737b17ba593f56059e17ad81393ebf0484b6afd5b4e15c",
+    "domain": "conversation",
+    "routed_kept": 0.4918576038740819
+  },
+  {
+    "teacher_nll": 756.2022585167256,
+    "student_nll": 824.8306290869455,
+    "kl": 68.39989976037214,
+    "top1_agreement": 419.0,
+    "tokens": 511,
+    "document": "848a36fdb17ca90ba4cad876a25c4160e9b97c17ec9f5b173571400ad06a6d96",
+    "domain": "conversation",
+    "routed_kept": 0.49671346439074165
+  },
+  {
+    "teacher_nll": 1323.6005118028743,
+    "student_nll": 1384.783816807574,
+    "kl": 68.82441815918901,
+    "top1_agreement": 404.0,
+    "tokens": 511,
+    "document": "919f166e9e415d82245b84eec7df6f9e22386e334b29440bbfd90e77df9cba04",
+    "domain": "conversation",
+    "routed_kept": 0.526703322178697
+  },
+  {
+    "teacher_nll": 689.7062004195395,
+    "student_nll": 729.7455758071264,
+    "kl": 60.51025922921053,
+    "top1_agreement": 426.0,
+    "tokens": 511,
+    "document": "a8d088a6366466b99fb1743e641cfc43227ca0042ce3471e9cd86d6cadd982dd",
+    "domain": "conversation",
+    "routed_kept": 0.5325586138522789
+  },
+  {
+    "teacher_nll": 677.9907592954996,
+    "student_nll": 729.2889255966074,
+    "kl": 60.06309241678582,
+    "top1_agreement": 435.0,
+    "tokens": 511,
+    "document": "9680c918d8cc83b1ed6cf01f3020d550d6947f88388935228ee244670b1b03e7",
+    "domain": "conversation",
+    "routed_kept": 0.5085976714607321
+  }
+]

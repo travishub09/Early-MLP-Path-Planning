@@ -1,0 +1,44 @@
+[
+  {
+    "scale": 1.0,
+    "questions": 64,
+    "executions": 9459,
+    "kept_sum": 4623.249268531799,
+    "retention": 0.4887672342247383
+  },
+  {
+    "scale": 0.6666666666666666,
+    "questions": 64,
+    "executions": 9634,
+    "kept_sum": 5833.8163776397705,
+    "retention": 0.6055445689889735
+  },
+  {
+    "scale": 0.816496580927726,
+    "questions": 64,
+    "executions": 9616,
+    "kept_sum": 5275.3584995269775,
+    "retention": 0.5486021734117074
+  },
+  {
+    "scale": 0.9036020036098449,
+    "questions": 64,
+    "executions": 9780,
+    "kept_sum": 5069.8934535980225,
+    "retention": 0.5183940136603294
+  },
+  {
+    "scale": 0.9505798249541407,
+    "questions": 64,
+    "executions": 9348,
+    "kept_sum": 4713.894820213318,
+    "retention": 0.504267738576521
+  },
+  {
+    "scale": 0.9749768330345807,
+    "questions": 64,
+    "executions": 9595,
+    "kept_sum": 4757.952286720276,
+    "retention": 0.4958782998145155
+  }
+]

@@ -1,0 +1,50 @@
+{
+  "checkpoint_sha256": "91d29af514f81a6bfc7a7559734e62fd247351312c717e9999b74064d743d6bb",
+  "arms": {
+    "Exact": {
+      "relative_ppl_increase_pct": 15.204136570674004,
+      "ci95_pct": [
+        13.336327737625275,
+        17.223326558570907
+      ],
+      "retention": 0.49999999934109984,
+      "documents": 63,
+      "tokens": 28857,
+      "source": "results/core--e2e-hidden-pilot-v1/raw/documents-2000000.json"
+    },
+    "Flexible": {
+      "relative_ppl_increase_pct": 3.9150826291369705,
+      "ci95_pct": [
+        3.5088171073528795,
+        4.35915025913232
+      ],
+      "retention": 0.5018811756863425,
+      "documents": 63,
+      "tokens": 28857,
+      "source": "results/core--hidden-native-calibration-v1/raw/evaluation-50-documents.json"
+    }
+  },
+  "exact_minus_flexible_percentage_points": 11.289053941537034,
+  "paired_ci95": [
+    9.480911335715067,
+    13.237824424354711
+  ],
+  "flexible_token_retention": {
+    "mean": 0.5018811756863425,
+    "std": 0.1370589695276789,
+    "quantiles": {
+      "min": 0.1434357613325119,
+      "p05": 0.28550934195518496,
+      "p25": 0.4085036814212799,
+      "median": 0.5004883408546448,
+      "p75": 0.5776617527008057,
+      "p95": 0.7784355878829954,
+      "max": 0.9100310802459717
+    },
+    "pearson_dense_next_token_nll": -0.009111784855240999,
+    "pearson_within_domain_centered": 0.04365878742828638,
+    "interpretation": "Association with dense next-token surprisal, not causal evidence of useful difficulty adaptation."
+  },
+  "flexible_token_retention_source": "results/core--hidden-native-calibration-v1/raw/evaluation-50.json#/overall/effort",
+  "uncertainty": "2000 paired document bootstrap draws stratified by domain, seed 20261111. Single training seed."
+}

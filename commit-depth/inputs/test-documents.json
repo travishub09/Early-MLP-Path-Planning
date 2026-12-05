@@ -1,0 +1,875 @@
+[
+  {
+    "sequence_id": 6428,
+    "document_sha256": "337fc53b991eff295d632163de7a5c2a72c5dbee80078b6b2775b37e3b34eacf",
+    "split": "test",
+    "domain": "web",
+    "source_index": 0,
+    "document_token_offset": 0,
+    "length": 512,
+    "provenance": {
+      "id": "<urn:uuid:2934691b-cbac-4467-91c7-5794cdc9b37f>",
+      "url": "http://primitiveways.com/bow_and_arrow.html"
+    },
+    "sample_pair_start": 58
+  },
+  {
+    "sequence_id": 6735,
+    "document_sha256": "31182df6efb4021a9a3b061b796361947143207674b9ae10ea8c5d63b3286106",
+    "split": "test",
+    "domain": "web",
+    "source_index": 0,
+    "document_token_offset": 0,
+    "length": 181,
+    "provenance": {
+      "id": "<urn:uuid:4d8f80a1-a7c9-44c0-833d-f0baff1047f5>",
+      "url": "http://collegeofsanmateo.edu/math/actuary.asp"
+    },
+    "sample_pair_start": 69
+  },
+  {
+    "sequence_id": 3817,
+    "document_sha256": "25e667f980fa1d02f744b90f64a4574c106d9ac7e9d38ea2272532cc8a1d8cbb",
+    "split": "test",
+    "domain": "web",
+    "source_index": 0,
+    "document_token_offset": 0,
+    "length": 165,
+    "provenance": {
+      "id": "<urn:uuid:8ea7910c-323e-4721-81d9-7c304439ffb3>",
+      "url": "http://gimpchat.com/viewtopic.php?f=23&t=4377&view=next"
+    },
+    "sample_pair_start": 55
+  },
+  {
+    "sequence_id": 1822,
+    "document_sha256": "1248d84a1f984adc632c0bad042421c705e7dce3e823cc95e1fa134f3ecf88ba",
+    "split": "test",
+    "domain": "web",
+    "source_index": 0,
+    "document_token_offset": 0,
+    "length": 512,
+    "provenance": {
+      "id": "<urn:uuid:f5caabcf-710c-4635-9656-a3e7cb9d8353>",
+      "url": "http://en.wikipedia.org/wiki/Destiny"
+    },
+    "sample_pair_start": 169
+  },
+  {
+    "sequence_id": 9581,
+    "document_sha256": "5c9907acb856747b64f981f11e76de196cf5eecc7fe668163918577e627b0349",
+    "split": "test",
+    "domain": "web",
+    "source_index": 0,
+    "document_token_offset": 0,
+    "length": 512,
+    "provenance": {
+      "id": "<urn:uuid:156524d9-1dee-4e50-8019-702dc0642834>",
+      "url": "http://harunyahya.com/en/works/29661/Accounts-regarding-Hazrat-Mahdi-(as)-are-Mutawatir"
+    },
+    "sample_pair_start": 404
+  },
+  {
+    "sequence_id": 9965,
+    "document_sha256": "0c3d3077b202c35d0518dc5ad0d29039a5bc9b3f5113b693e189844afc7f59ed",
+    "split": "test",
+    "domain": "web",
+    "source_index": 0,
+    "document_token_offset": 0,
+    "length": 289,
+    "provenance": {
+      "id": "<urn:uuid:470c0652-3cce-4195-bd7e-48e404e7484d>",
+      "url": "http://www.sutterhealth.org/health/healthinfo/index.cfm?A=C&hwid=aba5885"
+    },
+    "sample_pair_start": 69
+  },
+  {
+    "sequence_id": 7205,
+    "document_sha256": "cc02a9350cd68e0489df56bd4b1b3f7187112b8350da808607b340c959fb94e0",
+    "split": "test",
+    "domain": "web",
+    "source_index": 0,
+    "document_token_offset": 0,
+    "length": 200,
+    "provenance": {
+      "id": "<urn:uuid:840d1bc1-0e09-4347-81da-f3601dcf7275>",
+      "url": "http://www.redmillhouse.com.au/birds/great_billed_heron.html"
+    },
+    "sample_pair_start": 39
+  },
+  {
+    "sequence_id": 8342,
+    "document_sha256": "cd31f0257d8eb9787cec9b975281ba479cef096bb7cc131ae7c61618c06cbad8",
+    "split": "test",
+    "domain": "web",
+    "source_index": 0,
+    "document_token_offset": 0,
+    "length": 512,
+    "provenance": {
+      "id": "<urn:uuid:967f1101-a23a-47aa-a7b3-21d300b5d31e>",
+      "url": "http://www.historyamerica.com/tours/13-LakeChamplain.html"
+    },
+    "sample_pair_start": 345
+  },
+  {
+    "sequence_id": 5151,
+    "document_sha256": "a61531f0a82960fabdf3b725d6e57d0bbdcb7cd50e9392bf4f1a96223d32e83d",
+    "split": "test",
+    "domain": "web",
+    "source_index": 0,
+    "document_token_offset": 0,
+    "length": 482,
+    "provenance": {
+      "id": "<urn:uuid:8b968f05-0e99-4ff7-8fa1-d809d2dd5327>",
+      "url": "http://www.insidehighered.com/blogs/technology-and-learning/recommendation-and-some-questions-about-violinists-thumb"
+    },
+    "sample_pair_start": 455
+  },
+  {
+    "sequence_id": 11034,
+    "document_sha256": "d89df744fb5dda127d4eb52ded3b39b8d7c3c8a243c0a0a20007d76299af1108",
+    "split": "test",
+    "domain": "web",
+    "source_index": 0,
+    "document_token_offset": 0,
+    "length": 148,
+    "provenance": {
+      "id": "<urn:uuid:68d0a39b-f88a-4aee-866b-0340a6bf98a4>",
+      "url": "http://sciencefriday.com/topics/physics-chemistry/segment/08/22/2008/nanoantenna-sheets-harvest-energy.html"
+    },
+    "sample_pair_start": 142
+  },
+  {
+    "sequence_id": 8178,
+    "document_sha256": "077d36d998c302c2fe042ef1f7e7686a4a07c28adc21c819cab673900f3b40f0",
+    "split": "test",
+    "domain": "web",
+    "source_index": 0,
+    "document_token_offset": 0,
+    "length": 512,
+    "provenance": {
+      "id": "<urn:uuid:83b59166-9c93-41b4-8f23-b09a5ff10ffe>",
+      "url": "http://www.ktxs.com/Saving-lives-on-world-s-most-dangerous-lake/-/14769454/18163136/-/11vy5ji/-/index.html"
+    },
+    "sample_pair_start": 250
+  },
+  {
+    "sequence_id": 9810,
+    "document_sha256": "d5fc9d172c40011107ca39e337b3a4c7b59d72894ab025e6bd7f31a612051ae1",
+    "split": "test",
+    "domain": "web",
+    "source_index": 0,
+    "document_token_offset": 0,
+    "length": 326,
+    "provenance": {
+      "id": "<urn:uuid:082b42a2-a387-4f77-a8db-daa4e7a042aa>",
+      "url": "http://www.thomasnelson.com/nonfiction/culture-general-interest/reference/presidential-trivia.html"
+    },
+    "sample_pair_start": 12
+  },
+  {
+    "sequence_id": 7055,
+    "document_sha256": "b92517998c32a0ac91dc53fc4435168172c81eb4a08bfb387536991e6292ebc2",
+    "split": "test",
+    "domain": "web",
+    "source_index": 0,
+    "document_token_offset": 0,
+    "length": 512,
+    "provenance": {
+      "id": "<urn:uuid:04746e75-8bc8-45a0-b5cd-762614b6d55a>",
+      "url": "http://www.wired.co.uk/news/archive/2012-10/12/the-krakens-cousin?page=all"
+    },
+    "sample_pair_start": 425
+  },
+  {
+    "sequence_id": 11888,
+    "document_sha256": "f5d19de42e83c57ba87d85644d40da87ce43dcea33dc732a1953a43a9b8b309e",
+    "split": "test",
+    "domain": "web",
+    "source_index": 0,
+    "document_token_offset": 0,
+    "length": 512,
+    "provenance": {
+      "id": "<urn:uuid:8ea741aa-a891-4520-8b61-e275067f3640>",
+      "url": "http://goingplacesnearandfar.wordpress.com/2011/08/14/new-york-historical-society-to-commemorate-10th-anniversary-of-septemer-11-attacks-with-free-exhibit/"
+    },
+    "sample_pair_start": 69
+  },
+  {
+    "sequence_id": 5293,
+    "document_sha256": "e18bb83b6cb9a384763f3911d05a4436accff8abfbb2541a575003998caa510c",
+    "split": "test",
+    "domain": "web",
+    "source_index": 0,
+    "document_token_offset": 0,
+    "length": 475,
+    "provenance": {
+      "id": "<urn:uuid:ef21f720-9713-4353-81f1-31fbc69b3f17>",
+      "url": "http://ncseonline.org/programs/science-solutions"
+    },
+    "sample_pair_start": 377
+  },
+  {
+    "sequence_id": 2803,
+    "document_sha256": "36d082c56657458125c1ac0252c0dbffb9230dc9d80e8f1a9b54a6bd6fd27541",
+    "split": "test",
+    "domain": "web",
+    "source_index": 0,
+    "document_token_offset": 0,
+    "length": 512,
+    "provenance": {
+      "id": "<urn:uuid:d27e72a9-d550-408c-be81-762da7089db1>",
+      "url": "http://www.phila.gov/phils/Docs/Inventor/Graphics/agencies/A001.htm"
+    },
+    "sample_pair_start": 460
+  },
+  {
+    "sequence_id": 6476,
+    "document_sha256": "4a61f0e221d54e1d608582361ae999eff4f0640d98d0b182d56ccbd7c3459dc2",
+    "split": "test",
+    "domain": "web",
+    "source_index": 0,
+    "document_token_offset": 0,
+    "length": 452,
+    "provenance": {
+      "id": "<urn:uuid:325bd351-ce2e-4b12-b942-f2e0e41f1286>",
+      "url": "http://www.bio.net/bionet/mm/plant-ed/1997-May/001991.html"
+    },
+    "sample_pair_start": 439
+  },
+  {
+    "sequence_id": 3879,
+    "document_sha256": "9a6c54071033272e11fbc1f7f0a6329e293e5b52594c827341cbfa4b5b66d25e",
+    "split": "test",
+    "domain": "web",
+    "source_index": 0,
+    "document_token_offset": 0,
+    "length": 512,
+    "provenance": {
+      "id": "<urn:uuid:3cc87827-7bdb-45e3-ac5b-3da73452b6e0>",
+      "url": "http://reason.org/news/printer/trading-fertility-for-prosperity"
+    },
+    "sample_pair_start": null
+  },
+  {
+    "sequence_id": 6352,
+    "document_sha256": "6866cc17634ad479c321d916b98aadabde93a15c06e9d6a4e0801b59ac5d0aed",
+    "split": "test",
+    "domain": "web",
+    "source_index": 0,
+    "document_token_offset": 0,
+    "length": 390,
+    "provenance": {
+      "id": "<urn:uuid:5c9d71ad-79cc-41c5-bca3-8950e6957a30>",
+      "url": "http://www.farlang.com/gemstones/fernie-gemstones-curative-wear/page_356"
+    },
+    "sample_pair_start": null
+  },
+  {
+    "sequence_id": 7289,
+    "document_sha256": "6284f4e77a6e0b48891db8ff56709f84c2ab4a223f8f3cfc7a520a2b78c7afd2",
+    "split": "test",
+    "domain": "web",
+    "source_index": 0,
+    "document_token_offset": 0,
+    "length": 512,
+    "provenance": {
+      "id": "<urn:uuid:f9ce17a1-e77c-413b-a9f6-193b15c8a5cc>",
+      "url": "http://www.downtoearth.org.in/node/13921"
+    },
+    "sample_pair_start": 314
+  },
+  {
+    "sequence_id": 1853,
+    "document_sha256": "efe0e88a867a011be99161e766b90b8f08a0fa496955ea97ea1a8ebb58ca4861",
+    "split": "test",
+    "domain": "web",
+    "source_index": 0,
+    "document_token_offset": 0,
+    "length": 339,
+    "provenance": {
+      "id": "<urn:uuid:e856f2fc-6447-4a7d-b70c-358e7e57b6e9>",
+      "url": "http://www.alabamamoments.state.al.us/sec02qs.html"
+    },
+    "sample_pair_start": 25
+  },
+  {
+    "sequence_id": 2567,
+    "document_sha256": "7700a6e10e2a6eebd4d4672abf4b67c31d60285e34018606aa4f28cc62e1562d",
+    "split": "test",
+    "domain": "web",
+    "source_index": 0,
+    "document_token_offset": 0,
+    "length": 226,
+    "provenance": {
+      "id": "<urn:uuid:8a346dd2-3a3a-47c9-99e2-26e162d036a7>",
+      "url": "http://www.ucop.edu/sciencetoday/article/1281"
+    },
+    "sample_pair_start": 180
+  },
+  {
+    "sequence_id": 7644,
+    "document_sha256": "b076c8994b35d2da7b355d20aab3ad5e27f17511b619f8faa47a2111e7bdd3f8",
+    "split": "test",
+    "domain": "web",
+    "source_index": 0,
+    "document_token_offset": 0,
+    "length": 444,
+    "provenance": {
+      "id": "<urn:uuid:bea588ac-bf15-4d96-a203-7a82ebb7ebcc>",
+      "url": "http://www.ied.edu.hk/apfslt/v4_issue2/toh/toh2.htm"
+    },
+    "sample_pair_start": 210
+  },
+  {
+    "sequence_id": 3721,
+    "document_sha256": "adf317d3f9b140a43942215d940645e57e6146149812fad1f898398d34440890",
+    "split": "test",
+    "domain": "web",
+    "source_index": 0,
+    "document_token_offset": 0,
+    "length": 365,
+    "provenance": {
+      "id": "<urn:uuid:547644e5-ee14-4938-9a23-b3579d891fdd>",
+      "url": "http://www.mdcoastalbays.org/what-you-can-do-in-the-community"
+    },
+    "sample_pair_start": 57
+  },
+  {
+    "sequence_id": 2146,
+    "document_sha256": "f9390950d82e3e97b1571e58adf554736cd907ddd4427ad87f679c12e956ca2e",
+    "split": "test",
+    "domain": "code",
+    "source_index": 1,
+    "document_token_offset": 0,
+    "length": 512,
+    "provenance": {
+      "repo_name": "webmasterraj/FogOrNot",
+      "path": "flask/lib/python2.7/site-packages/pandas/tseries/tests/test_timeseries_legacy.py",
+      "license": "gpl-2.0"
+    },
+    "sample_pair_start": 411
+  },
+  {
+    "sequence_id": 7445,
+    "document_sha256": "91c1f2a35cc101ec8e5343bef27499f09653676d06f8f7324e912e13885dad96",
+    "split": "test",
+    "domain": "code",
+    "source_index": 1,
+    "document_token_offset": 0,
+    "length": 512,
+    "provenance": {
+      "repo_name": "dmach/dnf",
+      "path": "tests/cli/commands/test_remove.py",
+      "license": "gpl-2.0"
+    },
+    "sample_pair_start": 159
+  },
+  {
+    "sequence_id": 4607,
+    "document_sha256": "46eef551e86fce6a36d2810aec34bb30cb1e58349d276a09a0eb5d8290ce74b3",
+    "split": "test",
+    "domain": "code",
+    "source_index": 1,
+    "document_token_offset": 0,
+    "length": 512,
+    "provenance": {
+      "repo_name": "sidja/django-debug-toolbar",
+      "path": "debug_toolbar/panels/sql/views.py",
+      "license": "bsd-3-clause"
+    },
+    "sample_pair_start": 359
+  },
+  {
+    "sequence_id": 4570,
+    "document_sha256": "acd96701a039dbc13651d6e4546e02b7e96824e9824c4ab89580d5d1165895ba",
+    "split": "test",
+    "domain": "code",
+    "source_index": 1,
+    "document_token_offset": 0,
+    "length": 512,
+    "provenance": {
+      "repo_name": "iDTLabssl/kitsune",
+      "path": "kitsune/products/models.py",
+      "license": "bsd-3-clause"
+    },
+    "sample_pair_start": 274
+  },
+  {
+    "sequence_id": 6405,
+    "document_sha256": "ceffe549cabb30fccd7724266664ad191eeadc0fd0a4db316daa8a7be57d9b5c",
+    "split": "test",
+    "domain": "code",
+    "source_index": 1,
+    "document_token_offset": 0,
+    "length": 512,
+    "provenance": {
+      "repo_name": "XiaosongWei/chromium-crosswalk",
+      "path": "third_party/WebKit/Source/bindings/scripts/v8_interface.py",
+      "license": "bsd-3-clause"
+    },
+    "sample_pair_start": 458
+  },
+  {
+    "sequence_id": 3609,
+    "document_sha256": "411c1f894b4eadfbd42bb73b121dfeb52a42491800ca3d8e31d8a32172751b27",
+    "split": "test",
+    "domain": "code",
+    "source_index": 1,
+    "document_token_offset": 0,
+    "length": 512,
+    "provenance": {
+      "repo_name": "mezz64/home-assistant",
+      "path": "tests/components/rfxtrx/test_sensor.py",
+      "license": "apache-2.0"
+    },
+    "sample_pair_start": 316
+  },
+  {
+    "sequence_id": 8257,
+    "document_sha256": "98c4243935500331c788dc46061ffd4246c246a7ff86d57a7f6a6a1e1568a663",
+    "split": "test",
+    "domain": "code",
+    "source_index": 1,
+    "document_token_offset": 0,
+    "length": 512,
+    "provenance": {
+      "repo_name": "CaptFrank/firewalld",
+      "path": "src/firewall/core/io/io_object.py",
+      "license": "gpl-2.0"
+    },
+    "sample_pair_start": 49
+  },
+  {
+    "sequence_id": 2363,
+    "document_sha256": "892931445d260fd95e62842c8e76096372a8fb3bded1093a0b3730518c2711fb",
+    "split": "test",
+    "domain": "code",
+    "source_index": 1,
+    "document_token_offset": 0,
+    "length": 512,
+    "provenance": {
+      "repo_name": "tanyunshi/python-docx",
+      "path": "docx/dml/color.py",
+      "license": "mit"
+    },
+    "sample_pair_start": 336
+  },
+  {
+    "sequence_id": 5478,
+    "document_sha256": "a478d77b8be0c3c472f339db90631320c0863e57179c6b39bde0d9a6047eb60a",
+    "split": "test",
+    "domain": "code",
+    "source_index": 1,
+    "document_token_offset": 0,
+    "length": 512,
+    "provenance": {
+      "repo_name": "pathumego/nototools",
+      "path": "third_party/spiro/curves/fromcubic.py",
+      "license": "apache-2.0"
+    },
+    "sample_pair_start": 12
+  },
+  {
+    "sequence_id": 10000,
+    "document_sha256": "da96e9b0729eba1b52a03ff08885d1f67ddcfe23fc4b539ac9f74ce86d184640",
+    "split": "test",
+    "domain": "code",
+    "source_index": 1,
+    "document_token_offset": 0,
+    "length": 512,
+    "provenance": {
+      "repo_name": "pymelibre/ecolepo",
+      "path": "agrostore/agrostore/settings.py",
+      "license": "gpl-3.0"
+    },
+    "sample_pair_start": 156
+  },
+  {
+    "sequence_id": 3288,
+    "document_sha256": "4b0a0cfa492b043ca7b66d60888f5ea94937988ec467da33be11a27273ea6503",
+    "split": "test",
+    "domain": "code",
+    "source_index": 1,
+    "document_token_offset": 0,
+    "length": 512,
+    "provenance": {
+      "repo_name": "geekaia/edx-platform",
+      "path": "cms/djangoapps/contentstore/tests/test_permissions.py",
+      "license": "agpl-3.0"
+    },
+    "sample_pair_start": 396
+  },
+  {
+    "sequence_id": 10622,
+    "document_sha256": "f301bca179ed85d92a71e28cde26b15e5deeb3c5a2c74ea3b5a6ce42712e337f",
+    "split": "test",
+    "domain": "code",
+    "source_index": 1,
+    "document_token_offset": 0,
+    "length": 512,
+    "provenance": {
+      "repo_name": "msreis/SigNetSim",
+      "path": "signetsim/managers/optimizations.py",
+      "license": "agpl-3.0"
+    },
+    "sample_pair_start": 43
+  },
+  {
+    "sequence_id": 3073,
+    "document_sha256": "9d90f8ac9f1de5a2f83bd1283987ef3ec7f5cea3db4917b09e56b599a6466c10",
+    "split": "test",
+    "domain": "code",
+    "source_index": 1,
+    "document_token_offset": 0,
+    "length": 512,
+    "provenance": {
+      "repo_name": "pabloborrego93/edx-platform",
+      "path": "common/test/acceptance/fixtures/library.py",
+      "license": "agpl-3.0"
+    },
+    "sample_pair_start": 203
+  },
+  {
+    "sequence_id": 9262,
+    "document_sha256": "422fc30bde9d3674e8468e111cc3c680eb0ad645d940a860ae038d59f6f52080",
+    "split": "test",
+    "domain": "code",
+    "source_index": 1,
+    "document_token_offset": 0,
+    "length": 512,
+    "provenance": {
+      "repo_name": "Lekensteyn/buildbot",
+      "path": "master/buildbot/test/unit/test_process_remotetransfer.py",
+      "license": "gpl-2.0"
+    },
+    "sample_pair_start": 155
+  },
+  {
+    "sequence_id": 12063,
+    "document_sha256": "7b8622fec411d823f89c738b46f11b95777ab3468149699f948d9884530c1cc2",
+    "split": "test",
+    "domain": "code",
+    "source_index": 1,
+    "document_token_offset": 0,
+    "length": 362,
+    "provenance": {
+      "repo_name": "wshallum/ansible",
+      "path": "lib/ansible/modules/notification/slack.py",
+      "license": "gpl-3.0"
+    },
+    "sample_pair_start": 308
+  },
+  {
+    "sequence_id": 8492,
+    "document_sha256": "dbf3723f3da2d614c4a93429f1de8fce0c77d78baf74456b0851d02976e42ab4",
+    "split": "test",
+    "domain": "conversation",
+    "source_index": 2,
+    "document_token_offset": 0,
+    "length": 420,
+    "provenance": {
+      "prompt_id": "f53cad2b698bddc0f8d42bfab9f12a327ad4da2b5c99a85eea03ca7665d33288"
+    },
+    "sample_pair_start": 67
+  },
+  {
+    "sequence_id": 2923,
+    "document_sha256": "b2de2f2b05b1987f3334aa7d3c0b59e3bb6dff737171eb3151ff7092bf55f2d0",
+    "split": "test",
+    "domain": "conversation",
+    "source_index": 2,
+    "document_token_offset": 0,
+    "length": 512,
+    "provenance": {
+      "prompt_id": "35a4b75697b9bb79d8e2a338f618c3858df38a057bf36313864bea52ec270f0e"
+    },
+    "sample_pair_start": 210
+  },
+  {
+    "sequence_id": 4238,
+    "document_sha256": "6483fbbfaaa7a89b984e3e52b4711c331a0d786e9c223d5e447bca94cbe85a90",
+    "split": "test",
+    "domain": "conversation",
+    "source_index": 2,
+    "document_token_offset": 0,
+    "length": 481,
+    "provenance": {
+      "prompt_id": "9542f097eece95b2dcbeedda99a81c71d7ceb1b57fceface83c4b462238020e7"
+    },
+    "sample_pair_start": null
+  },
+  {
+    "sequence_id": 10843,
+    "document_sha256": "5f5056fe7ded7989f90ee68da5b916e0370974563b609d43a5e76d95263b8271",
+    "split": "test",
+    "domain": "conversation",
+    "source_index": 2,
+    "document_token_offset": 0,
+    "length": 512,
+    "provenance": {
+      "prompt_id": "d2219041c10f0b5189100cc9a2f70cd7d138f442c7cb7316fc9423d2f85fdbd5"
+    },
+    "sample_pair_start": null
+  },
+  {
+    "sequence_id": 11926,
+    "document_sha256": "ab7f36fb4b445d7d122e2fb9292e3f3029025ed25dd793f484cbfd36455ee994",
+    "split": "test",
+    "domain": "conversation",
+    "source_index": 2,
+    "document_token_offset": 0,
+    "length": 512,
+    "provenance": {
+      "prompt_id": "f870b6cd538b333d772dbbe2b3acfc546a3587afcd93356c548e37bd7819f1ce"
+    },
+    "sample_pair_start": 67
+  },
+  {
+    "sequence_id": 11285,
+    "document_sha256": "cb68e999fc9547b012a9f9af640984726a7d9abedc3425cc642e85d534e43193",
+    "split": "test",
+    "domain": "conversation",
+    "source_index": 2,
+    "document_token_offset": 0,
+    "length": 512,
+    "provenance": {
+      "prompt_id": "c1fb2c63bf666ab3e7d8248e82987b4777a83b41fa7a6d9b15c1981c6a5aaed0"
+    },
+    "sample_pair_start": null
+  },
+  {
+    "sequence_id": 5855,
+    "document_sha256": "ccdcbcf54b6da32d7cd8fc805c121a4be8d312db47d3e4975899d960c1a9ab01",
+    "split": "test",
+    "domain": "conversation",
+    "source_index": 2,
+    "document_token_offset": 0,
+    "length": 512,
+    "provenance": {
+      "prompt_id": "b808c18bc615299be76f47e515dbc9b21e54ddb106a63a06b0ea127927407ce6"
+    },
+    "sample_pair_start": 205
+  },
+  {
+    "sequence_id": 2818,
+    "document_sha256": "709f90cf2141388318f784b07b1a4ace6fd87e2597b8b9f4cd93d24350c6826d",
+    "split": "test",
+    "domain": "conversation",
+    "source_index": 2,
+    "document_token_offset": 0,
+    "length": 512,
+    "provenance": {
+      "prompt_id": "ef1f50ca8f4ef40c1b5884e0a7fac5fa23d3096c400b3b603bb882f95de7447a"
+    },
+    "sample_pair_start": 93
+  },
+  {
+    "sequence_id": 5593,
+    "document_sha256": "7bbbf26144b0bfd8bacb6cc05b66a993ad95cee3a54bf6701c213a7fbbb8f8cb",
+    "split": "test",
+    "domain": "conversation",
+    "source_index": 2,
+    "document_token_offset": 0,
+    "length": 512,
+    "provenance": {
+      "prompt_id": "9e8ccc31d40a116ee3eae22d1facb03217df77765183f619b11fc1a17f99f56c"
+    },
+    "sample_pair_start": 389
+  },
+  {
+    "sequence_id": 9112,
+    "document_sha256": "096b18d39e676186d2c4a8264c2d01b15e96bf95240ad7bb5aa76682f61e7098",
+    "split": "test",
+    "domain": "conversation",
+    "source_index": 2,
+    "document_token_offset": 0,
+    "length": 430,
+    "provenance": {
+      "prompt_id": "b9d5940f8b8e82b2feabd5c105308dc063b40b227a35232c8d5b3f68d91ff849"
+    },
+    "sample_pair_start": 275
+  },
+  {
+    "sequence_id": 6253,
+    "document_sha256": "379991d513a9a7a3acab5332e970738e0423c5516c667e08eba93abf4734fa4d",
+    "split": "test",
+    "domain": "conversation",
+    "source_index": 2,
+    "document_token_offset": 0,
+    "length": 512,
+    "provenance": {
+      "prompt_id": "2bfbda20c445c1489fbb8e10dea83d180b50358b9b323844f584cb1505f8fd55"
+    },
+    "sample_pair_start": 109
+  },
+  {
+    "sequence_id": 342,
+    "document_sha256": "b4e2279cf472a212a6509f6458a0fd4e1c2574b19778158eded6f31389c1b07d",
+    "split": "test",
+    "domain": "conversation",
+    "source_index": 2,
+    "document_token_offset": 0,
+    "length": 512,
+    "provenance": {
+      "prompt_id": "0140be0ec8c828c9202e20f72cbe407b6ad093ee1904033eac1859e8f79d0561"
+    },
+    "sample_pair_start": null
+  },
+  {
+    "sequence_id": 7794,
+    "document_sha256": "fa83a11fb059bc96268943e2f2443c095499646590464578ce5705a0c188ba6e",
+    "split": "test",
+    "domain": "conversation",
+    "source_index": 2,
+    "document_token_offset": 0,
+    "length": 512,
+    "provenance": {
+      "prompt_id": "7dd437d322edd479571369297a9c472022e0233cf88791601bfc0fe9676d8c75"
+    },
+    "sample_pair_start": null
+  },
+  {
+    "sequence_id": 5557,
+    "document_sha256": "3710f8cbddf8e872abb4180652710d4b6b704266a9f2db00124f7228f178ad4b",
+    "split": "test",
+    "domain": "conversation",
+    "source_index": 2,
+    "document_token_offset": 0,
+    "length": 512,
+    "provenance": {
+      "prompt_id": "42bb585619128f3b10c871e8a807b5e0e27349c1261a628ba4cc2c45bed7c0f3"
+    },
+    "sample_pair_start": 101
+  },
+  {
+    "sequence_id": 7679,
+    "document_sha256": "2a11a7620f6b10478629f288700d787e229c5582d165e4cdb0b9a2002ff19a75",
+    "split": "test",
+    "domain": "conversation",
+    "source_index": 2,
+    "document_token_offset": 0,
+    "length": 512,
+    "provenance": {
+      "prompt_id": "c6865fd319c6557383d1cf06e6cb7fbd1ede71608f8a4503a7d5cfa695af5f33"
+    },
+    "sample_pair_start": 446
+  },
+  {
+    "sequence_id": 11276,
+    "document_sha256": "5765ea110a2de3ad1a33fbbaa2da3b639f63c62e5e1f0d0a1f74930aeb9cd4d5",
+    "split": "test",
+    "domain": "conversation",
+    "source_index": 2,
+    "document_token_offset": 0,
+    "length": 422,
+    "provenance": {
+      "prompt_id": "eb65fe635803437fb933e428480cfe5ac91a45acd33d2bb1202e9bdd2615c226"
+    },
+    "sample_pair_start": 156
+  },
+  {
+    "sequence_id": 11338,
+    "document_sha256": "32645228f6cdeea16db58cdbd56ccbbacf251d7ba922daf19ee7a4a77f6260ce",
+    "split": "test",
+    "domain": "conversation",
+    "source_index": 2,
+    "document_token_offset": 0,
+    "length": 512,
+    "provenance": {
+      "prompt_id": "ab7ad45cd943c85ae8fa422df91f79275e6d2687e0d66fe0b3fd4fe35b772159"
+    },
+    "sample_pair_start": null
+  },
+  {
+    "sequence_id": 4320,
+    "document_sha256": "4c1bf2f66c3eefeb3aef4eacb041cef8caba0c5a6e9755263224265a3105615e",
+    "split": "test",
+    "domain": "conversation",
+    "source_index": 2,
+    "document_token_offset": 0,
+    "length": 512,
+    "provenance": {
+      "prompt_id": "5588d991187b2bcb8d8fcb0519a232757026a30ab5d6993df035c6aa5e83ea04"
+    },
+    "sample_pair_start": 316
+  },
+  {
+    "sequence_id": 6572,
+    "document_sha256": "2457a2b459954cecc6897d153951d7690e1ba2830ba0772a4176054b7b43a1bb",
+    "split": "test",
+    "domain": "conversation",
+    "source_index": 2,
+    "document_token_offset": 0,
+    "length": 512,
+    "provenance": {
+      "prompt_id": "ad1ea06c48b322aaa0e70181c38a729a71d9babe0904be0572879be93aefbb17"
+    },
+    "sample_pair_start": 252
+  },
+  {
+    "sequence_id": 2595,
+    "document_sha256": "211c447e2b6ad7e483737b17ba593f56059e17ad81393ebf0484b6afd5b4e15c",
+    "split": "test",
+    "domain": "conversation",
+    "source_index": 2,
+    "document_token_offset": 0,
+    "length": 307,
+    "provenance": {
+      "prompt_id": "4f80cc22b968b3a43b17b0df05d1b5632cb4c05999bfa1194ed407e3c39206b6"
+    },
+    "sample_pair_start": 210
+  },
+  {
+    "sequence_id": 3763,
+    "document_sha256": "848a36fdb17ca90ba4cad876a25c4160e9b97c17ec9f5b173571400ad06a6d96",
+    "split": "test",
+    "domain": "conversation",
+    "source_index": 2,
+    "document_token_offset": 0,
+    "length": 512,
+    "provenance": {
+      "prompt_id": "138e5db0a636580e9e3e2c0e9f05f01f10117311d8fa7b69d58fedafe56ad8f0"
+    },
+    "sample_pair_start": 123
+  },
+  {
+    "sequence_id": 5639,
+    "document_sha256": "919f166e9e415d82245b84eec7df6f9e22386e334b29440bbfd90e77df9cba04",
+    "split": "test",
+    "domain": "conversation",
+    "source_index": 2,
+    "document_token_offset": 0,
+    "length": 512,
+    "provenance": {
+      "prompt_id": "1e5148987f6401a3047aa965be93693be36e292d86656f64e0e1baecc480d9da"
+    },
+    "sample_pair_start": 397
+  },
+  {
+    "sequence_id": 736,
+    "document_sha256": "a8d088a6366466b99fb1743e641cfc43227ca0042ce3471e9cd86d6cadd982dd",
+    "split": "test",
+    "domain": "conversation",
+    "source_index": 2,
+    "document_token_offset": 0,
+    "length": 512,
+    "provenance": {
+      "prompt_id": "814c138f4e5b707a8171dd3cb838e4945e4fd3db95fd0716235da032371b83d8"
+    },
+    "sample_pair_start": 328
+  },
+  {
+    "sequence_id": 7523,
+    "document_sha256": "9680c918d8cc83b1ed6cf01f3020d550d6947f88388935228ee244670b1b03e7",
+    "split": "test",
+    "domain": "conversation",
+    "source_index": 2,
+    "document_token_offset": 0,
+    "length": 512,
+    "provenance": {
+      "prompt_id": "70930cfb9b6374a139bc151766cf32c2398cef3c707521c98f84d281c86ac50c"
+    },
+    "sample_pair_start": 220
+  }
+]

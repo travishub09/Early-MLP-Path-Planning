@@ -1,0 +1,9 @@
+{
+  "collection": "qwen--commit-depth-v1",
+  "run": "d28-current",
+  "start_utc": "2026-12-04T14:19:34.486354+00:00",
+  "end_utc": "2026-12-04T14:26:39.576466+00:00",
+  "git_commit": "ad5c836dc0fe250ea9cddec9556e375c39f5678b",
+  "branch": "research/qwen-commit-depth",
+  "dirty_tree": false
+}

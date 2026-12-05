@@ -1,0 +1,9 @@
+{
+  "collection": "planner--math-adaptation-v1",
+  "run": "qwen-math",
+  "start_utc": "2026-12-04T02:11:36.737729+00:00",
+  "end_utc": "2026-12-04T04:24:56.859426+00:00",
+  "git_commit": "f622f5f2caef7f0933a78881b5baa3d7d3c99474",
+  "branch": "research/nt50-math-adaptation",
+  "dirty_tree": false
+}

@@ -1,0 +1,58 @@
+{
+  "arms": {
+    "calibrated": {
+      "questions": 1319,
+      "executions": 212319,
+      "kept_sum": 105924.5122013092,
+      "retention": 0.4988932323593706,
+      "correct": 472,
+      "accuracy": 0.35784685367702807,
+      "ci95": [
+        0.33131159969673996,
+        0.38362395754359363
+      ]
+    },
+    "nt50": {
+      "questions": 1319,
+      "executions": 235574,
+      "kept_sum": 67350.45313072205,
+      "retention": 0.28589934853049165,
+      "correct": 331,
+      "accuracy": 0.25094768764215314,
+      "ci95": [
+        0.22742608036391207,
+        0.2744503411675512
+      ]
+    },
+    "dense": {
+      "questions": 1319,
+      "executions": 206085,
+      "kept_sum": 206085.0,
+      "retention": 1.0,
+      "correct": 529,
+      "accuracy": 0.40106141015921154,
+      "ci95": [
+        0.3737680060652009,
+        0.42835481425322214
+      ]
+    }
+  },
+  "paired": {
+    "nt50": {
+      "delta": 0.1068991660348749,
+      "ci95": [
+        0.08112206216830932,
+        0.1326762699014405
+      ]
+    },
+    "dense": {
+      "delta": -0.043214556482183475,
+      "ci95": [
+        -0.06823351023502654,
+        -0.020451099317665
+      ]
+    }
+  },
+  "frozen_sha256": "a3319bd8c3b9bee2c13ba1bb787c0fce7f4fafe2b9b33ede0f5f91bae5058498",
+  "inference": "single seed, percentile paired question bootstrap, 2000 draws"
+}

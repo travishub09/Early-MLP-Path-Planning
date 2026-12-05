@@ -1,0 +1,10 @@
+{
+  "cap": 7151,
+  "target": 0.48,
+  "calibration_retention": 0.4800105486564007,
+  "split": "validation",
+  "windows": 32,
+  "prompt_tokens": 512,
+  "adaptation": "Retention-only calibrated active-index cap; released predictor and centroid bank unchanged",
+  "calibration_method": "Exact expected capped retention from native per-layer count histogram; layer-zero features independent of cap"
+}

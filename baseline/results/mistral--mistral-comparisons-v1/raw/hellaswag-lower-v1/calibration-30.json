@@ -1,0 +1,100 @@
+{
+  "checkpoint_budget": 30,
+  "target": 0.3,
+  "checkpoint": {
+    "artifacts/mistral-lower-v1/budget-30/completion.json": "ba8abe46591eadd80db0447ae1f0920914e2bca48dbfbb5ddc7460560e77e170",
+    "artifacts/mistral-lower-v1/budget-30/checkpoint-10000000.json": "6227d33b42370b2bcff161d184551cd0888f0ef40c1d251bb2296943075a148f",
+    "artifacts/mistral-lower-v1/budget-30/planner-10000000.safetensors": "a04e76d066f853bb4af6bb0da9464e93bb10ef15236ee5fa1d9bac8999c3d195",
+    "artifacts/mistral-lower-v1/budget-30/check-10000000/validation.json": "92de257825f70b123bab28784f7df37f394b7edadeb2f5abc2bc6d7c8b7e650d",
+    "artifacts/mistral-pilot-v1/thresholds.safetensors": "633e1314280a4a7ea08d27d1203c41ff1fd5dedab5461964fb3f49a5389f2b1b",
+    "configs/mistral-lower-budgets.json": "30588b3828e580993dbd30c83de2a0aef1f95772b0334c1735fb92c9fbb8fcf4"
+  },
+  "offsets": [
+    -0.918336033821106,
+    -2.0528297424316406,
+    -0.10778294503688812,
+    0.8012568354606628,
+    0.9605941772460938,
+    0.7885085344314575,
+    0.865796685218811,
+    0.7963187098503113,
+    0.8072727918624878,
+    1.0037319660186768,
+    0.8960883617401123,
+    0.8317004442214966,
+    1.3183120489120483,
+    0.9863955974578857,
+    1.2701127529144287,
+    1.4161906242370605,
+    1.6850600242614746,
+    1.5027868747711182,
+    1.0994817018508911,
+    0.9159553050994873,
+    0.7059789896011353,
+    0.7000281810760498,
+    0.7596884965896606,
+    0.5340989828109741,
+    0.2314750701189041,
+    0.24174600839614868,
+    0.5083246827125549,
+    1.1006566286087036,
+    1.7024025917053223,
+    3.793548583984375
+  ],
+  "calibration": {
+    "target": 0.3,
+    "shift": 0.04296875,
+    "validation_retention": 0.3007505303781474,
+    "absolute_error": 0.0007505303781474293,
+    "tolerance": 0.001,
+    "trials": [
+      {
+        "shift": 0.0,
+        "retention": 0.3487687994430549
+      },
+      {
+        "shift": 0.0625,
+        "retention": 0.2814766687375275
+      },
+      {
+        "shift": 0.03125,
+        "retention": 0.3130547929341355
+      },
+      {
+        "shift": 0.046875,
+        "retention": 0.29680975142859256
+      },
+      {
+        "shift": 0.0390625,
+        "retention": 0.3048372480593466
+      },
+      {
+        "shift": 0.04296875,
+        "retention": 0.3007505303781474
+      }
+    ],
+    "nonmonotonic_pairs": []
+  },
+  "split": "train",
+  "examples": 1024,
+  "labels_used": false,
+  "identity": {
+    "checkpoint": {
+      "artifacts/mistral-lower-v1/budget-30/completion.json": "ba8abe46591eadd80db0447ae1f0920914e2bca48dbfbb5ddc7460560e77e170",
+      "artifacts/mistral-lower-v1/budget-30/checkpoint-10000000.json": "6227d33b42370b2bcff161d184551cd0888f0ef40c1d251bb2296943075a148f",
+      "artifacts/mistral-lower-v1/budget-30/planner-10000000.safetensors": "a04e76d066f853bb4af6bb0da9464e93bb10ef15236ee5fa1d9bac8999c3d195",
+      "artifacts/mistral-lower-v1/budget-30/check-10000000/validation.json": "92de257825f70b123bab28784f7df37f394b7edadeb2f5abc2bc6d7c8b7e650d",
+      "artifacts/mistral-pilot-v1/thresholds.safetensors": "633e1314280a4a7ea08d27d1203c41ff1fd5dedab5461964fb3f49a5389f2b1b",
+      "configs/mistral-lower-budgets.json": "30588b3828e580993dbd30c83de2a0aef1f95772b0334c1735fb92c9fbb8fcf4"
+    },
+    "corpus_sha256": "6746b2064cd6d75fee8722f00bf5e32f7ea60099a3ffc868fa5f163eae5bb12f",
+    "code": {
+      "scripts/mistral_hellaswag_matched.py": "c18fedb025e83a89e887c86c72987670fa28c89a89d81a85cf656a681f2b6563",
+      "scripts/mistral_comparison_core.py": "7d6769528be99aa40e7abbc5c40ff0120e97340bed03e1dec3bcd0f114c1249f",
+      "scripts/mistral_comparisons.py": "30c09c21b187a06180767e802dd609cbe1cdf5b7ff7cef97020283dfe5ac6710",
+      "pathpred/budget_calibration.py": "03079bb447df457ad1120c05ce344cd531a47ee72b0e6d09a7701f58fac9f38d"
+    },
+    "target": 0.3
+  },
+  "full_validation_match_tolerance": 0.005
+}
