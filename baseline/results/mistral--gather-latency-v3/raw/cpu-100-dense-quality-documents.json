@@ -1,0 +1,90 @@
+[
+  {
+    "document": "1e7cb69d1965f44bb5026b0be10cbd91c3fbdb9ca475df8c921377dfe0337b1e",
+    "domain": "wikitext",
+    "tokens": 64,
+    "teacher_nll": 97.46205139160156,
+    "student_nll": 97.46205139160156,
+    "kl": 0.0,
+    "top1_agreement": 64.0,
+    "kept_sum": 64.0,
+    "executions": 64
+  },
+  {
+    "document": "58cac08c8fbc9e1f9fc79ad61f2fdfc899662d4e81fdaad240ef103141b5fa3e",
+    "domain": "wikitext",
+    "tokens": 64,
+    "teacher_nll": 123.68854522705078,
+    "student_nll": 123.68854522705078,
+    "kl": 0.0,
+    "top1_agreement": 64.0,
+    "kept_sum": 64.0,
+    "executions": 64
+  },
+  {
+    "document": "80eba701287199c4f5be308448f301f5374fdfeeb4568a76422db8ebd8848de3",
+    "domain": "wikitext",
+    "tokens": 64,
+    "teacher_nll": 87.33584594726562,
+    "student_nll": 87.33584594726562,
+    "kl": 0.0,
+    "top1_agreement": 64.0,
+    "kept_sum": 64.0,
+    "executions": 64
+  },
+  {
+    "document": "f61b47fabe4426ceadc2ca1a5eda24e0662775e6e967ee84876c914db84b85c7",
+    "domain": "wikitext",
+    "tokens": 64,
+    "teacher_nll": 129.0811767578125,
+    "student_nll": 129.0811767578125,
+    "kl": 0.0,
+    "top1_agreement": 64.0,
+    "kept_sum": 64.0,
+    "executions": 64
+  },
+  {
+    "document": "ae46f13ced808541d105f4a289adf5da220ca8b01c3ed562f905911531646379",
+    "domain": "wikitext",
+    "tokens": 64,
+    "teacher_nll": 126.58219909667969,
+    "student_nll": 126.58219909667969,
+    "kl": 0.0,
+    "top1_agreement": 64.0,
+    "kept_sum": 64.0,
+    "executions": 64
+  },
+  {
+    "document": "0e410eb23fcda3859aa657427c49f01a738730b657f68a73c3bbe66b164f7301",
+    "domain": "wikitext",
+    "tokens": 64,
+    "teacher_nll": 160.28350830078125,
+    "student_nll": 160.28350830078125,
+    "kl": 0.0,
+    "top1_agreement": 64.0,
+    "kept_sum": 64.0,
+    "executions": 64
+  },
+  {
+    "document": "9e401d63150b63c6e3da10e73706eb837430eb4e84c43977ca7d3e49806df51d",
+    "domain": "wikitext",
+    "tokens": 64,
+    "teacher_nll": 143.05203247070312,
+    "student_nll": 143.05203247070312,
+    "kl": 0.0,
+    "top1_agreement": 64.0,
+    "kept_sum": 64.0,
+    "executions": 64
+  },
+  {
+    "document": "e9a0ac51540f8a072b28cd02f15c783d959cc347beb65691047008543445a048",
+    "domain": "wikitext",
+    "tokens": 64,
+    "teacher_nll": 146.60202026367188,
+    "student_nll": 146.60202026367188,
+    "kl": 0.0,
+    "top1_agreement": 64.0,
+    "kept_sum": 64.0,
+    "executions": 64
+  }
+]

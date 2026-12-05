@@ -4473,7 +4473,7 @@
     "multiplier": 100
   },
   {
-    "section": "Section 4",
+    "section": "Section 5",
     "arm": "d00 paired history contrast",
     "metric": "ppl_without_minus_with",
     "value": 0.8152467663630976,
@@ -4482,7 +4482,7 @@
     "multiplier": 1
   },
   {
-    "section": "Section 4",
+    "section": "Section 5",
     "arm": "d00 paired history contrast",
     "metric": "paired_ppl_ci95/0",
     "value": 0.6805623118478563,
@@ -4491,7 +4491,7 @@
     "multiplier": 1
   },
   {
-    "section": "Section 4",
+    "section": "Section 5",
     "arm": "d00 paired history contrast",
     "metric": "paired_ppl_ci95/1",
     "value": 0.9689304444480277,
@@ -4527,7 +4527,7 @@
     "multiplier": 100
   },
   {
-    "section": "Section 4",
+    "section": "Section 5",
     "arm": "d02 paired history contrast",
     "metric": "ppl_without_minus_with",
     "value": 0.1410987878450083,
@@ -4536,7 +4536,7 @@
     "multiplier": 1
   },
   {
-    "section": "Section 4",
+    "section": "Section 5",
     "arm": "d02 paired history contrast",
     "metric": "paired_ppl_ci95/0",
     "value": 0.08839106042678183,
@@ -4545,7 +4545,7 @@
     "multiplier": 1
   },
   {
-    "section": "Section 4",
+    "section": "Section 5",
     "arm": "d02 paired history contrast",
     "metric": "paired_ppl_ci95/1",
     "value": 0.20413273646299274,
@@ -4581,7 +4581,7 @@
     "multiplier": 100
   },
   {
-    "section": "Section 4",
+    "section": "Section 5",
     "arm": "d04 paired history contrast",
     "metric": "ppl_without_minus_with",
     "value": 0.0016499112087009493,
@@ -4590,7 +4590,7 @@
     "multiplier": 1
   },
   {
-    "section": "Section 4",
+    "section": "Section 5",
     "arm": "d04 paired history contrast",
     "metric": "paired_ppl_ci95/0",
     "value": -0.02567655463159966,
@@ -4599,7 +4599,7 @@
     "multiplier": 1
   },
   {
-    "section": "Section 4",
+    "section": "Section 5",
     "arm": "d04 paired history contrast",
     "metric": "paired_ppl_ci95/1",
     "value": 0.027199696085599676,
@@ -4635,7 +4635,7 @@
     "multiplier": 100
   },
   {
-    "section": "Section 4",
+    "section": "Section 5",
     "arm": "d08 paired history contrast",
     "metric": "ppl_without_minus_with",
     "value": -0.0165377048835591,
@@ -4644,7 +4644,7 @@
     "multiplier": 1
   },
   {
-    "section": "Section 4",
+    "section": "Section 5",
     "arm": "d08 paired history contrast",
     "metric": "paired_ppl_ci95/0",
     "value": -0.04461119246859291,
@@ -4653,7 +4653,7 @@
     "multiplier": 1
   },
   {
-    "section": "Section 4",
+    "section": "Section 5",
     "arm": "d08 paired history contrast",
     "metric": "paired_ppl_ci95/1",
     "value": 0.008776842536493967,
@@ -4689,7 +4689,7 @@
     "multiplier": 100
   },
   {
-    "section": "Section 4",
+    "section": "Section 5",
     "arm": "d16 paired history contrast",
     "metric": "ppl_without_minus_with",
     "value": -0.006775771074680748,
@@ -4698,7 +4698,7 @@
     "multiplier": 1
   },
   {
-    "section": "Section 4",
+    "section": "Section 5",
     "arm": "d16 paired history contrast",
     "metric": "paired_ppl_ci95/0",
     "value": -0.016108536367095905,
@@ -4707,7 +4707,7 @@
     "multiplier": 1
   },
   {
-    "section": "Section 4",
+    "section": "Section 5",
     "arm": "d16 paired history contrast",
     "metric": "paired_ppl_ci95/1",
     "value": 0.0023591888714054148,
@@ -5380,5 +5380,124 @@
     "source": "math-adaptation/runs/smollm3-general/text-evaluation.json",
     "pointer": "/overall/routed_kept",
     "multiplier": 100
+  },
+  {
+    "section": "Section 9 CPU streaming",
+    "arm": "cpu-100-dense",
+    "metric": "cpu_to_device_weight_payload_bytes_per_token",
+    "value": 11274289152.0,
+    "source": "baseline/results/mistral--gather-latency-v3/raw/summary.json",
+    "pointer": "/cpu-100-dense/cpu_to_device_weight_payload_bytes_per_token",
+    "multiplier": 1
+  },
+  {
+    "section": "Section 9 CPU streaming",
+    "arm": "cpu-100-dense",
+    "metric": "inference_tokens_per_second",
+    "value": 1.0310703925920188,
+    "source": "baseline/results/mistral--gather-latency-v3/raw/summary.json",
+    "pointer": "/cpu-100-dense/inference_tokens_per_second",
+    "multiplier": 1
+  },
+  {
+    "section": "Section 9 CPU streaming",
+    "arm": "cpu-100-dense",
+    "metric": "routed_kept",
+    "value": 100.0,
+    "source": "baseline/results/mistral--gather-latency-v3/raw/summary.json",
+    "pointer": "/cpu-100-dense/routed_kept",
+    "multiplier": 100
+  },
+  {
+    "section": "Section 9 CPU streaming",
+    "arm": "cpu-30-gather",
+    "metric": "cpu_to_device_weight_payload_bytes_per_token",
+    "value": 5362048704.0,
+    "source": "baseline/results/mistral--gather-latency-v3/raw/summary.json",
+    "pointer": "/cpu-30-gather/cpu_to_device_weight_payload_bytes_per_token",
+    "multiplier": 1
+  },
+  {
+    "section": "Section 9 CPU streaming",
+    "arm": "cpu-30-gather",
+    "metric": "inference_tokens_per_second",
+    "value": 0.4129642441201015,
+    "source": "baseline/results/mistral--gather-latency-v3/raw/summary.json",
+    "pointer": "/cpu-30-gather/inference_tokens_per_second",
+    "multiplier": 1
+  },
+  {
+    "section": "Section 9 CPU streaming",
+    "arm": "cpu-30-gather",
+    "metric": "routed_kept",
+    "value": 44.06396746635437,
+    "source": "baseline/results/mistral--gather-latency-v3/raw/summary.json",
+    "pointer": "/cpu-30-gather/routed_kept",
+    "multiplier": 100
+  },
+  {
+    "section": "Section 9 CPU streaming",
+    "arm": "cpu-30-gather",
+    "metric": "speedup_vs_dense",
+    "value": 0.4005199325740954,
+    "source": "baseline/results/mistral--gather-latency-v3/raw/summary.json",
+    "pointer": "/cpu-30-gather/speedup_vs_dense",
+    "multiplier": 1
+  },
+  {
+    "section": "Section 9 CPU streaming",
+    "arm": "cpu-30-gather",
+    "metric": "weight_payload_reduction_pct",
+    "value": 52.44002853121077,
+    "source": "baseline/results/mistral--gather-latency-v3/raw/summary.json",
+    "pointer": "/cpu-30-gather/cpu_to_device_weight_payload_bytes_per_token",
+    "reference_pointer": "/cpu-100-dense/cpu_to_device_weight_payload_bytes_per_token",
+    "formula": "100 * (1 - value / reference)"
+  },
+  {
+    "section": "Section 9 CPU streaming",
+    "arm": "cpu-20-gather",
+    "metric": "cpu_to_device_weight_payload_bytes_per_token",
+    "value": 3954574272.0,
+    "source": "baseline/results/mistral--gather-latency-v3/raw/summary.json",
+    "pointer": "/cpu-20-gather/cpu_to_device_weight_payload_bytes_per_token",
+    "multiplier": 1
+  },
+  {
+    "section": "Section 9 CPU streaming",
+    "arm": "cpu-20-gather",
+    "metric": "inference_tokens_per_second",
+    "value": 0.6308449483513844,
+    "source": "baseline/results/mistral--gather-latency-v3/raw/summary.json",
+    "pointer": "/cpu-20-gather/inference_tokens_per_second",
+    "multiplier": 1
+  },
+  {
+    "section": "Section 9 CPU streaming",
+    "arm": "cpu-20-gather",
+    "metric": "routed_kept",
+    "value": 30.74778113514185,
+    "source": "baseline/results/mistral--gather-latency-v3/raw/summary.json",
+    "pointer": "/cpu-20-gather/routed_kept",
+    "multiplier": 100
+  },
+  {
+    "section": "Section 9 CPU streaming",
+    "arm": "cpu-20-gather",
+    "metric": "speedup_vs_dense",
+    "value": 0.6118349948595619,
+    "source": "baseline/results/mistral--gather-latency-v3/raw/summary.json",
+    "pointer": "/cpu-20-gather/speedup_vs_dense",
+    "multiplier": 1
+  },
+  {
+    "section": "Section 9 CPU streaming",
+    "arm": "cpu-20-gather",
+    "metric": "weight_payload_reduction_pct",
+    "value": 64.92395911897933,
+    "source": "baseline/results/mistral--gather-latency-v3/raw/summary.json",
+    "pointer": "/cpu-20-gather/cpu_to_device_weight_payload_bytes_per_token",
+    "reference_pointer": "/cpu-100-dense/cpu_to_device_weight_payload_bytes_per_token",
+    "formula": "100 * (1 - value / reference)"
   }
 ]

@@ -1,4 +1,4 @@
-"""Build the numerical source index using the numbering in the December 4 PDF."""
+"""Build the numerical source index using the numbering in the final manuscript."""
 import json
 from pathlib import Path
 
@@ -44,7 +44,7 @@ def build():
     for i, arm in enumerate(load(file)['paired']):
         label = f"d{arm['depth']:02d} paired history contrast"
         fields('Table 2 / Figure 2', label, file, f'/paired/{i}', ['gsm8k_with_minus_without', 'gsm8k_paired_ci95'])
-        fields('Section 4', label, file, f'/paired/{i}', ['ppl_without_minus_with','paired_ppl_ci95'], 1)
+        fields('Section 5', label, file, f'/paired/{i}', ['ppl_without_minus_with','paired_ppl_ci95'], 1)
 
     fields('Table 3', 'Qwen fixed mask', 'baseline/results/core--neuron-guessing-v1/raw/evaluation.json',
            '/results/fixed-50/overall', ['relative_ppl_increase','routed_mlp_retained'])
@@ -64,6 +64,18 @@ def build():
         for arm in ('math','general'):
             file = f'math-adaptation/runs/{model}-{arm}/text-evaluation.json'
             fields('Table 10', model + ' ' + arm, file, '/overall', ['relative_ppl_increase','routed_kept'])
+    file = 'baseline/results/mistral--gather-latency-v3/raw/summary.json'
+    measurements = load(file)
+    payload = 'cpu_to_device_weight_payload_bytes_per_token'
+    for arm in ('cpu-100-dense', 'cpu-30-gather', 'cpu-20-gather'):
+        fields('Section 9 CPU streaming', arm, file, '/' + arm, [payload, 'inference_tokens_per_second'], 1)
+        fields('Section 9 CPU streaming', arm, file, '/' + arm, ['routed_kept'])
+        if arm != 'cpu-100-dense':
+            fields('Section 9 CPU streaming', arm, file, '/' + arm, ['speedup_vs_dense'], 1)
+            saved = 100 * (1 - measurements[arm][payload] / measurements['cpu-100-dense'][payload])
+            rows.append(dict(section='Section 9 CPU streaming', arm=arm, metric='weight_payload_reduction_pct',
+                             value=saved, source=file, pointer=f'/{arm}/{payload}',
+                             reference_pointer=f'/cpu-100-dense/{payload}', formula='100 * (1 - value / reference)'))
     return rows
 
 

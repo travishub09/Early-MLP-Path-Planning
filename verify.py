@@ -135,9 +135,34 @@ def adaptation(reference):
         print(f'Table 10, {model}: {delta*100:+.2f} GSM8K points, {recovered:.1f}% of the original gap recovered.')
 
 
+
+def cpu_streaming():
+    folder = ROOT / 'baseline/results/mistral--gather-latency-v3/raw'
+    summary = load(folder / 'summary.json')
+    measurements = {}
+    for arm in ('cpu-100-dense', 'cpu-30-gather', 'cpu-20-gather'):
+        rows = load(folder / f'{arm}-documents.json')
+        keys = {(row['document'], row['repeat']) for row in rows}
+        assert len(keys) == len(rows) == 24
+        tokens = sum(row['tokens'] for row in rows)
+        rate = tokens / sum(row['seconds'] for row in rows)
+        payload = sum(row['cpu_to_device_weight_payload_bytes'] for row in rows) / tokens
+        near(rate, summary[arm]['inference_tokens_per_second'])
+        near(payload, summary[arm]['cpu_to_device_weight_payload_bytes_per_token'])
+        measurements[arm] = keys, rate, payload
+    dense_keys, dense_rate, dense_payload = measurements['cpu-100-dense']
+    for arm, printed in [('cpu-30-gather', (0.40, 52)), ('cpu-20-gather', (0.61, 65))]:
+        keys, rate, payload = measurements[arm]
+        assert keys == dense_keys
+        near(rate / dense_rate, summary[arm]['speedup_vs_dense'])
+        assert (round(rate / dense_rate, 2), round(100 * (1 - payload / dense_payload))) == printed
+    print('Section 9: both CPU-streaming speed ratios and weight-payload reductions reproduced.')
+
+
 if __name__ == '__main__':
     assert build() == load(ROOT / "paper/measurements.json")
     baseline()
     references = magnitude()
     depth(references)
     adaptation(references)
+    cpu_streaming()
